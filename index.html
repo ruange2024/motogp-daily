@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>MotoGP 围场情报与选题看板</title>
+  <style>
+    :root {
+      --bg: #0c0e14;
+      --bg-elevated: #141822;
+      --bg-card: #181d2a;
+      --bg-card-hover: #1e2536;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.15);
+      --text: #f3f5f9;
+      --text-muted: #98a2b3;
+      --text-subtle: #667085;
+      --accent: #e10600;
+      --accent-soft: rgba(225, 6, 0, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --blue: #38bdf8;
+      --blue-soft: rgba(56, 189, 248, 0.14);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.14);
+      --purple: #a78bfa;
+      --purple-soft: rgba(167, 139, 250, 0.14);
+      --radius: 14px;
+      --radius-sm: 8px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    body.light {
+      --bg: #f4f6fa;
+      --bg-elevated: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-hover: #f9fafb;
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.16);
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --accent: #d90429;
+      --accent-soft: rgba(217, 4, 41, 0.09);
+      --shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg-elevated) 88%, transparent);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-badge {
+      background: linear-gradient(135deg, #e10600, #ff4d4f);
+      color: #fff;
+      font-weight: 900;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      padding: 6px 10px;
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(225, 6, 0, 0.35);
+    }
+
+    .brand-title {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-tabs {
+      display: flex;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .nav-tab {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .nav-tab.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .date-select, .icon-btn {
+      background: var(--bg-card);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      border-radius: 9px;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    .date-select:hover, .icon-btn:hover {
+      border-color: var(--accent);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 24px 64px;
+    }
+
+    /* Overview Banner */
+    .hero-banner {
+      background: linear-gradient(135deg, rgba(225, 6, 0, 0.14) 0%, var(--bg-card) 55%);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .hero-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .heat-pill {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+
+    .hero-text {
+      font-size: 15px;
+      color: var(--text);
+      max-width: 920px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 14px;
+    }
+
+    .stat-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 16px;
+      text-align: center;
+      min-width: 82px;
+    }
+
+    .stat-num {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Section Header */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 28px 0 14px;
+    }
+
+    .section-title {
+      font-size: 17px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Top 3 Cards */
+    .top3-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+
+    .story-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .story-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .story-title-wrap {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      flex: 1;
+      min-width: 260px;
+    }
+
+    .rank-badge {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .story-title {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.38;
+    }
+
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+
+    .tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .tag-official { background: var(--green-soft); color: var(--green); }
+    .tag-media { background: var(--blue-soft); color: var(--blue); }
+    .tag-rumor { background: var(--amber-soft); color: var(--amber); }
+    .tag-community { background: var(--purple-soft); color: var(--purple); }
+    .tag-team { background: var(--bg); color: var(--text-muted); border: 1px solid var(--border); }
+
+    .status-select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .story-body {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 20px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .story-body { grid-template-columns: 1fr; }
+    }
+
+    .facts-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .facts-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .facts-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .quote-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--blue);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+
+    .quote-speaker {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 4px;
+    }
+
+    .quote-en {
+      font-size: 13px;
+      font-style: italic;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .quote-zh {
+      font-size: 13.5px;
+      color: var(--text);
+    }
+
+    .hooks-panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hooks-header {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--amber);
+      letter-spacing: 0.02em;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .hook-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .hook-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .hook-angle {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--amber);
+      background: var(--amber-soft);
+      padding: 2px 7px;
+      border-radius: 5px;
+    }
+
+    .copy-btn {
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .copy-btn:hover {
+      color: var(--text);
+      border-color: var(--accent);
+    }
+
+    .hook-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .hook-note {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .sources-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .source-link {
+      color: var(--blue);
+      text-decoration: none;
+      background: var(--blue-soft);
+      padding: 2px 9px;
+      border-radius: 6px;
+      font-weight: 500;
+      transition: opacity 0.15s;
+    }
+
+    .source-link:hover { opacity: 0.8; text-decoration: underline; }
+
+    /* Bottom 2-column section: Quick Hits + Community Pulse */
+    .lower-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    @media (max-width: 900px) {
+      .lower-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .topbar-inner { padding: 12px 14px; gap: 10px; }
+      .brand-title { font-size: 16px; }
+      .brand-sub { font-size: 11px; }
+      .controls { width: 100%; justify-content: space-between; }
+      .nav-tab { padding: 6px 11px; font-size: 12.5px; }
+      .date-select, .icon-btn { padding: 6px 9px; font-size: 12.5px; }
+      .container { padding: 16px 14px 48px; }
+      .hero-banner { padding: 16px; gap: 14px; }
+      .hero-stats { width: 100%; justify-content: space-between; gap: 8px; }
+      .stat-box { flex: 1; padding: 8px 6px; min-width: 0; }
+      .story-card { padding: 16px; }
+      .story-title { font-size: 16px; }
+      .panel-card { padding: 16px; }
+      .search-input { width: 100%; }
+    }
+
+    .panel-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .panel-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .quick-item {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .quick-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .quick-item:first-of-type { padding-top: 0; }
+
+    .quick-cat {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 1px 7px;
+      border-radius: 5px;
+      margin-bottom: 4px;
+    }
+
+    .quick-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .quick-detail {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .pulse-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+      margin-bottom: 12px;
+    }
+
+    .pulse-item:last-child { margin-bottom: 0; }
+
+    .pulse-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .pulse-topic {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .pulse-heat {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .pulse-summary {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Backlog / Topic Pool View */
+    .backlog-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .filter-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-pill {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .search-input {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-size: 13px;
+      width: 240px;
+      outline: none;
+    }
+
+    .search-input:focus { border-color: var(--accent); }
+
+    .backlog-table-wrap {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      padding: 13px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--bg-elevated);
+      white-space: nowrap;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .hidden { display: none !important; }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #111827;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.2s ease;
+      pointer-events: none;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">MotoGP</div>
+        <div>
+          <div class="brand-title">围场情报与选题看板</div>
+          <div class="brand-sub">每日 12:00 自动更新 · 自媒体选题工作台</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="nav-tabs">
+          <button class="nav-tab active" data-view="daily">每日简报</button>
+          <button class="nav-tab" data-view="backlog">滚动选题池</button>
+        </div>
+        <select id="dateSelect" class="date-select" title="切换日期"></select>
+        <button id="themeToggle" class="icon-btn" title="切换明暗主题">☀️ 亮色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Daily View -->
+    <section id="dailyView">
+      <div id="heroBanner" class="hero-banner"></div>
+
+      <div class="section-header">
+        <div class="section-title">🔥 Top 3 重点深挖（高潜力视频选题）</div>
+        <div class="section-hint">点击标题钩子右侧按钮可一键复制，状态自动保存至本机</div>
+      </div>
+      <div id="top3Grid" class="top3-grid"></div>
+
+      <div class="lower-grid">
+        <div class="panel-card">
+          <div class="panel-title">⚡ 其余围场速览</div>
+          <div id="quickHitsList"></div>
+        </div>
+        <div class="panel-card">
+          <div class="panel-title">💬 社区热议风向（Reddit r/motogp）</div>
+          <div id="communityPulseList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Backlog View -->
+    <section id="backlogView" class="hidden">
+      <div class="backlog-toolbar">
+        <div class="filter-pills" id="statusFilters">
+          <button class="filter-pill active" data-status="all">全部选题</button>
+          <button class="filter-pill" data-status="todo">待评估</button>
+          <button class="filter-pill" data-status="planned">准备拍</button>
+          <button class="filter-pill" data-status="done">已发布</button>
+          <button class="filter-pill" data-status="skip">已忽略</button>
+        </div>
+        <input id="backlogSearch" class="search-input" type="text" placeholder="搜索车手、车队或标题关键词..." />
+      </div>
+
+      <div class="backlog-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>日期</th>
+              <th>选题标题与标签</th>
+              <th>推荐切入角 / 钩子</th>
+              <th>重点阵营</th>
+              <th>拍摄状态</th>
+            </tr>
+          </thead>
+          <tbody id="backlogTbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">已复制到剪贴板</div>
+
+  <script src="./data.js"></script>
+  <script>
+    const reports = window.MOTOGP_REPORTS || [];
+    const STORAGE_KEY = "motogp_topic_statuses_v1";
+    const THEME_KEY = "motogp_dashboard_theme";
+
+    let currentView = "daily";
+    let currentDateIndex = 0;
+    let backlogStatusFilter = "all";
+    let backlogQuery = "";
+
+    const STATUS_OPTIONS = [
+      { value: "todo", label: "⏳ 待评估" },
+      { value: "planned", label: "🎬 准备拍" },
+      { value: "done", label: "✅ 已发布" },
+      { value: "skip", label: "⏭️ 已忽略" }
+    ];
+
+    function loadStatuses() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch {
+        return {};
+      }
+    }
+
+    function saveStatus(id, status) {
+      const map = loadStatuses();
+      map[id] = status;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+    }
+
+    function getStatus(id) {
+      return loadStatuses()[id] || "todo";
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+    }
+
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast("已复制标题钩子");
+      }).catch(() => {
+        showToast("复制失败，请手动选中复制");
+      });
+    }
+
+    function tagClass(tag) {
+      if (tag.includes("官宣")) return "tag-official";
+      if (tag.includes("传闻")) return "tag-rumor";
+      if (tag.includes("社区")) return "tag-community";
+      return "tag-media";
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderDateSelect() {
+      const sel = document.getElementById("dateSelect");
+      sel.innerHTML = reports.map((r, idx) =>
+        `<option value="${idx}">${escapeHtml(r.date)} ${r.weekday ? "(" + escapeHtml(r.weekday) + ")" : ""}</option>`
+      ).join("");
+      sel.value = String(currentDateIndex);
+    }
+
+    function renderDaily() {
+      const report = reports[currentDateIndex];
+      if (!report) {
+        document.getElementById("heroBanner").innerHTML = "<div>暂无简报数据，请确认 data.js 已正确生成。</div>";
+        return;
+      }
+
+      document.getElementById("heroBanner").innerHTML = `
+        <div>
+          <div class="hero-meta">
+            <span>📅 ${escapeHtml(report.date)} ${escapeHtml(report.weekday || "")}</span>
+            <span class="heat-pill">围场热度：${escapeHtml(report.heat_level || "正常")}</span>
+          </div>
+          <div class="hero-text">${escapeHtml(report.overview)}</div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <div class="stat-num">${(report.top3 || []).length}</div>
+            <div class="stat-label">重点选题</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">${(report.quick_hits || []).length}</div>
+            <div class="stat-label">围场速览</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">${(report.community_pulse || []).length}</div>
+            <div class="stat-label">社区热议</div>
+          </div>
+        </div>
+      `;
+
+      const top3Html = (report.top3 || []).map((item) => {
+        const st = getStatus(item.id);
+        const statusSelectHtml = `
+          <select class="status-select" data-topic-id="${escapeHtml(item.id)}">
+            ${STATUS_OPTIONS.map(o => `<option value="${o.value}" ${o.value === st ? "selected" : ""}>${o.label}</option>`).join("")}
+          </select>
+        `;
+
+        const tagsHtml = (item.tags || []).map(t => `<span class="tag ${tagClass(t)}">${escapeHtml(t)}</span>`).join("")
+          + (item.team_focus ? `<span class="tag tag-team">🏍️ ${escapeHtml(item.team_focus)}</span>` : "");
+
+        const factsHtml = (item.summary || []).map(s => `<li>${escapeHtml(s)}</li>`).join("");
+
+        const quoteHtml = item.quote ? `
+          <div class="quote-box">
+            <div class="quote-speaker">🗣️ ${escapeHtml(item.quote.speaker)}</div>
+            ${item.quote.en ? `<div class="quote-en">“${escapeHtml(item.quote.en)}”</div>` : ""}
+            <div class="quote-zh">${escapeHtml(item.quote.zh)}</div>
+          </div>
+        ` : "";
+
+        const sourcesHtml = (item.sources || []).map(s =>
+          `<a class="source-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.name)} ↗</a>`
+        ).join("");
+
+        const hooksHtml = (item.video_hooks || []).map((h, i) => `
+          <div class="hook-item">
+            <div class="hook-top">
+              <span class="hook-angle">${escapeHtml(h.angle)}</span>
+              <button class="copy-btn" data-copy="${escapeHtml(h.title)}">复制标题</button>
+            </div>
+            <div class="hook-title">${escapeHtml(h.title)}</div>
+            ${h.note ? `<div class="hook-note">${escapeHtml(h.note)}</div>` : ""}
+          </div>
+        `).join("");
+
+        return `
+          <article class="story-card">
+            <div class="story-top">
+              <div class="story-title-wrap">
+                <div class="rank-badge">${item.rank}</div>
+                <div>
+                  <h2 class="story-title">${escapeHtml(item.title)}</h2>
+                  <div class="tag-row">${tagsHtml}</div>
+                </div>
+              </div>
+              ${statusSelectHtml}
+            </div>
+            <div class="story-body">
+              <div>
+                <ul class="facts-list">${factsHtml}</ul>
+                ${quoteHtml}
+                <div class="sources-row">
+                  <span>参考信源：</span>${sourcesHtml}
+                </div>
+              </div>
+              <div class="hooks-panel">
+                <div class="hooks-header">
+                  <span>🎬 视频切入角与标题钩子</span>
+                </div>
+                ${hooksHtml}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      document.getElementById("top3Grid").innerHTML = top3Html;
+
+      document.getElementById("quickHitsList").innerHTML = (report.quick_hits || []).map(q => `
+        <div class="quick-item">
+          <span class="quick-cat">${escapeHtml(q.category)}</span>
+          <div class="quick-title">${escapeHtml(q.title)}</div>
+          <div class="quick-detail">${escapeHtml(q.detail)}</div>
+          ${q.source_url ? `<a class="source-link" href="${escapeHtml(q.source_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(q.source_name || "原文链接")} ↗</a>` : ""}
+        </div>
+      `).join("");
+
+      document.getElementById("communityPulseList").innerHTML = (report.community_pulse || []).map(p => `
+        <div class="pulse-item">
+          <div class="pulse-head">
+            <div class="pulse-topic">${escapeHtml(p.topic)}</div>
+            <span class="pulse-heat">${escapeHtml(p.heat || "热")}</span>
+          </div>
+          <div class="pulse-summary">${escapeHtml(p.summary)}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderBacklog() {
+      const allItems = [];
+      reports.forEach((r, rIdx) => {
+        (r.top3 || []).forEach(item => {
+          allItems.push({ ...item, date: r.date, reportIndex: rIdx });
+        });
+      });
+
+      const q = backlogQuery.trim().toLowerCase();
+      const filtered = allItems.filter(item => {
+        const st = getStatus(item.id);
+        if (backlogStatusFilter !== "all" && st !== backlogStatusFilter) return false;
+        if (q) {
+          const hay = [
+            item.title,
+            item.team_focus,
+            ...(item.tags || []),
+            ...(item.video_hooks || []).map(h => h.title + " " + h.note)
+          ].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const tbody = document.getElementById("backlogTbody");
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="5" style="text-align:center;color:var(--text-muted);padding:32px;">没有符合条件的选题</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(item => {
+        const st = getStatus(item.id);
+        const firstHook = (item.video_hooks || [])[0];
+        const tagsHtml = (item.tags || []).map(t => `<span class="tag ${tagClass(t)}">${escapeHtml(t)}</span>`).join("");
+        return `
+          <tr>
+            <td style="white-space:nowrap;">
+              <a href="#" class="source-link" data-jump-report="${item.reportIndex}">${escapeHtml(item.date)}</a>
+            </td>
+            <td>
+              <div style="font-weight:700;margin-bottom:5px;">${escapeHtml(item.title)}</div>
+              <div class="tag-row">${tagsHtml}</div>
+            </td>
+            <td>
+              ${firstHook ? `
+                <div style="font-weight:600;margin-bottom:4px;">${escapeHtml(firstHook.title)}</div>
+                <button class="copy-btn" data-copy="${escapeHtml(firstHook.title)}">复制标题</button>
+              ` : "-"}
+            </td>
+            <td style="white-space:nowrap;color:var(--text-muted);">${escapeHtml(item.team_focus || "-")}</td>
+            <td>
+              <select class="status-select" data-topic-id="${escapeHtml(item.id)}">
+                ${STATUS_OPTIONS.map(o => `<option value="${o.value}" ${o.value === st ? "selected" : ""}>${o.label}</option>`).join("")}
+              </select>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function switchView(view) {
+      currentView = view;
+      document.querySelectorAll(".nav-tab").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.view === view);
+      });
+      document.getElementById("dailyView").classList.toggle("hidden", view !== "daily");
+      document.getElementById("backlogView").classList.toggle("hidden", view !== "backlog");
+      document.getElementById("dateSelect").classList.toggle("hidden", view !== "daily");
+      if (view === "backlog") renderBacklog();
+      else renderDaily();
+    }
+
+    function applyTheme(theme) {
+      document.body.classList.toggle("light", theme === "light");
+      document.getElementById("themeToggle").textContent = theme === "light" ? "🌙 暗色" : "☀️ 亮色";
+      localStorage.setItem(THEME_KEY, theme);
+    }
+
+    // Event bindings
+    document.querySelectorAll(".nav-tab").forEach(btn => {
+      btn.addEventListener("click", () => switchView(btn.dataset.view));
+    });
+
+    document.getElementById("dateSelect").addEventListener("change", e => {
+      currentDateIndex = Number(e.target.value);
+      renderDaily();
+    });
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const isLight = document.body.classList.contains("light");
+      applyTheme(isLight ? "dark" : "light");
+    });
+
+    document.getElementById("statusFilters").addEventListener("click", e => {
+      const btn = e.target.closest(".filter-pill");
+      if (!btn) return;
+      backlogStatusFilter = btn.dataset.status;
+      document.querySelectorAll(".filter-pill").forEach(p => p.classList.toggle("active", p === btn));
+      renderBacklog();
+    });
+
+    document.getElementById("backlogSearch").addEventListener("input", e => {
+      backlogQuery = e.target.value;
+      renderBacklog();
+    });
+
+    document.addEventListener("click", e => {
+      const copyBtn = e.target.closest("[data-copy]");
+      if (copyBtn) {
+        copyText(copyBtn.dataset.copy);
+        return;
+      }
+      const jump = e.target.closest("[data-jump-report]");
+      if (jump) {
+        e.preventDefault();
+        currentDateIndex = Number(jump.dataset.jumpReport);
+        renderDateSelect();
+        switchView("daily");
+      }
+    });
+
+    document.addEventListener("change", e => {
+      const sel = e.target.closest(".status-select");
+      if (!sel) return;
+      saveStatus(sel.dataset.topicId, sel.value);
+      showToast("选题状态已更新");
+      if (currentView === "backlog") renderBacklog();
+    });
+
+    // Init
+    applyTheme(localStorage.getItem(THEME_KEY) || "dark");
+    renderDateSelect();
+    renderDaily();
+  </script>
+</body>
+</html>
