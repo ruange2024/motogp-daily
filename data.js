@@ -3,6 +3,173 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-08",
+    "weekday": "周二",
+    "heat_level": "高热",
+    "overview": "罗西公开回击 15 冠元老阿戈斯蒂尼“管好你自己的事”，再度点燃与马奎斯 2015 世纪恩怨，成为中外社媒双线爆款；技术面，大 E 预警 2027 倍耐力新胎衰减大幅加剧，雅马哈也坦承 V4 转型阵痛超预期；此外马丁完成锁骨拆板手术，自由媒体正推动 MotoGP 效仿 F1 引入车队预算帽。",
+    "top3": [
+      {
+        "id": "2026-12-08-1",
+        "rank": 1,
+        "title": "罗西炮轰阿戈斯蒂尼“少管闲事”，马奎斯退役后 2015 世纪恩怨再被点燃",
+        "tags": ["权威媒体", "社区热议"],
+        "team_focus": "VR46 / 杜卡迪 / 马奎斯",
+        "summary": [
+          "15 届世界冠军传奇贾科莫·阿戈斯蒂尼（Giacomo Agostini）近日公开提议，希望在马奎斯功成身退后撮合瓦伦蒂诺·罗西与马奎斯共进晚餐、冰释前嫌。",
+          "罗西在接受最新专访时毫不留情地回击，重提 2015 赛季争冠旧怨，并隔空喊话阿戈斯蒂尼“管好你自己的事（mind his own business）”，彻底浇灭世纪和解的可能。",
+          "该发言迅速引爆外网与中文抖音圈（相关切片上线 6 小时即收获 600+ 评论），围绕“马奎斯是否已超越罗西登顶 GOAT”与 2015 往事的讨论再度刷屏。"
+        ],
+        "quote": {
+          "speaker": "Valentino Rossi（针对阿戈斯蒂尼撮合其与马奎斯共进晚餐的提议）",
+          "en": "Agostini should mind his own business.",
+          "zh": "阿戈斯蒂尼应该管好他自己的事。"
+        },
+        "video_hooks": [
+          {
+            "angle": "情绪冲突 / 极高互动",
+            "title": "马奎斯都退役了还不放过？罗西怒怼 15 冠传奇“闭嘴”，2015 年的梁子为什么一辈子解不开？",
+            "note": "今日抖音 24 小时榜断层第一同款话题，评论区天然自带 46 粉与 93 粉超高互动，切忌偏激站队，用时间线客观复盘最稳。"
+          },
+          {
+            "angle": "GOAT 辩论",
+            "title": "8 冠卫冕功成身退 vs 9 冠传奇门徒遍地：马奎斯和罗西，谁才是 MotoGP 真正的历史第一？",
+            "note": "借罗西表态顺势做一期数据+影响力双维度对比，适合引导评论区投票讨论。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlpSCs7LJEkOBjktz-HmEa7PgPEVGRMnzUSxtQnTbhV18b4ezaaznYtehpjf05moVWDeIcQb3N1aMxa66-FDzit3eM7YmiBSGqjYfGhU8cTJ4AMxtYsFGevCR5Yy4CR3hQYO5eIPpp9_rEg4Pe3Z87KLbjHY5Kl6AKq4DnHf-i972HianArCovXgSt9qxuI0wI8V_srgDdu7uYSTPjToauHqTNZN6C4NKmfcNo"
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg7oKbxAN-bk6O0Uv8lXK7vxW1yOtRjzzbQLMTldH0rhm6ndVeXASyTJMfK-lsu8ap2aoAunf9hVUFEt9Ydp1GptYXRJmNGAiE0TXzgeYPrVmcSsZ4ckmgZ8srRLwidYB70HYWfk9iuNeqwRGLFAwslsVZCDDOKLcvm93kIFhb-jpXtfjQeE5wZU5Sw=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-08-2",
+        "rank": 2,
+        "title": "大 E 预警 2027 倍耐力新胎隐患：850cc 极度灵活，但轮胎衰减将彻底改写正赛格局",
+        "tags": ["权威媒体", "技术分析"],
+        "team_focus": "全围场 / 雅马哈 V4",
+        "summary": [
+          "试车手阿莱克斯·埃斯帕加罗（Aleix Espargaró）在体验 2027 款 850cc 赛车与倍耐力（Pirelli）独家新胎后给出两极反馈：新车极其灵活、更利于贴身近战，但倍耐力轮胎的衰减幅度显著高于此前的米其林。",
+          "这意味着 2027 赛季不仅直道极速下降超 20 km/h，比赛后半程的保胎策略与右手油门控制权将大幅回归车手本身。",
+          "与此同时，雅马哈技术总监 Max Bartolini 与车队总监 Massimo Meregalli 坦承，从传统直列四缸仓促转向 V4 引擎的早期性能阵痛超出预期，尽管马丁与小椋蓝对新车弯道操控给出了积极反馈。"
+        ],
+        "quote": {
+          "speaker": "Aleix Espargaró（MotoGP 试车手）",
+          "en": "The 850cc bikes are super agile and allow for closer racing, but tyre degradation with Pirelli is significantly higher than what riders experienced before.",
+          "zh": "850cc 赛车超级灵活，能让缠斗更贴身，但倍耐力轮胎的衰减比车手们过去经历的要明显高得多。"
+        },
+        "video_hooks": [
+          {
+            "angle": "硬核技术科普",
+            "title": "换掉米其林后出大事了？大 E 实测 2027 倍耐力新胎：850cc 赛车更好超车，但保胎大师要封神了！",
+            "note": "把 850cc 灵活度、倍耐力高衰减和米其林时代“前胎过热不敢跟车”做对比，技术党最爱看。"
+          },
+          {
+            "angle": "雅马哈 V4 深度",
+            "title": "雅马哈高层终于说实话：直四改 V4 阵痛超预期，马丁和小椋蓝明年要熬过多少苦日子？",
+            "note": "结合抖音近期热议的“马丁坐牢”梗，用雅马哈官方技术表态做理性科普补刀。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIbHaZ1sx1f-fqLsHQen8HkIZhamDUTYWSIGWgEQaRXoqHS3OYlPRK2u5ahB3YDCyiZIeukWBMTGly5l_C9nPmF2JT59gxYej3Si6a82RRwDFEy6QF4Tz1-jguVBRobXclXfznOnnHA_HvpKaLycuBBLWaWi-oGHsFbdZRJSuvVpnksBAwn6X_CNm7tjgYEmhgVWaZG34koqRt9I8="
+          },
+          {
+            "name": "Grande Prêmio",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4nW3iXOnmxAO_jun27V-aVsf5cBOPnchEKvRSn9iNpY89YCSQJH0zjI6ddwSNH1NTdfxWgQFz6KS_O7ON9sBewtJZ5L5WHrda1PYwN2Op37CVaZ6TyYE-1kCaIV9EbPriyCpcNn0k2uzkFxu9ZHU3o1AXn4SefbwJnACIcVGQNpY1TUhGDakk7iQXHX8LNUIcUDp_uORedww8k6c698vUyjj01A8smqPNqVYQeKyqdjL90fc_bx1pQ0J5n6U="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-08-3",
+        "rank": 3,
+        "title": "自由媒体联手五大厂商敲定 2031 框架协议，MotoGP 正酝酿引入 F1 式“预算帽”",
+        "tags": ["官宣", "权威媒体"],
+        "team_focus": "全围场 / 商业规则",
+        "summary": [
+          "在瓦伦西亚高层会议中，自由媒体（Liberty Media）旗下的 MotoGP 管理层与 IRTA（车队协会）及 MSMA（五大厂商）宣布就未来发展达成“全面一致”，正式锁定延续至 2031 年的统一框架协议。",
+          "围场内部正在积极讨论效仿 F1 引入“车队预算帽（Cost Cap）”，以控制研发与运营开支、进一步缩小杜卡迪等欧洲强队与日系/卫星车队之间的资源鸿沟。",
+          "结合 2027 新规削减空力与电子黑科技，自由媒体“F1 化改造 MotoGP”的商业与竞技蓝图已全面提速。"
+        ],
+        "quote": {
+          "speaker": "MotoGP / IRTA 瓦伦西亚高层会议联合表态",
+          "en": "Total alignment on the future direction of the championship through 2031.",
+          "zh": "各方就锦标赛直至 2031 年的未来发展方向达成全面一致。"
+        },
+        "video_hooks": [
+          {
+            "angle": "商业+规则前瞻",
+            "title": "自由媒体开始动真格了！MotoGP 要学 F1 搞“预算帽”？杜卡迪的钞能力优势要被一刀切？",
+            "note": "借 F1 预算帽的成功案例做类比，解释为什么预算帽对本田/雅马哈追赶和卫星车队生存意义重大。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "MotoGP.com",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWeOjNiwBiRMxcRfgj1-yWpvwulu73ewifCMF6h5FNSyPaGeQlDZhlHxANfAM5ZzPdq_D1BfiRxZGu83QzAwIDgTYzYqG0Lg9YEl2Pabs_PTzTEWzWhdRHxnoFpZZrLfERJOqrPEWlqjraFDHKYf-ccFU00QogXVCsDcWxgF7XPnsHVEhcEZvFwcMyNQsfBhnFNUqWUA1bw1iG-GkF-k-EDOugoOmGPNy3pRCP8Wre4WePAegt"
+          },
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGz5MtLq0EKwxCRHbFBbfz4wOoWfmesl367aCZ0Ikcukiuba76aSfP2AbEYQgRQvwpzmw_Wlsbr63vGThpl54qGeHN13H8fs8VdDIfR1ydMLLp91G5TN8ISGFHGFtjnx5SS_xPvTsPlG6MqnfR6Jb_r0PKSiTKBEKiCbsVrh_ewyc5kEn_KzhM09wPPCPHvOZburbHSeCKWJnup8haq4iPmGw=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "杜卡迪抢人 · 后续进展",
+        "title": "劳尔·费尔南德斯成杜卡迪二号席位“头号热门”，Trackhouse 老板强硬拒放",
+        "detail": "据 Sky Italia 与 Crash.net 最新消息，劳尔·费尔南德斯已跃居杜卡迪厂队空位头号候选，但 Trackhouse 老板 Justin Marks 公开强硬表态，强调其未来两年合同仍在身、拒绝放人。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBxXczpB2ijZvdccWMDQR1jZnRloWTorhlSF6o5-zUODDgThHgkXST2UNndkvP0nVV5aofPLuNelIwUNlXIyDr8gYk74xBzA-rvrxsZpLqaOcoAAh1PMPD8jwnZZtCxxZiGPKJHBvrA9HTBQERcbNJKMIvwME_uE_jiNz_GQHRUkoXResM1K0IH_DW5qrvgPMqwGMSHZrE2koDZhbC0L71xk4="
+      },
+      {
+        "category": "马丁动态",
+        "title": "完成雅马哈首测后，豪尔赫·马丁顺利接受锁骨钢板拆除手术",
+        "detail": "2024 世界冠军马丁在结束瓦伦西亚雅马哈厂队首测后，迅速完成休赛期手术，拆除了此前摔车遗留并持续引发疼痛的锁骨钢板，备战 1 月底雪邦测试。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4diptc_mgBIcdFb9bi8FSp0yy16pn4ODI9DH9os2yutQHG6Gaovtk5cMo2CHx2YbrGiVaXrBiyJbc4bwo_WqzJjFjvmyMCwuxepAEfhG5J6Kg8ppy5lLcoNgObRwnEfzoGCLoNt6uP-WQt9KyS43SDVIWxbfk_fii93MOSIhfv7MNaDdC3GPIhF2TVmSSG30yAe84jZK4hI7EyZ-U00V2f8JvtEmo"
+      },
+      {
+        "category": "马奎斯专访",
+        "title": "马奎斯自曝波尔蒂芒夺冠瞬间曾动过“反悔退役”的念头",
+        "detail": "马奎斯在专访中坦言，在波尔蒂芒锁定第 8 个顶级组总冠军后，肾上腺素飙升让他短暂闪过“再跑一年”的念头，但最终还是冷静坚持了赛季中期做出的退役决定。",
+        "source_name": "Visordown",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPpYpOH88IsZ8HfrpM3TGF0fBnRUNiAale4NybBTK0EfypT9YQjmsEv0YjWXnLP11mzhwgDvfIjATlPwZN-ND9XBafpWwe5AVJC4-PXJP6N9E-qNIkGQK4uklP_3XI3hsHBGpJ6xRVbkSI-56tHAM4YrlRpxPVv43KP849ZbuggxrfEtjP0KK4zVzX5tE="
+      },
+      {
+        "category": "告别大奖赛",
+        "title": "布拉德·宾德正式告别 15 年 GP 生涯，明年转战 WSBK 宝马厂队",
+        "detail": "南非车手宾德在瓦伦西亚正式为 15 年大奖赛生涯画上句号并向车迷与 KTM 致谢，将于 2027 赛季携手宝马登陆世界超级摩托车锦标赛。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe0BlcupTAH9uaO8G1on3zY6hn7g89Iuqx5lXRrN6uiYyRmJlcr89J7np3JNz8qRDnjpgUcWV8yPuxj4GpokQKP3A0H9XvQ-UJDqxbJIEECtFEOEA5P8Auw88MPEPBx3lmj2PdWqOQkD_noedSdkcNnGFX4padOBks3c4jnWb-s4mdnQXKJmsp2i8-dmYrimbBnOYy3CExOT3sL28LZA=="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "“最后一位外星人”落幕后的主队真空期",
+        "heat": "爆",
+        "summary": "r/motogp 出现大量高赞长帖讨论“马奎斯退役后明年该粉谁”，阿科斯塔、夸塔拉罗与贝泽奇成为老车迷转移情感寄托的前三热门。"
+      },
+      {
+        "topic": "2026 冲刺赛对总冠军格局的复盘争论",
+        "heat": "热",
+        "summary": "社区掀起 2026 赛季数据复盘潮，不少车迷对比无冲刺赛积分榜，热议周六冲刺赛是否过度放大了伤病风险与积分波动。"
+      },
+      {
+        "topic": "850cc 首测“像开学第一天”的兴奋感",
+        "heat": "热",
+        "summary": "劳尔·费尔南德斯形容 850cc + 倍耐力首测“像开学第一天”引发车迷共鸣，大家对明年 KTM 隐藏实力与本田强势复苏充满期待。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "weekday": "周一",
     "heat_level": "高热",
