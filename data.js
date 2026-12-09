@@ -3,6 +3,177 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-09",
+    "weekday": "周三",
+    "heat_level": "高热",
+    "overview": "2027 转会市场多米诺骨牌加速倒下：Moto2 世界冠军曼努·冈萨雷斯亲口承认正与 Trackhouse 深入谈判，侧面印证劳尔·费尔南德斯赴杜卡迪厂队已进入买断博弈；场外，84 岁传奇阿戈斯蒂尼回击罗西“粗俗言辞”，将 2015 恩怨推向新高峰；技术层面，Brembo 曝光 850cc 刹车能量反增、多队已加订 355mm 巨型碳盘，此外 2026 官方摔车榜与巴尼亚亚/马丁最新动态同步出炉。",
+    "top3": [
+      {
+        "id": "2026-12-09-1",
+        "rank": 1,
+        "title": "Moto2 冠军冈萨雷斯自曝与 Trackhouse“深入谈判”，杜卡迪强挖劳尔·费尔南德斯多米诺骨牌倒下？",
+        "tags": ["权威媒体", "后续进展", "围场传闻"],
+        "team_focus": "杜卡迪 / 阿普利亚 Trackhouse",
+        "summary": [
+          "针对 Trackhouse 老板此前强硬拒放劳尔·费尔南德斯加盟杜卡迪厂队的僵局，2026 年 Moto2 世界冠军曼努埃尔·冈萨雷斯（Manuel González）在马拉加 FIM 颁奖典礼接受 DAZN 采访时投下重磅信号，亲口证实正与 Trackhouse 就 2027 赛季升组谈判。",
+          "尽管冈萨雷斯谨慎表示“签字前一切都还不确定”，但双方谈判已“相当深入”；若无席位松动，Trackhouse 几乎不可能如此高调物色替代者，外界普遍解读杜卡迪买断费尔南德斯违约金的谈判已取得实质推进。",
+          "与此同时，在瓦伦西亚 850cc 首测中名列前七、同样被视为杜卡迪候选人的 WSBK 冠军尼科洛·布莱加（Nicolò Bulega）则公开回避厂队传闻，强调自己现阶段“在 VR46 车队非常开心”。"
+        ],
+        "quote": {
+          "speaker": "Manuel González（2026 Moto2 世界冠军，接受 DAZN 采访）",
+          "en": "We've been talking quite a bit with Trackhouse. Nothing's certain until something is signed, but as far as I know, talks are fairly advanced.",
+          "zh": "我们和 Trackhouse 已经谈了不少。在正式签字之前一切都还不确定，但据我所知，谈判已经相当深入了。"
+        },
+        "video_hooks": [
+          {
+            "angle": "转会悬疑 / 线索拆解",
+            "title": "老板嘴上说不放人，背地里已经找好替身？Moto2 冠军自曝深入谈判，杜卡迪二号席位真要稳了！",
+            "note": "接续前两天的杜卡迪抢人大战，用“替身已上桌”的逻辑串联 Trackhouse 的嘴硬与冈萨雷斯实锤，吃瓜感极强。"
+          },
+          {
+            "angle": "新秀对比",
+            "title": "同样是冠军升组，为什么冈萨雷斯差点没车骑，如今却成了 2027 关键拼图？",
+            "note": "顺带梳理布莱加（VR46）、阿吉乌斯（Tech3）与冈萨雷斯的席位对比，满足硬核车迷讨论欲。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Grande Prêmio",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc0p3MdCsSEPaWzVgNCVyOyYEzUD46Z-iVEuJEi3fuu-FsOla_uHyGJoJIdtEI0Jzky2uzQXo1gs0ROwZ9VmEQ9so5u_PpX_gSabHekcaJ7r9vGMaPWnNgWxRWjkQ1V9UZxTdi7ny--OwAgKzc9e9f_E-qZVuelWOtcC6LNb3PVPUITeslYTeMrQLEWNo4ffqsvk934DMBzCak8yBuDqhrsNWPxgdNSXNvPGOAqzMYj4fw"
+          },
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgkWypmWsnalcA3Tm4GhmjuROktv0SID63ho3lillsHYsiUgazTr6Wam8enzcOpt0f50XGySKDgV31H01ObtCy50a0axS5vMDZ2fL6w_f2JyojBct7Uv0BeORXDc2lAmkqpUEUVPdO9fm_c7iG_2J832Gphg6n1G1H1qCTJANlGov7iqqy0pRiJtSiB9wtuK_OU3egqvXphQe0bWY35Eirdj-y"
+          },
+          {
+            "name": "GPblog",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4vhtCynB9W9nYIXysxYRAakmIfJnFOhn92XVXw-FSKQucdYEnltjj-SVUZQZBGdWe8qCn4VYv5uknUCeT_j9nNCvhC_JpzfW4MLtvIsHW_-kqLOvJhTHrsbxQtMH68mcOePiWqyNf4K4CVmr1I9jaMHDUKvsrytQtueItjI99z5upuhC4"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-09-2",
+        "rank": 2,
+        "title": "阿戈斯蒂尼回击罗西“粗俗言辞”：84 岁传奇称震惊且难过，2015 世纪恩怨升级为双雄口水战",
+        "tags": ["权威媒体", "后续进展", "社区热议"],
+        "team_focus": "VR46 / 围场传奇",
+        "summary": [
+          "针对瓦伦蒂诺·罗西在播客中指责自己“自 2015 年起一直偏袒马奎斯”并爆粗要求“少管闲事”，84 岁的 15 届世界冠军贾科莫·阿戈斯蒂尼（Giacomo Agostini）最新接受意大利媒体 SportMediaset 专访正式回应。",
+          "阿戈斯蒂尼坦言对罗西的“粗俗（vulgar）”措辞感到“震惊且难过（surprised and upset）”，并反问道：“你诚心请人吃顿饭，结果换来的却是羞辱，我不认为这是恰当的回应方式。”",
+          "原本只是一次退役后的善意饭局提议，如今演变成两位意大利殿堂级传奇的正面隔空交锋，在中外社媒掀起“尊重前辈 vs 真性情不妥协”的站队激辩。"
+        ],
+        "quote": {
+          "speaker": "Giacomo Agostini（15 届世界冠军，回应罗西言论）",
+          "en": "You invite someone to dinner, and instead you get insulted. I don't think that's the right way to respond.",
+          "zh": "你诚心请人吃顿饭，结果换来的却是羞辱。我不认为这是恰当的回应方式。"
+        },
+        "video_hooks": [
+          {
+            "angle": "人物冲突后续 / 高互动",
+            "title": "84 岁 15 冠老前辈忍不了了！阿戈斯蒂尼反击罗西“太粗鲁”：好心请你吃饭，为什么要骂人？",
+            "note": "紧跟昨天罗西言论爆款做连续剧更新，把两位传奇的对话摆在一起，客观呈现两边立场，评论区天然高赞。"
+          },
+          {
+            "angle": "深度态度切片",
+            "title": "为什么罗西连阿戈斯蒂尼的面子都不给？一顿饭背后的 2015 意式江湖恩怨",
+            "note": "补充波尔蒂芒阿戈斯蒂尼给马奎斯颁金头盔、以及罗西提到的“十年心结”背景，信息量拉满。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunNDFzFmPf8CxJa4KnQxA4wLG6e7mv2czBg6f_JM8yBolmbr3x2GI-f2J2EafHniAiQIseIJaOelOvxeH3I2l7SsuJlSvnLEo7w3PNiw3JWfgl3zS9oFvh1pl1NEhJaFcLB0gX3AycUE6xbggS823iBkPfci_dv13WGuDF6UGgLDpsnbxsjGXW2cN754q8sGJWAPM90_wocnO8orPHj9sXbud_cmF"
+          },
+          {
+            "name": "Eastern Herald",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrlFSAOdPTrbEjdu8PbJRBbZYv796gcrIuG10_5ErpPiIO9PWCX8775_RngUlRL1J4kwYHF09UJCGcka6WwZ50crRJzHGf8RjLQlagxCbr1__ybdel2-9mF_Rc-shlrlRzJXqT02AXCt61q3xa8bC_AFcO8KzvTTkt6KnlRlt9MN6z6lnhlw=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-09-3",
+        "rank": 3,
+        "title": "Brembo 颠覆性数据曝光：850cc 极速暴跌但刹车热负荷反升！车队已紧急加订 355mm 巨型碳盘",
+        "tags": ["权威媒体", "技术分析"],
+        "team_focus": "全围场 / 2027 技术新规",
+        "summary": [
+          "此前围场普遍预测，2027 年引擎降至 850cc、极速下降超 20 km/h 且削减空力并禁用车身高度调节后，赛车对前刹车的负荷将大幅减轻，甚至传出最高规格的 355mm 碳纤维刹车盘将被淘汰。",
+          "但据 The Race 最新披露，Brembo MotoGP 赛事市场经理安德烈亚·佩莱格里尼（Andrea Pellegrini）在分析奥地利与瓦伦西亚测试数据后指出，随着各厂牌迅速榨干 850cc 弯道性能，单圈刹车能量正在快速攀升，目前已有多支车队正式下单预订 2027 赛季的 355mm 刹车盘。",
+          "为应对新规，Brembo 还同步推出了全新设计的 GP4 卡钳：取消了标志性的外部散热鳍片，改用镂空通风孔道进行拓扑减重，单只减重约 75 克（前轮共减重 150 克）且刚性提升 5%。"
+        ],
+        "quote": {
+          "speaker": "Andrea Pellegrini（Brembo MotoGP 赛事市场经理）",
+          "en": "In fact, now, I received the orders for next year - and some teams already placed some orders of 355 discs to use next season because they know that the performance of the bike increases quickly.",
+          "zh": "事实上，我现在已经收到了明年的订单——一些车队已经预订了 355mm 刹车盘准备用于下赛季，因为他们清楚赛车的性能正在飞速提升。"
+        },
+        "video_hooks": [
+          {
+            "angle": "硬核反直觉技术",
+            "title": "排量小了、极速慢了 20 公里，刹车反而更吃紧？Brembo 曝光 2027 新车最大技术反转！",
+            "note": "用“850cc 变慢却用上最大号 355mm 刹车盘”制造认知反差，搭配全新镂空 GP4 卡钳减重 150g 的细节，纯干货科普。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Race",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc08MmQJIQNN-kDVsE_wgym0x63m_Zxt2AuWoNvOQAkzpc3vQWFIr0CYf77oEO9aZ3kcccMcdpn81HC7wHXaPFS_j6tiEL8cMNhvdd6dL__gsCuFcYgsNYeNCN0_amb2Kq9H7yJBjLvEjcg3GA2cry3sd2o7ep6UQWmMip29E0OMWAti3MKjj9be9a2kGtGHXIyXlZNyExuQ=="
+          },
+          {
+            "name": "Visordown",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDCPn549Ai6mMj4ETZI6l6cb-xoImiPCswTqtzB7jlBMfE_FyHmBilCAKUx3e8xm3H6DMOB2irzmvE_-9L2FpFLDlLPqMdOFK3l0NyGPOnhF8Fy36Jp1BmcT4kMUVoSJGrz43aBu27QdBOPQ5eX5TQ4x0rfM4_zZmm9kZ3tWM7FM4="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "阿普利亚 / 巴尼亚亚",
+        "title": "达里尼亚深情告别巴尼亚亚与马奎斯，阿普利亚领队笑称“每天为佩科工作 25 小时”",
+        "detail": "杜卡迪总经理吉吉·达里尼亚发文致谢八年夺两冠的巴尼亚亚与退役的马奎斯（“你们永远在我心中”）；而阿普利亚车队经理保罗·博诺拉对巴尼亚亚瓦伦西亚首测笑容满面欣喜不已，打趣称团队已开启“每周 8 天、每天 25 小时”模式全力护航。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLGKW65Frn26ADuVr_uwMG_IhkyaZR53CdppfJZfU4WmyaZbwiqtOj6fkEwd7r7C3_TFhAaUEY4oEefCG7GuADe1DL5WtqRDXTni4didXP2k6gufdQMJvQ3kr2Zig3vP6CT6p4EvBgFA34iQFbsnt2iw5ly9TSxauK5lhM2EQ-_829IPZxWWtYk7SIcp11_3HZ3AGRTGQNznrXQXE_N5kmjzA="
+      },
+      {
+        "category": "年度数据盘点",
+        "title": "2026 官方摔车榜出炉：小马奎斯 24 摔登顶“摔车王”，夸塔拉罗仅 5 摔最稳",
+        "detail": "统计显示，格雷西尼车手阿莱克斯·马奎斯虽因伤缺席 4 站仍以 24 摔位居全围场第一，阿科斯塔与米勒同为 20 摔紧随其后；八冠王马奎斯采用稳健策略全年仅摔 15 次，而全勤车手中最稳的夸塔拉罗全年仅摔 5 次。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRaSgtYa-VMxsJBRvZsFomKdmALppFkSbE2BQoq4mX9LSwZxIs9kfjmYyyuRVI3wlGoH0YH7mk7eKgEf6YGGvTTVXmWb3zt7Rv85ZaR6VloDz8CXTERkxX5-jniBKR0KCwXJLC6_SNRQ-zsrTwcIdQ0dodeRnJrje24csHYJGkQV6F8Rup-XgQGw=="
+      },
+      {
+        "category": "车手专访 · 雅马哈",
+        "title": "马丁复盘 2026 争冠失利：虽长期领跑积分榜，但“绝对速度从未真正到来”",
+        "detail": "即将转投雅马哈的豪尔赫·马丁坦言，因 2025 年重伤缺席 15 站导致 2026 基准落后，尽管一度长期领跑总榜，全年仅拿 1 胜（马奎斯与贝泽基各 7 胜），最终因菲利普岛脚伤屈居第三，但他誓言对重夺冠军保持“执念”。",
+        "source_name": "Motorsport.com",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs5dL1X5ylVWyA1Bi48l_40vMF4bNEfFA-kUZVcWMTjkCn4_amBv-Q1BM2kjY6wzElZoGIQ8mLdKydb5wsMvfZTuMJqU-UF56xF9-kGldo-KgEyC6zfzArNYnYxbVt5XEJG3A36tFr4fD1E0vIAYhoJbaUrrA4gECyPFq6TE1aAsAi0sXUbFQh5tV176Ub_C-K-m8Qo-apnnwh1Yve5zdIlYoAciI1FiOqFxElL43qig=="
+      },
+      {
+        "category": "跨界动向 · 后续进展",
+        "title": "宾德确认携红牛赞助共赴 WSBK 宝马，MotoGP 副 CEO 盛赞 850cc 前十仅差 0.443 秒",
+        "detail": "转战 WSBK 宝马厂队的布拉德·宾德确认将把合作多年的红牛个人赞助带入新赛场，并坦言告别 GP 赛场仍有强烈不甘；另一方面，MotoGP 副 CEO 卡洛斯·埃斯佩莱塔盛赞瓦伦西亚 850cc 首测前十差距仅 0.443 秒是“令人难以置信的成就”。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjJ7bCKUq9x-7TMsjfgrde2xnoJyrIEv4hnmoscOZgdFK0skMf4LGcxhCapiB0ppBZ-e-9tOyj89byXQwmdOiP4Gl9u8FQEIieihCO-MBTCD4g8gpJC0cmOFDpxtatRKEMsc4Ikcj4CNXiPpMIzAqXBhmYac5Pt8ZRezNcF-wsCP1b5XPkJX5WOs32nUPS7Wt_grCwP_8o_vjaw12rDbEK2DDu"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "罗西 vs 阿戈斯蒂尼互呛引爆站队潮",
+        "heat": "爆",
+        "summary": "r/motogp 围观 2015 恩怨再度升级：部分车迷力挺罗西坚持原则不虚伪，但也有大量网友认为 84 岁的 15 冠传奇只是好意撮合，罗西公开爆粗过于失礼，评论区陷入“情商 vs 原则”激辩。"
+      },
+      {
+        "topic": "冈萨雷斯上调呼声与新秀席位争议",
+        "heat": "热",
+        "summary": "围绕 2026 Moto2 冠军曼努·冈萨雷斯与 Trackhouse 谈判的消息，社区重新翻出此前 Tech3 KTM 选择阿吉乌斯等席位安排进行对比，普遍认为冈萨雷斯若能借杜卡迪挖角契机升组实至名归。"
+      },
+      {
+        "topic": "2026 摔车榜与赛历过载反思",
+        "heat": "热",
+        "summary": "随着官方摔车统计出炉，r/motogp 再度聚焦 22 站搭配冲刺赛的高压赛历对车手身体的损耗——小马奎斯 24 摔且缺席 4 站、马丁连续两年受重伤影响争冠节奏成为核心论据。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "weekday": "周二",
     "heat_level": "高热",
