@@ -328,92 +328,7 @@
     .tag-media { background: var(--blue-soft); color: var(--blue); }
     .tag-rumor { background: var(--amber-soft); color: var(--amber); }
     .tag-community { background: var(--purple-soft); color: var(--purple); }
-    .tag-douyin { background: rgba(254, 44, 85, 0.16); color: #fe2c55; }
-    .tag-new { background: var(--green-soft); color: var(--green); }
-    .tag-stay { background: var(--amber-soft); color: var(--amber); }
-    .tag-delta { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
-    .tag-featured { background: var(--purple-soft); color: var(--purple); }
     .tag-team { background: var(--bg); color: var(--text-muted); border: 1px solid var(--border); }
-
-    /* Douyin Hot View */
-    .dy-metrics {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 10px 0 14px;
-    }
-
-    .dy-metric {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 5px 10px;
-      font-size: 12.5px;
-      color: var(--text);
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .dy-metric span.muted {
-      color: var(--text-muted);
-      font-size: 11.5px;
-    }
-
-    .dy-comments-box {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--purple);
-      border-radius: var(--radius-sm);
-      padding: 12px 14px;
-      margin-bottom: 12px;
-    }
-
-    .dy-comments-title {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--purple);
-      margin-bottom: 8px;
-    }
-
-    .dy-comment-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .dy-comment-list li {
-      font-size: 13px;
-      color: var(--text);
-      padding-left: 10px;
-      border-left: 2px solid var(--border-strong);
-    }
-
-    .dy-sentiment {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      margin-top: 8px;
-      padding-top: 8px;
-      border-top: 1px dashed var(--border);
-    }
-
-    .dy-board-tabs {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 16px;
-      flex-wrap: wrap;
-    }
-
-    .dy-empty {
-      background: var(--bg-card);
-      border: 1px dashed var(--border-strong);
-      border-radius: var(--radius);
-      padding: 36px 24px;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 14px;
-    }
 
     .status-select {
       background: var(--bg);
@@ -810,14 +725,13 @@
         <div class="brand-badge">MotoGP</div>
         <div>
           <div class="brand-title">围场情报与选题看板</div>
-          <div class="brand-sub">外网围场简报 + 抖音爆款双轨 · 自媒体选题工作台</div>
+          <div class="brand-sub">每日围场简报 · 自媒体选题工作台</div>
         </div>
       </div>
 
       <div class="controls">
         <div class="nav-tabs">
           <button class="nav-tab active" data-view="daily">每日简报</button>
-          <button class="nav-tab" data-view="douyin">抖音热门</button>
           <button class="nav-tab" data-view="backlog">滚动选题池</button>
         </div>
         <select id="dateSelect" class="date-select" title="切换日期"></select>
@@ -846,33 +760,6 @@
           <div class="panel-title">💬 社区热议风向（Reddit r/motogp）</div>
           <div id="communityPulseList"></div>
         </div>
-      </div>
-    </section>
-
-    <!-- Douyin Hot View -->
-    <section id="douyinView" class="hidden">
-      <div id="douyinHero" class="hero-banner"></div>
-
-      <div class="dy-board-tabs" id="douyinBoardFilters">
-        <button class="filter-pill active" data-board="all">全部双榜</button>
-        <button class="filter-pill" data-board="day">🔥 一天内 · 最多点赞 Top 5</button>
-        <button class="filter-pill" data-board="week">🏆 一周内 · 最多点赞 Top 5</button>
-      </div>
-
-      <div id="douyinDaySection">
-        <div class="section-header">
-          <div class="section-title">🔥 抖音「MotoGP」一天内 · 最多点赞 Top 5</div>
-          <div class="section-hint">已自动过滤游戏实况与装备带货广告</div>
-        </div>
-        <div id="douyinDayGrid" class="top3-grid"></div>
-      </div>
-
-      <div id="douyinWeekSection">
-        <div class="section-header">
-          <div class="section-title">🏆 抖音「MotoGP」一周内 · 最多点赞 Top 5</div>
-          <div class="section-hint">跨天重复视频自动标注「持续霸榜」与点赞增量</div>
-        </div>
-        <div id="douyinWeekGrid" class="top3-grid"></div>
       </div>
     </section>
 
@@ -909,17 +796,13 @@
   <div id="toast" class="toast">已复制到剪贴板</div>
 
   <script src="./data.js"></script>
-  <script src="./douyin_data.js"></script>
   <script>
     const reports = window.MOTOGP_REPORTS || [];
-    const douyinReports = window.MOTOGP_DOUYIN_REPORTS || [];
     const STORAGE_KEY = "motogp_topic_statuses_v1";
     const THEME_KEY = "motogp_dashboard_theme";
 
     let currentView = "daily";
     let currentDateIndex = 0;
-    let currentDouyinDateIndex = 0;
-    let douyinBoardFilter = "all";
     let backlogStatusFilter = "all";
     let backlogQuery = "";
 
@@ -968,15 +851,7 @@
       if (tag.includes("官宣")) return "tag-official";
       if (tag.includes("传闻")) return "tag-rumor";
       if (tag.includes("社区")) return "tag-community";
-      if (tag.includes("抖音")) return "tag-douyin";
       return "tag-media";
-    }
-
-    function formatCount(n) {
-      if (n === null || n === undefined || n === "") return "-";
-      if (typeof n === "string") return n;
-      if (n >= 10000) return (n / 10000).toFixed(1).replace(/\.0$/, "") + "万";
-      return String(n);
     }
 
     function escapeHtml(str) {
@@ -989,16 +864,14 @@
 
     function renderDateSelect() {
       const sel = document.getElementById("dateSelect");
-      const list = currentView === "douyin" ? douyinReports : reports;
-      const activeIdx = currentView === "douyin" ? currentDouyinDateIndex : currentDateIndex;
-      if (!list.length) {
+      if (!reports.length) {
         sel.innerHTML = `<option value="0">暂无日期</option>`;
         return;
       }
-      sel.innerHTML = list.map((r, idx) =>
+      sel.innerHTML = reports.map((r, idx) =>
         `<option value="${idx}">${escapeHtml(r.date)} ${r.weekday ? "(" + escapeHtml(r.weekday) + ")" : ""}</option>`
       ).join("");
-      sel.value = String(Math.min(activeIdx, list.length - 1));
+      sel.value = String(Math.min(currentDateIndex, reports.length - 1));
     }
 
     function renderDaily() {
@@ -1121,177 +994,11 @@
       `).join("");
     }
 
-    function renderDouyinCard(item, boardType) {
-      const topicId = item.id || `dy-${boardType}-${item.video_id || item.rank}`;
-      const st = getStatus(topicId);
-      const statusSelectHtml = `
-        <select class="status-select" data-topic-id="${escapeHtml(topicId)}">
-          ${STATUS_OPTIONS.map(o => `<option value="${o.value}" ${o.value === st ? "selected" : ""}>${o.label}</option>`).join("")}
-        </select>
-      `;
-
-      const statusBadge = item.is_returning
-        ? `<span class="tag tag-stay">🔥 持续霸榜</span>` + (item.likes_delta > 0 ? `<span class="tag tag-delta">+${escapeHtml(formatCount(item.likes_delta))}赞</span>` : "")
-        : `<span class="tag tag-new">🆕 新晋</span>`;
-
-      const categoryBadge = item.category ? `<span class="tag tag-media">${escapeHtml(item.category)}</span>` : "";
-      const featuredBadge = item.featured_in_pool ? `<span class="tag tag-featured">⭐ 已入选选题池</span>` : "";
-
-      const commentsHtml = (item.top_comments && item.top_comments.length) || item.comment_sentiment ? `
-        <div class="dy-comments-box">
-          <div class="dy-comments-title">💬 高赞热评与评论区情绪</div>
-          ${(item.top_comments && item.top_comments.length) ? `
-            <ul class="dy-comment-list">
-              ${item.top_comments.map(c => `<li>${escapeHtml(c)}</li>`).join("")}
-            </ul>
-          ` : `<div style="font-size:12.5px;color:var(--text-muted);">历史已抓取，今日跳过详情页以降低风控</div>`}
-          ${item.comment_sentiment ? `<div class="dy-sentiment">🎯 情绪洞察：${escapeHtml(item.comment_sentiment)}</div>` : ""}
-        </div>
-      ` : "";
-
-      const hooksHtml = (item.video_hooks || []).map(h => `
-        <div class="hook-item">
-          <div class="hook-top">
-            <span class="hook-angle">${escapeHtml(h.angle || "借鉴切入角")}</span>
-            <button class="copy-btn" data-copy="${escapeHtml(h.title)}">复制标题</button>
-          </div>
-          <div class="hook-title">${escapeHtml(h.title)}</div>
-          ${h.note ? `<div class="hook-note">${escapeHtml(h.note)}</div>` : ""}
-        </div>
-      `).join("");
-
-      return `
-        <article class="story-card">
-          <div class="story-top">
-            <div class="story-title-wrap">
-              <div class="rank-badge">${item.rank}</div>
-              <div>
-                <h2 class="story-title">${escapeHtml(item.title)}</h2>
-                <div class="tag-row">
-                  ${statusBadge}
-                  ${categoryBadge}
-                  ${featuredBadge}
-                  <span class="tag tag-team">👤 ${escapeHtml(item.author || "未知作者")}</span>
-                  ${item.publish_time ? `<span class="tag tag-team">🕒 ${escapeHtml(item.publish_time)}</span>` : ""}
-                </div>
-              </div>
-            </div>
-            ${statusSelectHtml}
-          </div>
-
-          <div class="dy-metrics">
-            <div class="dy-metric">👍 <strong>${escapeHtml(formatCount(item.likes))}</strong> <span class="muted">点赞</span></div>
-            <div class="dy-metric">💬 <strong>${escapeHtml(formatCount(item.comments))}</strong> <span class="muted">评论</span></div>
-            <div class="dy-metric">⭐ <strong>${escapeHtml(formatCount(item.collects))}</strong> <span class="muted">收藏</span></div>
-            <div class="dy-metric">↗️ <strong>${escapeHtml(formatCount(item.shares))}</strong> <span class="muted">转发</span></div>
-            ${item.url ? `<a class="source-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;">去抖音看原视频 ↗</a>` : ""}
-          </div>
-
-          <div class="story-body">
-            <div>
-              ${item.viral_reason ? `
-                <ul class="facts-list">
-                  <li><strong>爆点拆解：</strong>${escapeHtml(item.viral_reason)}</li>
-                </ul>
-              ` : ""}
-              ${commentsHtml}
-            </div>
-            <div class="hooks-panel">
-              <div class="hooks-header">
-                <span>🎬 你的账号可借鉴切入角</span>
-              </div>
-              ${hooksHtml || `<div style="font-size:12.5px;color:var(--text-muted);">暂无切入角建议</div>`}
-            </div>
-          </div>
-        </article>
-      `;
-    }
-
-    function renderDouyin() {
-      const report = douyinReports[currentDouyinDateIndex];
-      if (!report) {
-        document.getElementById("douyinHero").innerHTML = `
-          <div>
-            <div class="hero-meta"><span>📱 抖音 MotoGP 热门双榜</span></div>
-            <div class="hero-text">暂无抖音抓取数据。等待定时任务运行或首次实测抓取完成后，这里将展示每日「一天内 Top 5」与「一周内 Top 5」爆款榜单。</div>
-          </div>
-        `;
-        document.getElementById("douyinDayGrid").innerHTML = `<div class="dy-empty">暂无一天内榜单数据</div>`;
-        document.getElementById("douyinWeekGrid").innerHTML = `<div class="dy-empty">暂无一周内榜单数据</div>`;
-        return;
-      }
-
-      const dayList = report.day_top5 || [];
-      const weekList = report.week_top5 || [];
-      const allVideos = [...dayList, ...weekList];
-      const newCount = allVideos.filter(v => !v.is_returning).length;
-      const featuredCount = allVideos.filter(v => v.featured_in_pool).length;
-
-      document.getElementById("douyinHero").innerHTML = `
-        <div>
-          <div class="hero-meta">
-            <span>📱 抖音搜索「${escapeHtml(report.keyword || "MotoGP")}」</span>
-            <span>📅 ${escapeHtml(report.date)} ${escapeHtml(report.weekday || "")}</span>
-            ${report.scraped_at ? `<span class="heat-pill">抓取于 ${escapeHtml(report.scraped_at)}</span>` : ""}
-          </div>
-          <div class="hero-text">${escapeHtml(report.overview || "当日抖音 MotoGP 热门视频双榜已更新。")}</div>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-box">
-            <div class="stat-num">${dayList.length}</div>
-            <div class="stat-label">一天内榜</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num">${weekList.length}</div>
-            <div class="stat-label">一周内榜</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num">${newCount}</div>
-            <div class="stat-label">新晋视频</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num">${featuredCount}</div>
-            <div class="stat-label">精选入池</div>
-          </div>
-        </div>
-      `;
-
-      document.getElementById("douyinDaySection").classList.toggle("hidden", douyinBoardFilter === "week");
-      document.getElementById("douyinWeekSection").classList.toggle("hidden", douyinBoardFilter === "day");
-
-      document.getElementById("douyinDayGrid").innerHTML = dayList.length
-        ? dayList.map(item => renderDouyinCard(item, "day")).join("")
-        : `<div class="dy-empty">过去 24 小时内暂无符合条件的高赞 MotoGP 视频</div>`;
-
-      document.getElementById("douyinWeekGrid").innerHTML = weekList.length
-        ? weekList.map(item => renderDouyinCard(item, "week")).join("")
-        : `<div class="dy-empty">过去一周内暂无符合条件的高赞 MotoGP 视频</div>`;
-    }
-
     function renderBacklog() {
       const allItems = [];
       reports.forEach((r, rIdx) => {
         (r.top3 || []).forEach(item => {
           allItems.push({ ...item, date: r.date, reportIndex: rIdx, sourceView: "daily" });
-        });
-      });
-      douyinReports.forEach((r, rIdx) => {
-        const seen = new Set();
-        [...(r.day_top5 || []), ...(r.week_top5 || [])].forEach(v => {
-          if (!v.featured_in_pool) return;
-          const key = v.video_id || v.id || v.title;
-          if (seen.has(key)) return;
-          seen.add(key);
-          allItems.push({
-            id: v.id || `dy-${r.date}-${key}`,
-            title: v.title,
-            tags: ["抖音爆款", ...(v.category ? [v.category] : [])],
-            team_focus: `抖音 · @${v.author || "博主"}`,
-            video_hooks: v.video_hooks || [],
-            date: r.date,
-            reportIndex: rIdx,
-            sourceView: "douyin"
-          });
         });
       });
       allItems.sort((a, b) => String(b.date).localeCompare(String(a.date)));
@@ -1354,14 +1061,10 @@
         btn.classList.toggle("active", btn.dataset.view === view);
       });
       document.getElementById("dailyView").classList.toggle("hidden", view !== "daily");
-      document.getElementById("douyinView").classList.toggle("hidden", view !== "douyin");
       document.getElementById("backlogView").classList.toggle("hidden", view !== "backlog");
       document.getElementById("dateSelect").classList.toggle("hidden", view === "backlog");
       if (view === "backlog") {
         renderBacklog();
-      } else if (view === "douyin") {
-        renderDateSelect();
-        renderDouyin();
       } else {
         renderDateSelect();
         renderDaily();
@@ -1380,21 +1083,8 @@
     });
 
     document.getElementById("dateSelect").addEventListener("change", e => {
-      if (currentView === "douyin") {
-        currentDouyinDateIndex = Number(e.target.value);
-        renderDouyin();
-      } else {
-        currentDateIndex = Number(e.target.value);
-        renderDaily();
-      }
-    });
-
-    document.getElementById("douyinBoardFilters").addEventListener("click", e => {
-      const btn = e.target.closest(".filter-pill");
-      if (!btn) return;
-      douyinBoardFilter = btn.dataset.board;
-      document.querySelectorAll("#douyinBoardFilters .filter-pill").forEach(p => p.classList.toggle("active", p === btn));
-      renderDouyin();
+      currentDateIndex = Number(e.target.value);
+      renderDaily();
     });
 
     document.getElementById("themeToggle").addEventListener("click", () => {
@@ -1424,13 +1114,8 @@
       const jump = e.target.closest("[data-jump-report]");
       if (jump) {
         e.preventDefault();
-        const targetView = jump.dataset.jumpView || "daily";
-        if (targetView === "douyin") {
-          currentDouyinDateIndex = Number(jump.dataset.jumpReport);
-        } else {
-          currentDateIndex = Number(jump.dataset.jumpReport);
-        }
-        switchView(targetView);
+        currentDateIndex = Number(jump.dataset.jumpReport);
+        switchView("daily");
       }
     });
 
