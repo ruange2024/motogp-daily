@@ -3,6 +3,181 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-10",
+    "weekday": "周四",
+    "heat_level": "高热",
+    "overview": "休赛期话题热度丝毫不减：马奎斯原定 12 月 12 日在巴塞罗那举办的十冠暨退役车迷庆典因涌入超 5 万人抢票（远超 1 万人安全上限），被迫紧急延期至 2027 加泰罗尼亚大奖赛；罗西与阿戈斯蒂尼的 2015 恩怨再度升级，罗西童年挚友梅兰德里发长视频痛心呼吁“帮帮这个正在受苦的人”；赛道上，宾德、米勒、莫比德利三位前 MotoGP 名将正式亮相 WSBK 瓦伦西亚首测，此外杜卡迪被曝开出约 500 万欧元买断方案撬动劳尔·费尔南德斯、林斯正式告别 15 年 GP 生涯。",
+    "top3": [
+      {
+        "id": "2026-12-10-1",
+        "rank": 1,
+        "title": "人气太炸！超 5 万车迷挤爆 1 万人上限，马奎斯巴塞罗那十冠退役庆典被迫延期至 2027 加泰站",
+        "tags": ["官宣", "权威媒体"],
+        "team_focus": "杜卡迪 / 马奎斯",
+        "summary": [
+          "马克·马奎斯官方车迷会“We Are 93”联合加泰罗尼亚赛道宣布，原定于 12 月 12 日举行的第十冠暨退役公众庆典因安全考量正式延期至 2027 年加泰罗尼亚大奖赛周末。",
+          "该免费活动原计划由马奎斯领衔 500 辆摩托组成车队巡游并登台与车迷互动，主办方虽已将场地安全上限从最初的 5000 人扩容至 10000 人，但线上抢票排队瞬间涌入超过 50000 名车迷。",
+          "鉴于人流规模远超赛道安全承载极限，所有 12 月 12 日已发放门票全部作废，主办方承诺将在明年加泰罗尼亚站期间以更大规模重启这场传奇告别仪式。"
+        ],
+        "quote": {
+          "speaker": "Marc Márquez（谈及十冠车迷庆典初衷）",
+          "en": "Winning my tenth world title is something very special. That's why I wanted to celebrate it properly and share this moment with the people who have always been there for me. For me, the fans are an integral part of everything I've achieved, and I'm thrilled to be able to share this moment with them.",
+          "zh": "赢得第十个世界冠军意义非凡。正因如此，我才希望能好好庆祝，并与一直陪伴我的人分享这一刻。对我而言，车迷是我所有成就不可或缺的一部分。"
+        },
+        "video_hooks": [
+          {
+            "angle": "顶流效应 / 反差爽点",
+            "title": "退役了反而把赛道服务器挤爆？5 万人抢 1 万张票，马奎斯官方十冠庆典紧急叫停改期！",
+            "note": "用“5 万人挤爆免费庆典”直观展现马奎斯在西班牙与全球车迷心中的统治级号召力，适合搭配夺冠巡游规划与车迷热评。"
+          },
+          {
+            "angle": "情怀收尾",
+            "title": "从低谷到第十冠功成身退，为什么马奎斯连一场普通庆典都能变成“安全警报”？",
+            "note": "串联马奎斯近几年伤病复出到十冠退役的曲线，情绪共鸣拉满。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-GBrv1PBITHYQzOy_H7cHUHJX9X-OLGGTJk8Jg0FiAV4dXWnII5YFX0sHN2TQR9CVU7xm_gaETfi0qKXRxuS6jJ4PYbY5Y-qp9kz4y408OSJtm4u6norXB4_owcn9y2w1kBqZyOQ6G7GRH8nC3aMeKC8yT2In6jiXGEI5m0Dr9outVt-dvafMI0CRYy2DgLbNS_PyUDuc9D2AeqmkAV3lDyf1xbCDpyw="
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN76qjB6Kci17vZGkGRR1K27GQYI7I50whwzMslhRCzGXtJzq_EKrJPOb5R2L1BSlAAgzP8ddZanoYUXL6jZOO54wvdYaQaJtpm9aUSJxUcmPbSvLFowQho0LiKOt5e7zEY0zjiZCauLL8gGIedkpA8vd_5ry2V_gsNXnSlu8hqKdp2Q=="
+          },
+          {
+            "name": "GPblog",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHQZHAbQW957ee7fJbs6KSwK9A40KsHGm6D0VnFLQPcv64uVvfHulQoaOyAVSRw93uYnEdEd3t7iEe42FsB_JmBmqlc_4QdSBzA3outS8UXx9nyOSxmpnBD5ahSl-uk8RgdsQkKV8Ub2DmJ6wiDsEKzP114tYFPrbrp6N78H6Anm9Fdx0uSEx0dWMu0w=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-10-2",
+        "rank": 2,
+        "title": "罗西“痛苦论”引爆围场共情！童年挚友梅兰德里发声呼吁：他深陷执念，请身边人帮帮他",
+        "tags": ["权威媒体", "后续进展", "社区热议"],
+        "team_focus": "VR46 / 围场传奇",
+        "summary": [
+          "继罗西爆粗回怼阿戈斯蒂尼、后者回应称“震惊且难过”后，曾与罗西同场竞技多年的前 MotoGP 分站冠军、童年好友马尔科·梅兰德里（Marco Melandri）公开发布长视频加入讨论。",
+          "梅兰德里直言，罗西在马奎斯十冠退役后仍对 2015 年往事耿耿于怀、情绪失控，让他看到的不再是当年统治赛场的“食人魔”和冠军车手，而是一个“正在受苦（suffering）、经历艰难时期的人”。",
+          "他公开呼吁罗西身边的亲友介入开导，帮助这位传奇真正放下心结、享受自己的历史地位；这番“走心视角”迅速把原本火药味十足的口水战推向心理与情怀深层讨论。"
+        ],
+        "quote": {
+          "speaker": "Marco Melandri（前 MotoGP 车手 / 罗西昔日好友，回应罗西近期言论）",
+          "en": "He is a man who is suffering; I no longer see the pilot, the 'cannibal', the one who, when he won, would exalt the crowds like a madman, but I see a person who is going through a really difficult period... I hope that those close to Rossi can help him.",
+          "zh": "他是一个正在受苦的人；我在他身上再也看不到那个车手、那个“食人魔”、那个赢下比赛就能像疯子一样点燃全场的冠军了，我看到的是一个正在经历极其艰难时期的人……希望罗西身边的人能帮帮他。"
+        },
+        "video_hooks": [
+          {
+            "angle": "人物深度 / 连续剧第三集",
+            "title": "骂完阿戈斯蒂尼之后，连昔日老友都看不下去了！梅兰德里痛心喊话：现在的罗西其实很痛苦",
+            "note": "比单纯搬运互怼更有温度和高级感，用“老友劝解”视角切入，能同时吸引理智粉和吃瓜路人，评论区讨论质量极高。"
+          },
+          {
+            "angle": "冠军心理剖析",
+            "title": "为什么功成名就依然放不下 2015？从罗西到梅兰德里的叹息，顶级胜负欲到底有多残酷",
+            "note": "从竞技心理学角度解读传奇车手退役后的执念，避免站队引战，适合做中长视频精品。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbBfnwEY8muAxca_O-J9krdYxoU2N0hjjwrh6gJH7tEsAuvIK4u0p3p0KeJ9s7U-UrwUzttouK8yAXvHezx72DSHQ1aYx6y1_Epah1beKSziofJCCHSfybLaLTVpyF5DOhPXWshxlGwHj4wKLmLHe8SAnTfuxVShraDgxKSlAZJhN09M3-4JitQO7b1Hcw82jHUZmaEyBgLd3ixg=="
+          },
+          {
+            "name": "Sportrik / 意媒援引",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElXMXJ8t3VkieiP9YKXSAMRLiAxWVsLhxCGw6XTyaN9s-gWb0J40GGLEGV7v8oP5p71GpFVoisIh8YxlRdngstkh0_ZoOVzIInjY7vMWGsFw4bdLCydliXpvvhGWCsUTMp75V2ZUmZzvxqGIu79-j8cF4stFisLvyKrnTt18tjCv8p4VA3KUaaFcXcYdz0HXeipi9v"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-10-3",
+        "rank": 3,
+        "title": "MotoGP 降维军团亮相 WSBK 瓦伦西亚首测！米勒骑雅马哈 R1 飙至第二，莫比德利弃 21 换回 12 号",
+        "tags": ["权威媒体", "明星跨界"],
+        "team_focus": "跨界焦点 / 雅马哈 / 杜卡迪 / 宝马",
+        "summary": [
+          "12 月 9 日至 10 日，告别 MotoGP 顶级组的三位名将——杰克·米勒（雅马哈 R1）、弗兰科·莫比德利（Aruba.it 杜卡迪 V4R）与布拉德·宾德（宝马 M 1000 RR）——在瓦伦西亚赛道完成 WSBK 官方/私人冬季首测。",
+          "在早晨赛道温度仅 8°C 的严寒条件下，刚转战雅马哈 WSBK 厂队的杰克·米勒迅速兑现铃鹿 8 耐驾驶底蕴，首日即杀出全场第二的惊艳圈速（仅次于萨姆·洛斯的 1:32.126）；莫比德利名列第六，宾德专注适应宝马电控暂列第 11。",
+          "此外，随 2027 WSBK 参赛名单公布，莫比德利确认放弃 MotoGP 生涯长期使用的 21 号，重新披回 2013 年助其夺得欧洲 Superstock 600 冠军的初心号码 12 号。"
+        ],
+        "quote": {
+          "speaker": "WSBK 2027 参赛名单及莫比德利号码变更说明（Crash.net / WorldSBK.com）",
+          "en": "Franco Morbidelli has switched his career-long #21 race number to #12 for his move to factory Ducati in WorldSBK, reclaiming the number he used when winning the 2013 European Superstock 600 title.",
+          "zh": "弗兰科·莫比德利在加盟杜卡迪 WSBK 厂队后，将职业生涯沿用的 21 号改为 12 号，重新启用自己 2013 年夺得欧洲 Superstock 600 冠军时的号码。"
+        },
+        "video_hooks": [
+          {
+            "angle": "跨界首秀 / 车迷情怀",
+            "title": "米勒第二、莫比德利换回 12 号！三位 MotoGP 名将集体转战 WSBK，首测直接把老牌选手看愣了？",
+            "note": "把米勒、莫比德利、宾德同框打包，顺带科普碳刹换钢刹、原厂衍生车和倍耐力胎的差异，老车迷必看。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIq7TOExCjY__duJ_7ryob-Yoam9njoRcJTlvVr4EzraAi_n9DbQosbb8QFJ2qICvG04SJian9VfUjnl_8j01aa9Mwy3lVlVNWaLrGc2Jjdxo-pqZOJkMMc4l_o0aCiRZX9opZ514qVJpY4w_aM2PGtaZj4iaqqEVolQMqztfGFshxqhnDNInv31G9vtk_m0JX2aN9T6NBRSLkgsrne86_4-h0877tWCY="
+          },
+          {
+            "name": "Crash.net (号码揭秘)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYw-9YFebBVHQUuNQWlOen1YQTS8Ye0sHcDUGoz7Rmh1_C7M3CKj6rFLpYZv32TRmswAAlz7aNMT8aAluRjb4ofNyYPiYFfU8oPKKU6TXpokRGfv8z-V5tGccnwH1kzQmvpSxc219hA-GV5_28zpHDDC_TzVtTTXyU4meVY6W3dqNqsZOJgclk0oiHMjFbolV8OWbV2UXqwiWbVSgwThLpzAfKntAUzjg0Ww=="
+          },
+          {
+            "name": "WorldSBK.com",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQoANCfqt424TVO-0XHul8q3eeeS9Rsc5_WPh-x8qHFD-4y_ALmQhzxBJ8KeWOqcqq-m4GuZW0wyjVrnrivFbgBfyp2Txnw_AiJL33NSUwxMFO0r5QqO6Mvh4MGXa3VLBA-orposgc3mOe2M1i6okrMG3fw-6GCia8lNS24IYqSyhlhx1QVzcualbTpGn-qygATfwjXe3C6x3YcJRg_YbPZQ6ec8EHEkM="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "杜卡迪抢人 · 后续进展",
+        "title": "传杜卡迪同意支付约 500 万欧元买断费，劳尔·费尔南德斯转会僵局现突破",
+        "detail": "据 GPOne 等意媒披露，随着马奎斯退役腾出巨额薪资空间，杜卡迪据传已与 Trackhouse 就约 500 万欧元的赔偿买断方案达成意向，为劳尔·费尔南德斯搭档阿科斯塔铺路，目前静待正式签字。",
+        "source_name": "Corsedimoto",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwHWT5QInaxe4D7csOwPp_BqMfb2UYH6n14lpDk3dwaGeShXZla-0OjxJaqkt6TkRrRBhrqSgyfCGu2_s7lSMree8Un2ZcQetn9S0wys02uO436RswqmUlWKDh0IcExoNk4ycqSxQpepH2A5XY7JxfVhNV6XmP1SlNsX1OMW9BVhdhbu6LjmDdGkeSAkMk-sSLxlI2UBjX-TSmUDdrjTI6V5b__gSGRUG3B8wJjHwmWqaf72d9"
+      },
+      {
+        "category": "车手告别 · 雅马哈",
+        "title": "亚历克斯·林斯正式结束 15 年 GP 生涯：拒绝 WSBK 邀约，“雅马哈岁月很糟但我从未放弃”",
+        "detail": "6 届顶级组分站冠军亚历克斯·林斯在瓦伦西亚正式退役告别赛场，尽管收到多份 2027 WSBK 合同邀约，他仍决定完全离开摩托车赛事去开启全新个人计划，并坦言效力雅马哈时期成绩很糟但自己拼到最后。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjWiEUuB0bOw_-IQPurixeppCqzS_ebpLLGicGiHkq10jH1yomp9HbBhujDimb1joqyJh5FU1TAmjOvd0ES-UeASiuihoD75YLY5hJIM4bMxENekhMyvuTjtphUDioqiLOiJjSefJfRZgph0khIsbgCsABdDWQyN0aP7iaUJIBXYgWtH7LC1QStkUAv3vlQWVi-kvePVFY"
+      },
+      {
+        "category": "跨界动向",
+        "title": "达尼洛·佩特鲁奇官宣 2027 重返 MotoAmerica，加盟 Attack Performance 雅马哈车队",
+        "detail": "雅马哈美国分部正式签下前 MotoGP 分站冠军佩特鲁奇，他将于 2027 赛季搭档肖尔茨驾驶雅马哈 YZF-R1 征战美国超级摩托车锦标赛，这也是其自 2009 年以来首次重骑雅马哈赛车。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIN6OS36FcSct5Ddb0prnFVDRTzJ9ElXuBemPufSe3_gTgdpVvoc6hPQa9SoM-ixCNzh5k3f1w_C08uzErG9hyIk75l83fyKIQVvnn2jww3rPZM9wQzpXzbL4jB2Xc768aiKh93i2-9qacQfWdA5qETlVxFNqaC7xvjTZAvCzficaYBXSM7SNogjBHc_Ha4qN_lp5RKw=="
+      },
+      {
+        "category": "官方内容 · 本田动向",
+        "title": "MotoGP 官网发布 2026《最佳未公开花絮》；扎尔科盛赞本田 850cc 新车 RC214V",
+        "detail": "MotoGP.com 发布 2026 赛季下半程幕后未公开名场面合集；另一方面，本田新赛季 850cc 原型车正式定名 RC214V，试驾后的扎尔科盛赞日本工程师交出的答卷“让一切变得更轻松了”。",
+        "source_name": "MotoGP.com",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFEgzxkQfkKtHCqujSIMBF_07QkmICbRBsQtWgehbJur5Ljtl15Y_RNrVppwMVkawLKKE1HaYCLsOvvPiFmBxlXwIDQcn_-XKItbnVYXKdaU0KwUTxN9N4RadghTNUztp_WoFgYx5DaDg64vVJ4oLnsDmqVyyhs-qePPaPqA1KHqdtHcbqN97mVPGxAltiYbq1ZYh3NeMsW5DTA0ZM-FRn4Bx2e4eGfYY="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "5 万人挤爆马奎斯庆典引爆感叹",
+        "heat": "爆",
+        "summary": "针对巴塞罗那十冠退役庆典因 5 万车迷涌入被迫延期，r/motogp 与社媒评论区一边调侃主办方“严重低估 93 号影响力”，一边期待 2027 加泰站迎来史诗级万人告别大场面。"
+      },
+      {
+        "topic": "梅兰德里“痛苦论”引发传奇心态反思",
+        "heat": "爆",
+        "summary": "随着梅兰德里公开称罗西“正在受苦”，社区风向从纯站队互撕转向更深层的讨论——不少老车迷认同罗西需要放下 2015 心结，但也有粉丝认为外人无权替当事人和解。"
+      },
+      {
+        "topic": "WSBK 变“MotoGP 名将收容所”？",
+        "heat": "热",
+        "summary": "看着米勒、莫比德利、宾德同框在瓦伦西亚试骑 WSBK 战车，车迷戏称明年 WSBK 含金量暴涨，同时热议没有空气动力学黑科技和碳刹后，三位 GP 悍将谁能最快适应。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "weekday": "周三",
     "heat_level": "高热",
