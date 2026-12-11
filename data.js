@@ -3,6 +3,186 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-11",
+    "weekday": "周五",
+    "heat_level": "高热",
+    "overview": "第 12 届罗西“冠军百公里”平道泥地赛今日在塔武利亚 VR46 牧场正式揭幕（12 月 11-12 日），明年将代表杜卡迪出战的阿科斯塔领衔 46 位横跨 MotoGP、WSBK 与曼岛 TT 的群星赴约，成为冬歇期最热闹的围场焦点；本田 HRC 领队阿尔贝托·普伊格坦承 2026 战绩滑坡源于早早将核心研发资源倾注 850cc 新车，并对比点评马里尼“像块表”、米尔“更具爆发力”；此外，杜卡迪“二号红车”人选风向再生波澜，WSBK 冠军布莱加金句回应“宁可在 VR46 拿第五庆祝，也不想去厂队哭”，马奎斯骑黑色杜卡迪 Scrambler 驶入皇宫见国王、Toprak 力挺雅马哈 850cc 计划等热点同步刷屏。",
+    "top3": [
+      {
+        "id": "2026-12-11-1",
+        "rank": 1,
+        "title": "第 12 届罗西“冠军百公里”今日在塔武利亚开战！阿科斯塔空降 VR46 牧场，46 位群星跨界同台",
+        "tags": ["权威媒体", "社区热议"],
+        "team_focus": "VR46 / 杜卡迪 / 全围场",
+        "summary": [
+          "由瓦伦蒂诺·罗西主办的第 12 届“冠军百公里”（100 km dei Campioni）平道泥地赛于 12 月 11 日至 12 日在意大利塔武利亚 VR46 牧场正式拉开帷幕，今日率先展开练习赛与经典的“美式淘汰赛”（Americana），明日上演双人组队接力百公里正赛。",
+          "本届赛事集结了 46 位跨界顶尖车手：除东道主罗西与 VR46 学院班底（贝泽基、马里尼、莫比德利、迪吉安南托尼奥）外，明年转投杜卡迪厂队的超级新星佩德罗·阿科斯塔也重磅空降参赛。",
+          "豪华名单还囊括 Moto2 冠军曼努埃尔·冈萨雷斯、Moto3 冠军大卫·阿隆索、WSBK 冠军尼科洛·布莱加、刚退役的亚历克斯·林斯，以及盖伊·马丁、彼得·希克曼、戴维·托德等曼岛 TT 公路赛传奇。"
+        ],
+        "quote": {
+          "speaker": "Valentino Rossi（第 12 届“冠军百公里”揭幕抵达 VR46 牧场受访）",
+          "en": "We are ready, the atmosphere is wonderful, and today is especially a great day because it's not too cold, there's even a bit of sun, so it's nice to start... Let's see how it goes and immediately welcome the riders who came to visit us. It begins, let's go!",
+          "zh": "我们已经准备好了，现场氛围棒极了，今天天气也特别给力，不算太冷还有点阳光，是个很棒的开局……让我们看看接下来怎么比，也第一时间欢迎前来做客的车手们。比赛开始了，出发！"
+        },
+        "video_hooks": [
+          {
+            "angle": "跨界聚会 / 玩法科普",
+            "title": "阿科斯塔都去罗西牧场踢馆了！46 位世界冠军+曼岛 TT 大神混战，这比赛比正赛还好玩？",
+            "note": "盘点 46 人阵容中的 MotoGP、WSBK 与曼岛 TT 大神同框反差，顺便科普“美式淘汰赛”与每 5 圈换人的双人耐力泥地规则。"
+          },
+          {
+            "angle": "舆论反差吃瓜",
+            "title": "前脚刚回怼完阿戈斯蒂尼，后脚笑眯眯迎接阿科斯塔！罗西塔武利亚牧场今天有多热闹？",
+            "note": "巧妙把前几天的 2015 口水战和今天牧场阳光开赛的画面串联，话题度与轻松感兼备。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwR6S4sg7hLboqHnhDpng6vvtq_P4jpCxPlqdM48I39rIBYVZbY9XrOWpvFvU1RC1eOrbXQOQXfSKBAyDKAyv7DeLHV9JNsBG6JApBNKGrYdGKNwN3lrxT-bfg4p6S-Uv438WqmIvH9hmTaulN7urKOBsNCmsXBnmI9UdFjhM5a9Bs-1mR2LX61xuVVYFo-Oi5YfC91E4Us4sTZ3pohM5GNfTw87Wq"
+          },
+          {
+            "name": "Motorsport.com",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOS_wu3qVmzEKuUo9D3Q95PXzam8lmRGtyZQpKNuIQDbMX7FajJiaO42soWcQEUCwlaDQh4yY9rgnR27JoOw-Y3SyLeyuCL2s6JXIK82VQTM4iL2wEJoKl1rw6GRrleVJE5fFiIU0roMKxAsHd5luLB9gNr6t1UmpQceFHuTRnG3f4tCFPrPotwp1D-yJWvtbVB7RWii3x9wGyxGFAxRi6TLo7izhOjBxBQy8f5SCOcfj3JHw="
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjMZDyq7lc8bZVqiNcD4Qf9rDmdrZjEzafdVHlAhKzfRczK7BPafmMmI9PEmskrvmpnKTjy5yHjCq9Pdm5mYam90rhjEzCUxm5Il8OSqsdjUL7TnQ0MR8D_HRxCE7YIvV5gcRPEEUSr4GtwuD-92v2qaSxfpWI0GQnGARydR5HT13FwYPmXFf8j-NOIVimdQ=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-11-2",
+        "rank": 2,
+        "title": "本田领队普伊格揭秘 2026“战略性牺牲”：全力押宝 850cc 新规致成绩倒退，盛赞马里尼“像块表”",
+        "tags": ["权威媒体", "深度复盘"],
+        "team_focus": "本田 HRC",
+        "summary": [
+          "即将转任 HRC 高级顾问的本田厂队领队阿尔贝托·普伊格（Alberto Puig）接受 Crash.net 年终深度专访，坦承本田 2026 赛季战绩未达预期——制造商积分滑落至 203 分且全年仅拿到 1 次冲刺赛领奖台，总积分最高的卢卡·马里尼仅排第 13。",
+          "普伊格直言末代 RC213V 赛车其实比前代“更成熟且更好了一点”，成绩之所以不升反降，是因为 HRC 早早就把绝大部分厂队研发资源全力抽调去攻坚 2027 年 850cc 新车项目。",
+          "复盘车手表现时，普伊格给出鲜明画像：盛赞卢卡·马里尼稳定性“像一块精准的钟表”，总能安全完赛取分并带回关键数据；而琼·米尔自米萨诺后深受身体伤病困扰且摔车偏多，但状态上来时“更具爆发力”。"
+        ],
+        "quote": {
+          "speaker": "Alberto Puig（本田 HRC 车队领队，Crash.net 年终专访）",
+          "en": "Luca is quite consistent - he's like a watch, no? He's done some good performances, and when he cannot, at least he always brings the bike home, gets points, and that's why I think his consistency is based on that. On the other hand, Joan is more explosive. He's been crashing more, but also when he's fast, he can be fighting for high positions.",
+          "zh": "卢卡非常稳定——他就像一块钟表，不是吗？他跑出过一些很棒的表现，即便没法冲击前列，至少也总能把车带回终点拿到积分。而另一方面，琼更具爆发力；他摔车确实更多，但一旦快起来，就能去争夺靠前的位置。"
+        },
+        "video_hooks": [
+          {
+            "angle": "因果串联 / 爽感闭环",
+            "title": "难怪夸塔拉罗一骑本田 850cc 就全场最快！普伊格亲口承认：今年本田是故意“放水”憋大招",
+            "note": "把普伊格自曝资源全押 850cc，与前几天夸塔拉罗驾驶 RC214V 首测刷紫的爆点连成一线，逻辑闭环极其爽快。"
+          },
+          {
+            "angle": "车手画像对比",
+            "title": "“瑞士表”马里尼 vs “爆破手”米尔：本田用一整年的垫底，换来了怎样的 2027 底牌？",
+            "note": "结合马里尼稳健取分与米尔 2027 转战格雷西尼的动向，剖析日系巨人卧薪尝胆的策略。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUIuO5TULdlePWrDgpC-Bu_rthEhv1vK-nKAwldcmIoJPDiDTPmffFf1V25KrdgxTab-WnHhuByknyK5dceee8grct3-FXReDNnUd_8fv2S4u7aWuFl8W5_K56CcCYDlKxxmG378aEaFazLcMdVmx4XvdMCygvhMdk0lc3na2n1tixPWBeR_aw84jWyZfpcfpkJ3W0KiuQ-182sx4="
+          },
+          {
+            "name": "Crash.net (赛季复盘)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNBK7XvUEb7OEakBknzf2xSUvThfRwKYx8G0OMn03kIR84YylF6RRAcEgnhnCMIw6gcL_WpwfO82CkV--3K2MaAnec-zBcmudCF_3qgiDJAkECRZE4x08S6ouHKnV_p8qImqEg0dJ6zdcrB5OEg3slYHYD2jGFwx1tuOj9f8K340paTfWnhx0k4WQs_soLN712WPDZTUYdf_2b6p0="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-11-3",
+        "rank": 3,
+        "title": "杜卡迪“二号红车”路线之争升温！布莱加金句拒绝拔苗助长：“宁在 VR46 拿第五庆祝，也不去厂队哭”",
+        "tags": ["权威媒体", "后续进展", "车手言论"],
+        "team_focus": "杜卡迪 / VR46",
+        "summary": [
+          "围绕马奎斯退役留下的 2027 杜卡迪厂队空位，意西舆论拉锯愈演愈烈：除跨厂牌强挖 Trackhouse 的劳尔·费尔南德斯外，WSBK 冠军尼科洛·布莱加（Nicolò Bulega）也被意大利媒体视为重要候选。",
+          "布莱加一方面公开支持杜卡迪延续在厂队保留意大利车手的传统，但对于自己是否愿直接跳级接手红车席位，却在年终采访与颁奖礼上给出了极度清醒的降温表态。",
+          "他直言 2027 只是自己的 MotoGP 新秀年，需要空间犯错与成长，“不想承受厂队额外的地狱级压力”；而另一位直签杜卡迪、在瓦伦西亚 850cc 首测速度亮眼的西班牙小将费尔明·阿德格尔目前已锁定随 VR46 出战 2027-2028，厂队最后一块拼图依旧悬念丛生。"
+        ],
+        "quote": {
+          "speaker": "Nicolò Bulega（2027 VR46 车手 / 谈及是否愿意直接升入杜卡迪厂队）",
+          "en": "I would prefer to finish fifth with VR46 and celebrate with the guys, rather than finish fifth in the factory team and go to bed crying.",
+          "zh": "我宁愿代表 VR46 拿到第五名然后和兄弟们一起庆祝，也不愿在厂队拿个第五名然后回房间哭着睡觉。"
+        },
+        "video_hooks": [
+          {
+            "angle": "金句切片 / 人间清醒",
+            "title": "“宁在卫星队拿第五庆祝，不去厂队拿第五哭！”杜卡迪新星一句话，道破红衣席位有多窒息",
+            "note": "布莱加这句比喻极具网感，适合用来解析搭档阿科斯塔的厂队高压生态，以及意大利本土派与西班牙势力的路线分歧。"
+          },
+          {
+            "angle": "候选终极对比",
+            "title": "费尔南德斯被卡合同、布莱加嫌压力大、阿德格尔排第几？杜卡迪 2027 二号车手怎么选",
+            "note": "对比三位候选人的合同阻力、性格意愿和杜卡迪本土传统，适合做一期参与感极强的投票互动。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGomal9eplPHiXTtS032x9SG17vL2jXsMVMDH4n78PvoMH9S8N8C4d5TG-c5BpSrfRM0JeDDes1_8fJTNqxXOMqzFTtMeGCTgC6BL0AfQSyYyPzX3QVkNeUOgtGH33Oysrcer0QnZjH0aikdjKjFr0ihXg1MZRBlPv_K3R45vn8swxjeiQuW-MvnQR_duUU"
+          },
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuL8GSocW9ywUDYIkNNAsXBUUGDWxBK3nt3cx0C3RxhvVG7VAQ9kx3odQeRhy7_B46So4N0JAIjx03uhKU6OFYeqijJlrEqMh3olLE_qNj2TeLNw6m6Yj2yO4Pp0KiayBEnB9TSLCpnvboh-t7fmB2h72jSgLo0tR3xxsH3-PGXrbKHrWyZn6eVEoEishmPCeYRSfSzugGpLR-j5VSaMjTJos="
+          },
+          {
+            "name": "懂球帝 / 意媒援引",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGWHbVFW6ypSQncihPpqXzFFp_nIrTVMAhkjMY6-8VrZ8D8ql8iVh2Yus1wOvkCoMCXXUAp9zGQ6B1M7eV5uAL-f75VhSA3n9LWNpEXiyO6WUqMWZckNP4_gih"
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "马奎斯动态 · 皇室接见",
+        "title": "马奎斯骑黑色杜卡迪 Scrambler 驶入萨苏埃拉宫见国王，笑问“车能停这儿吗？”",
+        "detail": "12 月 10 日，新科十冠退役传奇马奎斯身穿 93 号皮衣、骑黑色杜卡迪 Scrambler 抵达马德里萨苏埃拉宫接受西班牙国王费利佩六世接见；等待时国王打趣“他是不是迷路了”，马奎斯停车后反问“我能把车停在这儿吗”，尽显顶流松弛感。",
+        "source_name": "Grande Prêmio",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGERjolwgzFZWPaoZzMeupDxZTKx1GkRt8_3cY-RU0SngN-TUXGdxMHWL4qGqdkgYCpPlykP5R5Eu0mrXB5nPEA2Ccota_VVhrtIh0tnrcJzSp_9ZphHz4WwcIN2TLPEEZH0h2MPU1l6stGgUCm7o-k6Y3bfJPt-KEgBB5W5j2jYglEiJrDf00jL5_c_y-lOEFfKoGNjHsS7e2WEotfzwZIKwapQNi8VjPBRlbXLJiPjSF5UhDGuIbvdiv7Ustz"
+      },
+      {
+        "category": "Toprak · 雅马哈 Pramac",
+        "title": "肩伤康复期无碍信心，Toprak 力挺雅马哈 850cc 蓝图，2027 搭档格瓦拉冲击反弹",
+        "detail": "虽因印尼站摔车后的肩部手术仍在康复并缺席瓦伦西亚首测，但土耳其中量级天王托普拉克此前已在布尔诺与红牛环试驾过雅马哈 850cc 原型车；2027 赛季他将继续坐镇 Pramac 雅马哈并迎新队友伊赞·格瓦拉。",
+        "source_name": "Grande Prêmio",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1Vj3wDsBb1hM7T6x42lpARD496fK_nCi5J4y6XsPdR32jvrJTzNOt2NzmyVD-npBNgBZE3-MEcvx4FbxsaxwbfeQ8L64BoBAnqNIuxSb1m5AER_558dP5_fwLwZZJOVJf5f9Nah3cCDK_MILLrrVpLYKAJFtgz09kqxesOqjJT1oKuU-OtqmbuaxBO2HgSWoHiMk4xBolwpqGleIpOW3tuPadubm8oUf8lhJhLw=="
+      },
+      {
+        "category": "KTM 阵营 · 后续进展",
+        "title": "维尼亚莱斯告别 Tech3 KTM 后拒急接试车角色，KTM 2027 迎双杜卡迪旧将领衔",
+        "detail": "受 2025 萨克森灵肩伤余波及续约分歧影响，马弗里克·维尼亚莱斯已在冬歇期结束与 Tech3 KTM 的合作，面对杜卡迪等试车手传闻他坦言尚未准备好退居幕后；KTM 2027 厂队则由阿莱克斯·马奎斯与迪吉安南托尼奥接棒。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKn9UyJFINRSMHb90-x2GPcIvQUrVh6ZJ7MkcjLoDziPZ7stPSw2d_grjkm4ZxS3vCwXXWRTFaNOF-oDXwRfOh-j4i9UWz1aLCQE21eZyITI4vb89UIu5DC326QQYrSJJQIkd7qdIMXFBMb19lQoFn7zwhCT4xpcO6jws4tsDaX7gO43CQgfVzLyEi6-qAaq0QLG_180otDN1cHA=="
+      },
+      {
+        "category": "阿普利亚 · 荣誉时刻",
+        "title": "阿戈斯蒂尼为马丁颁 2026“最佳超车奖”，年度亚军贝泽基携强势姿态赴牧场参战",
+        "detail": "尽管近日与罗西隔空交锋不断，84 岁传奇阿戈斯蒂尼仍现身活动为豪尔赫·马丁颁发 2026 赛季最佳超车大奖；而刚助阿普利亚夺得双料冠军、个人拿下年度亚军的贝泽基今日也已现身 VR46 牧场出战百公里大赛。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMVmrQb5FueoFLglwG8jpitZxo-gYi1UhkIC4uLwKw9rzw6uyrbP1LSMyATfFi0V-i6DLEffbmSaIRV6vCnU_ZlIPRu08TaLm6nJHpXoI5p_TIp-7-aODZ8QpbYziINcJcCUFTxeMNIV-0316bTcarOAX2CLcXkSHFNzjoD8EB4BkHfvV_FbS3GmedA3rj2vkGtkHK1NFmjl4A7VfGo2i87vK69AFn2L3smXtUV-9W"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "Toprak 处子季“被赛车耽误”的同情与 2027 期待",
+        "heat": "爆",
+        "summary": "r/motogp 围绕托普拉克（Toprak Razgatlioglu）因伤提前收官的 2026 处子季展开长帖复盘，多数车迷认为直四转 V4 过渡期的雅马哈 M1 拖累了这位 WSBK 天王，普遍看好他在倍耐力轮胎回归 2027 后迎来爆发。"
+      },
+      {
+        "topic": "阿科斯塔赴约 VR46 牧场的微妙化学反应",
+        "heat": "热",
+        "summary": "就在罗西与马奎斯 2015 恩怨再度白热化之际，即将代表杜卡迪开启新时代的阿科斯塔高调亮相 VR46 百公里大赛，网友调侃“昔日宿敌刚谢幕，新一代领军人已经在牧场泥地里和 46 军团打成一片”。"
+      },
+      {
+        "topic": "红牛回归本田与夸塔拉罗告别魔爪引发赞助版图热议",
+        "heat": "热",
+        "summary": "伴随夸塔拉罗转投本田 HRC 在 850cc 首测刷紫，r/motogp 热议其为此告别长期个人赞助商 Monster Energy、迎接红牛重返本田厂队体系背后的商业洗牌。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "weekday": "周四",
     "heat_level": "高热",
