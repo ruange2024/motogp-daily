@@ -3,6 +3,186 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-12",
+    "weekday": "周六",
+    "heat_level": "高热",
+    "overview": "MotoGP 官方重磅公布 2027 赛季全面改制的新版周末时间表：为迎接 850cc 与倍耐力新纪元并错开 F1 直播档期，周五下午新增 15 分钟独立“冲刺排位赛”，周六冲刺赛推迟至 16:00，周日取消传统热身赛并将正赛推迟至 15:00 开跑，瞬间在 r/motogp 掀起激辩；VR46 牧场“冠军百公里”首日战罢，本田车手卢卡·马里尼上演“全满贯”横扫——包揽杆位、冲刺赛与夜间美式淘汰赛三连胜，排位力压贝泽基与阿科斯塔；此外，雅马哈车队总监梅雷加利坦言弃直四改 V4 让车队“丢失了过去全部数据”、全年仅获 113 分创现代最低谷，巴尼亚亚缺席牧场、阿德格尔谈 850cc 抬头等热点同步刷屏。",
+    "top3": [
+      {
+        "id": "2026-12-12-1",
+        "rank": 1,
+        "title": "MotoGP 官宣 2027 周末赛程全面改制：正赛推迟至 15:00、周五新增独立冲刺排位赛、取消周日热身赛！",
+        "tags": ["官宣", "权威媒体", "社区热议"],
+        "team_focus": "全围场 / 自由媒体 / 2027 新规",
+        "summary": [
+          "MotoGP 官方于 12 月 11 日正式发布 2027 赛季全新周末赛程时间表，配合 850cc 引擎、倍耐力轮胎新规及商业版权方自由媒体（Liberty Media）与 F1 的全球转播协调，全面延后标准分站开赛时间并重塑排位结构。",
+          "周五赛道活动推迟至当地时间 12:00 开始，MotoGP 练习赛 15:45 结束后，16:00 立即打响全新的“冲刺赛排位赛”（Sprint Qualifying），使周六冲刺赛与周日正赛拥有完全独立的发车顺位；周六正赛排位赛移至 12:00，英雄通道（Hero Walk）改至周六举行，Tissot 冲刺赛推迟至 16:00。",
+          "周日方面，传统早间热身赛（Warm-Up）被彻底取消（改为正赛前开放 10 分钟维修区供车手多次探路暖胎），Moto3 与 Moto2 分别于 12:00、13:20 起跑，顶级组大奖赛正赛由沿用多年的 14:00 推迟至 15:00；卡塔尔夜赛、奥斯汀、阿森、茂木及新晋阿德莱德街道赛等将保留专属时区特例。"
+        ],
+        "quote": {
+          "speaker": "Carlos Ezpeleta（MotoGP 副 CEO 兼首席体育官，官方声明）",
+          "en": "Working closely with the teams, we have created a schedule that puts the most important moments of the weekend at the heart of the fan experience. Whether fans are joining us at the circuit or watching from around the world, the schedule creates a fuller day of action, more opportunities to engage with the sport and a stronger build-up to the Sprint and Grand Prix.",
+          "zh": "通过与各支车队的密切合作，我们制定了一套将周末最核心时刻置于车迷体验中心的新赛程。无论车迷是在赛道现场还是全球各地收看直播，新时间表都将带来更饱满的赛事日节奏、更多互动机会，以及通往冲刺赛与正赛更强的悬念铺垫。"
+        },
+        "video_hooks": [
+          {
+            "angle": "新规图解 / 国内观众作息影响",
+            "title": "MotoGP 要彻底“F1 化”了？2027 周末大改制：正赛推迟到下午 3 点、周五单开冲刺排位，周日热身赛没了！",
+            "note": "一图梳理周五/周六/周日时间表前后对比，重点解读“双排位赛”对冷门车手和体能的影响，以及国内观众周日晚间熬夜时间变化。"
+          },
+          {
+            "angle": "舆论争议切片",
+            "title": "说是为了避开 F1，结果直接撞上 F1 尾声？MotoGP 2027 新时刻表为什么把外网车迷看急了",
+            "note": "结合 r/motogp 吐槽“周日 15:00 反而和 F1 欧洲站冲线撞车”，讨论自由媒体接手后的商业化取舍。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "MotoGP.com",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUDjN8eN6Gq-zW0XKAMBZvwu0ps2tfdcKTMIOsnZEDHCHwzfFwnod05uBWjBbWCJh0T9XNjZnFY5NNxvYV61vcwi_y0KMKnkQV0Rte8igX8glHc-03Y16y7ptfZFjZA0tS1XG26yst"
+          },
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQzZCoX9aIycdx6xk_SUQGm3aFLBoxGdlZRSX1ozC77EOldjAs4cb8yWXNrporSIw5NjtTw_ceyQggTppzf_VzBMBX6Y3IXPW_XIP-yChoxQpc1dsrq2PBu6-a8zlWap9J2NG9r24R2rWSJcESSESYLFjo2mie_ueP-8CJ_lHRkxfhb4ncM4jkGeCPlIk="
+          },
+          {
+            "name": "The Race",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-7p2v1kecBUIRH_PgsCiT5jQZlZxWlqGXMbUI04puVDWNiDjAjH2RsXaZ2e6F9YGhdb0UcRuvi2JOYY_Nk78ItWMc2tcouX0CeD9Oqb0AN80CZ5BG8zZqwGqTqWCZvHVBJhNwJoIoxnQk3nKj9moDIMpLZQ7Zu63nsvbS7cXl2NMK-hsV2LAnQ5vWIVB90juc7w=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-12-2",
+        "rank": 2,
+        "title": "罗西牧场“冠军百公里”首日战报：卢卡·马里尼上演全满贯横扫！包揽杆位、冲刺赛与美式淘汰赛",
+        "tags": ["权威媒体", "后续进展", "社区热议"],
+        "team_focus": "VR46 / 本田 / 杜卡迪",
+        "summary": [
+          "第 12 届“冠军百公里”（100 km dei Campioni）在塔武利亚 VR46 牧场完成首日全部个人赛程角逐，一如赛前东道主瓦伦蒂诺·罗西的预警，本田厂队车手卢卡·马里尼（Luca Marini）展现出统治级泥地速度，成为名副其实的“牧场之王”。",
+          "在 46 位跨界好手参与的百公里正赛排位中，马里尼力压今年 MotoGP 年度亚军马尔科·贝泽基（第二）以及明年转投杜卡迪厂队的佩德罗·阿科斯塔（第三）强势夺得杆位。",
+          "随后马里尼先是在第二届百公里周末短程冲刺赛（Sprint Race）中率先冲线，又在夜幕灯火下的传统压轴好戏“美式淘汰赛”（Americana）中笑到最后，完成首日“杆位+冲刺+淘汰赛”三冠清台，为今日压轴的 50 圈双人百公里耐力正赛造足声势。"
+        ],
+        "quote": {
+          "speaker": "Sky Sport Italia（援引东道主 Valentino Rossi 对本届牧场头号劲敌的评价）",
+          "en": "The man to beat remains 'The King' Luca Marini — and Marini lived up to the billing with a clean sweep of pole position, the Sprint Race, and the nighttime Americana.",
+          "zh": "（罗西赛前直言）最难击败的人依然是“牧场之王”卢卡·马里尼——而马里尼也用杆位、冲刺赛冠军外加夜间美式淘汰赛的三冠清台兑现了这一称号。"
+        },
+        "video_hooks": [
+          {
+            "angle": "反差人设 / 爽点",
+            "title": "在 MotoGP 开“拖拉机”全年稳如老狗，回罗西牧场直接三冠屠榜！马里尼才是真·牧场隐藏 BOSS？",
+            "note": "把马里尼在本田 2026 当“数据工具人”、被普伊格夸“像块表”的印象，和在牧场横扫贝泽基+阿科斯塔的狂野滑胎画面对比，极具反差感。"
+          },
+          {
+            "angle": "正赛悬念预热",
+            "title": "阿科斯塔排位第三、贝泽基第二，今晚 50 圈双人百公里谁能阻挡“牧场之王”马里尼？",
+            "note": "紧扣今天（12 月 12 日）正赛即将打响的节点，顺带交代卫冕冠军巴尼亚亚缺席的背景。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Sky Sport Italia",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIx_m-LIr4Y_AHFsHHv-YiQdSFuMOu610P6vhRcCzIlj53Stgz_P-E7KOfVWGJxNrfLtTzyQDI7qToJkie2BI0gAjHfPp4drFkVgUGl5R9pNZQrQIlm0d9RVuXpJ6GxAWv4H9kydqbl0euECpDIHbW75qhDx00Q_55q5U0jQ4XS5_-2C4ESaSkMOkaQZZgJfQxDSiPN5cGdNcg3Q=="
+          },
+          {
+            "name": "Il Resto del Carlino",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4_wlq3P7_0LFbeDQ49gbnyhH5y9E2AyUmC5E-a24OXq0bzAV18LRkAWdRDgUDxMS8H0k2jdN819-JJHAe_rUpDf8C8181XccX3uGHezKmgBH8Bc5rT4wT1-xjeIPz1MtFGLM4QOmPPtZ4MD_eEZEc4O_nvb9KAmelZEP9uy3SY8xR_DoDY_ia_xmtWAGh"
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuaF3Uwo0DiU8uzTbx7wLgcZmX1PdY__wrpjdmqOwiyW2fHLKvIPB4TbCHFRj5bvX6WxwSGIdAJL7cihFVsnsn1lGXlRsPpSvWLE56kOflvfmGazD5rDDft37yXoQSqvCBMBrq0YHvGAhOB_An8nK_1K9STCnISFA8QHL1H0Sb-21SbD_btR0cj53KMY1Efw=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-12-3",
+        "rank": 3,
+        "title": "雅马哈总监梅雷加利痛陈 V4 转型代价：弃直四让我们“丢光了几十年积累的全部数据”，至今仍未吃透",
+        "tags": ["权威媒体", "深度复盘", "技术分析"],
+        "team_focus": "雅马哈 V4",
+        "summary": [
+          "雅马哈车队总监马西莫·梅雷加利（Massimo Meregalli）接受 Crash.net 深度复盘 2026 赛季，直面雅马哈全年仅拿 113 个制造商积分、创现代 MotoGP 最差战绩（最佳单场仅夸塔拉罗在加泰夺得第 5）的残酷现实。",
+          "梅雷加利揭开了仓促放弃传统直列四缸、强推全新 1000cc V4 项目的隐藏阵痛：引擎架构彻底推倒重来后，雅马哈过往数十年积攒的调校数据库与遥测基准瞬间作废，每一站比赛车手与工程师都只能从零摸索。",
+          "他坦承，即便到了瓦伦西亚收官时刻，团队依然“不敢说已经完全理解这台赛车对每一项微调的反应”；伴随夸塔拉罗转投本田、2027 换装 850cc 迎来豪尔赫·马丁与小椋蓝，雅马哈能否真正跨过数据真空期仍是最大悬念。"
+        ],
+        "quote": {
+          "speaker": "Massimo Meregalli（雅马哈 MotoGP 车队总监，Crash.net 专访）",
+          "en": "Race by race we really understood that we had lost all the data that we were used to managing with the previous bike, and we found ourselves in a really learning process. Still now, we cannot say that we really completely understood how the bike is behaving and reacting to every single adjustment.",
+          "zh": "一站接一站地，我们真切意识到自己丢失了过去习惯依赖旧赛车管理的所有数据，陷入了彻底重新学习的艰难过程。直到现在，我们依然不能说已经完全摸清了这台赛车对每一次微调的真实反应。"
+        },
+        "video_hooks": [
+          {
+            "angle": "技术深度 / 豪赌复盘",
+            "title": "全年仅拿 113 分！雅马哈总监亲口交底：换 V4 后过去几十年数据全作废，难怪夸塔拉罗头也不回奔向本田",
+            "note": "用“113 分现代最低”和“数据清零”两个具象锚点，把雅马哈放弃直四的阵痛讲透，顺带衔接马丁明年接盘后的挑战。"
+          },
+          {
+            "angle": "厂队横向对比",
+            "title": "本田偷偷把资源全押 850cc，雅马哈强行先上 1000cc V4 踩坑：两家日系巨头谁赌对了 2027？",
+            "note": "把昨天普伊格的本田策略和今天梅雷加利的雅马哈自白放在一起对比，结构高级、论据扎实。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrS6Wgx72hH6Xtq8UBPJ0wX6rNhLcza6BGC_vocjdgTM6-Uprz-yMsKN2SgG1LYpThUMdHs13ejyk5UUGlBwFGmkrFgm9U0iIuypoZHI7weiXOWS2wzYjKkbqHx7U1whV6gUWRwMJiWli0xaXprow_auuoJiXTEaXIErtp2YuPvQN-JemYpVL4kBfn66fwrwAVCyjPc9OO7aHPf3L1BcornIs="
+          },
+          {
+            "name": "Sportrik",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuy4a3lCnv9YaIo55GzrWnWisN979rTQEaplTbO9sWhhY3qSPdBBa1dRD88BUz3thphBLwY8yTB3QxkI-V8ppCZZHFZE14neVbBo-DycIZBEgQc-VS1IKh53AxDpQzvj1LO6wdkHHCCYR_APAKOwUn0gwCdWK62xrl8RFunMuWpSLrqkepLTct75-sdQ=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "阿普利亚 · 伤病追踪",
+        "title": "卫冕冠军缺席罗西牧场！巴尼亚亚因卡塔尔重摔后遗症与初为人父暂停泥地训练",
+        "detail": "上届“冠军百公里”冠军搭档之一、今冬转投阿普利亚的巴尼亚亚缺席本届大赛。外媒指出他在 11 月卡塔尔冲刺赛重摔接受右脚跖骨骨折手术并曾伴随轻微颅内血肿，目前仍遵医嘱规避风险，叠加喜迎爱子 Oliviero 留家休养。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgm4jYqhDgmvPGxIMemBMab0zdNi4sKyCcbhkLa98jJS5MwySk7vw9cTCZZUHX20XqW1VVx7UdpXvzMMFnBbZGu3K0W8r0WjJ6cA55qhcfsWGmXI5ELlK4JarFUn7oLxbyHbuG6WLqZmXDNHabAt_wK_zSeaacAgAjIX99CNgRLL0XXnSeC7aTPSGWkdm4JA=="
+      },
+      {
+        "category": "杜卡迪系 · 850cc 测试反馈",
+        "title": "阿德格尔揭秘 VR46 杜卡迪 850cc 瓦伦西亚首测感受：弯道更灵巧，但频频抬头“起初有点慌”",
+        "detail": "在瓦伦西亚 850cc 首测中拿下全场第二的 VR46 新将费尔明·阿德格尔透露，相比此前在奥地利赛道试驾，窄弯密集的瓦伦西亚让 850cc 赛车灵活性凸显，但禁用高度调节装置后前轮频频抬头（wheelie），让自己起初神经紧绷。",
+        "source_name": "Corsedimoto",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXb6GGpKqYMxqB4tnBgSQv0mmVWnkQLN2Q4Eraqh7fs5oZua8xJspsNVPub4KnbcZJn_0Y-SJ248zaq9gVtZClqvMf0xT7yKL3tGpoLUtyIWHmZHPHtt7xWPeYNxO578Kh4iU6nVTOxC88IaYuPMrBsv_S5qbhMC0qdDsguIaTEuDOF-uctabc4wg1p0IyrMjQpUL1Ts-aJzekI-wS57V15J_YbbOJ"
+      },
+      {
+        "category": "2027 赛历 · 细节补充",
+        "title": "阿德莱德街道赛迎黄昏时段：冲刺 17:30、正赛 16:30，周日热身赛改“10 分钟多次探路”",
+        "detail": "在新时刻表中，2027 新晋加盟的澳大利亚阿德莱德街道赛将采用独特的黄昏排期（周六冲刺赛 17:30、周日正赛 16:30）；同时取消周日早间热身赛后，正赛前将开放 10 分钟维修区通道供车手多次编队探路以确认赛道路况。",
+        "source_name": "Visordown",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOr3AEPzs3jciPOLICSqfnf3jfL6RHVX-bIms0j3oVrjr4T-4Tjf-za0NpsFxUZAjLrjWj03MVQ6J56ZdwcQeu05h7rDdzg-yPHYpLGHWdW3G0y7kVN7FpTT_d4Rm9l3vM7t8oM_gLW-Lr7wU_ceD0jojsLANPA5rYr407AhU="
+      },
+      {
+        "category": "杜卡迪 · 850cc 私测争议",
+        "title": "布莱加 850cc 密集私测风波余波：小 E 炮轰“疯狂且不公平”，穆杰罗曾因重摔缺席红牛环测试",
+        "detail": "围绕 WSBK 冠军布莱加此前频繁在穆杰罗、米萨诺、赫雷斯私测杜卡迪 850cc 原型车，KTM 试车手波尔·埃斯帕加罗公开批评此举“疯狂且不公平”；布莱加则坦言频繁在超级摩托与 GP 原型车之间切换让自己“头晕目眩”，且曾在穆杰罗遭遇重摔。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXpIS7_22dY_PdoRB18qUBo_H1q7gJN4Z-4tAXgg2O_05FTGnYviOARQIXHgdFEWa_51GO6QsLVGH-Wcjc1cT4VCKlEaxnYIbBSc2KihXXhYPgbNRRbcC39dOLfIxpl81wZthUPwhKAwPq05gyhzPqP0Xrgc2sfGdM9Kn3Jimagk6vP1Z7Lp1Q2jE6"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "2027 周末新时间表引发“F1 撞车”吐槽潮",
+        "heat": "爆",
+        "summary": "官方刚宣布周日正赛推迟至 15:00 以错开 F1 档期，r/motogp 就涌现大量高赞吐槽：不少车迷指出 15:00/16:00 反而更容易与 F1 欧洲站尾声重叠，且周五新增冲刺排位赛被质疑增加车手周末过载风险。"
+      },
+      {
+        "topic": "卢卡·马里尼牧场“三冠屠榜”引发反差玩梗",
+        "heat": "热",
+        "summary": "看着在本田忍辱负重一年的马里尼回到塔武利亚一口气包揽杆位、冲刺赛与美式淘汰赛冠军，社区车迷戏称“在 HRC 当稳健瑞士表，回哥哥的后院立刻化身无情泥地收割机”。"
+      },
+      {
+        "topic": "布莱加私测 850cc 到底算不算“开挂级红利”？",
+        "heat": "热",
+        "summary": "随着小 E 批评“不公平”的讨论在 Reddit 发酵，车迷分化为两派：一派认为 WSBK 出身的布莱加最熟悉倍耐力胎且私测里程遥遥领先，另一派则以瓦伦西亚官测仅列前七为例，认为真正正赛起步仍无绝对碾压优势。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "weekday": "周五",
     "heat_level": "高热",
