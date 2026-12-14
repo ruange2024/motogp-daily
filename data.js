@@ -3,6 +3,190 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-14",
+    "weekday": "周一",
+    "heat_level": "高热",
+    "overview": "转会市场再掀波澜：被传获杜卡迪 500 万至 600 万欧元重金买断的劳尔·费尔南德斯突将 Instagram 简介中的 Trackhouse 与阿普利亚标识清空（仅留“MotoGP rider”与 25 号），被广泛视作顶替退役马奎斯加盟红车的前兆，而杜卡迪 CEO 多梅尼卡利也坦承 2027-2028 建队计划本围绕马奎斯展开；第 12 届罗西牧场“冠军百公里”50 圈正赛爆冷收官，雅马哈试车手奥古斯托·费尔南德斯搭档法里奥利从第 12 位逆袭蝉联冠军，终结首日三冠清台的马里尼/迪吉安南托尼奥组合，罗西则现场点名巴尼亚亚、贝泽基与阿科斯塔为 2027 争冠三大热门；技术与研发端，Pramac 总监博尔索伊披露雅马哈 850cc 单圈差距已从 1.5 秒缩窄至 0.9 秒，KTM 新援迪吉安南托尼奥亦直言新纪元“牌局重洗”；场外，罗西父亲格拉齐亚诺发声呼吁与阿戈斯蒂尼、马奎斯“四人同桌和解”，佩德罗萨与阿戈斯蒂尼的深度发声同样引发热议。",
+    "top3": [
+      {
+        "id": "2026-12-14-1",
+        "rank": 1,
+        "title": "劳尔·费尔南德斯清空社媒 Trackhouse/阿普利亚标识！杜卡迪 600 万欧天价抢人逼近实锤？",
+        "tags": ["权威媒体", "后续进展", "围场传闻"],
+        "team_focus": "杜卡迪 / 阿普利亚 Trackhouse",
+        "summary": [
+          "据 Crash.net、Grande Prêmio 等多家媒体披露，近期深陷杜卡迪厂队顶替人选传闻的劳尔·费尔南德斯（Raúl Fernández）突然修改了 Instagram 个人简介，删除全部与 Trackhouse 车队及阿普利亚相关的信息，仅保留“MotoGP rider”与车号 25，引发围场与车迷高度关注。",
+          "尽管费尔南德斯原本与 Trackhouse 签有至 2028 年的直签长约，且车队老板贾斯汀·马克斯此前强硬回怼“杜卡迪缺乏规划不是我们的紧急情况”，但多家意英媒体指出，杜卡迪正准备支付高达 500 万至 600 万欧元的买断及薪资补偿方案，推动其明年搭档阿科斯塔出战厂队，而 Moto2 冠军曼努埃尔·冈萨雷斯随时准备接替空缺。",
+          "杜卡迪 CEO 克劳迪奥·多梅尼卡利（Claudio Domenicali）近日亦坦承，马奎斯的突然退役彻底打乱了博尔戈·帕尼加莱原本围绕其规划的 2027-2028 蓝图；内部报道称总经理吉吉·达里尼亚更倾向于强挖费尔南德斯，而管理层也在同步权衡布莱加等内部人选。"
+        ],
+        "quote": {
+          "speaker": "Claudio Domenicali（杜卡迪 CEO，谈马奎斯退役对 2027-2028 规划的冲击）",
+          "en": "Certainly we were organising ourselves for 2027-2028. It was not one of the situations we had evaluated.",
+          "zh": "毫无疑问，我们原本一直在围绕 2027 至 2028 年布局。这（马奎斯退役）完全不在我们此前评估过的预案之内。"
+        },
+        "video_hooks": [
+          {
+            "angle": "社交线索实锤 / 吃瓜切片",
+            "title": "连夜删光现东家简介！劳尔·费尔南德斯这波“无声官宣”，是不是真要拿杜卡迪 600 万欧买断了？",
+            "note": "从“清空 IG 简介”这一具象动作切入，串起 Trackhouse 老板此前“关我屁事”的硬刚、600 万欧违约金传闻以及冈萨雷斯候补升组的多米诺效应。"
+          },
+          {
+            "angle": "厂队高层博弈",
+            "title": "马奎斯突然退役打乱两年规划！CEO 亲口认栽，达里尼亚为什么非要跨厂挖劳尔·费尔南德斯？",
+            "note": "结合多梅尼卡利最新表态与银石/瓦伦西亚两胜履历，拆解杜卡迪急需即战力搭档阿科斯塔的底层逻辑。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnTfWLbCa8erFfIBsAdwB7dcuS1vjIpLTaIC3zTGi78EnekLKoAEolWTfUZEXBn4jfLzuzKyjTjFEEy5jWRkZp7hIo_0UvEqVYPJHkgEsTrORpl77YQP_bbH_K3XUJVNkTf1obS5mwYEpjai90kO6_ix_b0ZZVQELP5O4q1t-GOahC0f51B_Av3ynI1LjeU3Xyz0a3irqXxEhcMkI7PQL1KapVjX0m5HVfMJw7lw=="
+          },
+          {
+            "name": "Grande Prêmio",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYTTCw9XXzU9-8q3l8rrVBFgAQM1tCBR3X8GPC3WzLZKmz7zONarNGz_FUbiLSFkTNYQaQ1u-C8AmNRAASTGAe8pPktAohZ18DpiuzdVriO_Cmeym5UHJgCrNXzdBRZXTFpJksRWhnYSRqHeLalweni54_yo0FEi0VcmiqTlsaBLf-c563OOBNdlERA3hFhbqafX_J9R9KnJEuf97Tgb8O9DukM3XpFyG77OKfaCXzdvGplZFqvi_1i9XEkYK0jAuVXZQXVU8="
+          },
+          {
+            "name": "Motor Sport Magazine",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCdX552jKSci0lL2ePHU64suOePgLWlmUzBkqMw7QC7reUNykiU_71lFJYCTm-luFewxipgt6WCLEc5n-1Y88jrXedpl_3NDdkl13d_F_jmAiyFp0uNvCCZrN_JIjxWDQ-g7OQTwBXmWCd_BqyW4wEjdWovCcf6jyLh_q-r-gwUMoFBvKCSzjOfSPWj2WBZrNqdhjkWvSHvafs7LcvWFP1uMbK-h6Ww0TIJEEKG4pE"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-14-2",
+        "rank": 2,
+        "title": "罗西牧场“冠军百公里”50 圈正赛爆冷！雅马哈试车手 P12 逆袭终结马里尼，罗西点名 2027 三大夺冠热门",
+        "tags": ["权威媒体", "后续进展", "车手言论"],
+        "team_focus": "VR46 / 雅马哈 / 阿普利亚 / 杜卡迪",
+        "summary": [
+          "第 12 届 VR46 牧场“冠军百公里”50 圈双人耐力正赛在塔武利亚冷门落幕：雅马哈测试车手奥古斯托·费尔南德斯（Augusto Fernández）搭档菲利波·法里奥利（Filippo Farioli）从第 12 位起步上演疯狂逆袭，在尾声超越长期领跑的卢卡·马里尼/迪吉安南托尼奥组合夺冠（用时 1 小时 44 分 15 秒），个人连续两年问鼎该项赛事。",
+          "首日完成杆位、冲刺赛与美式淘汰赛“三冠清台”的马里尼最终落后 8.354 秒屈居亚军，巴尔图斯/曼齐获得季军，杜卡迪新星阿科斯塔/埃斯克里格位列第 6；东道主罗西搭档 LCR 本田新秀大卫·阿隆索一度冲击领奖台，却因阿隆索摔车熄火跌至第 11，而年度亚军贝泽基也在前列争夺时遭遇引擎故障仅列第 21。",
+          "赛事间隙，瓦伦蒂诺·罗西接受 Sky Sport Italia 采访展望即将到来的 2027 年 850cc 新纪元，公开点名转投阿普利亚的爱徒弗朗切斯科·巴尼亚亚与马尔科·贝泽基“都以争夺世界冠军为目标”，同时认定加盟杜卡迪厂队的佩德罗·阿科斯塔“毫无疑问也是头号热门之一”。"
+        ],
+        "quote": {
+          "speaker": "Valentino Rossi（第 12 届“冠军百公里”现场接受 Sky Sport Italia 采访）",
+          "en": "We have the Aprilia duo, [Pecco] Bagnaia and [Marco] Bezzecchi, who will both be aiming to win the world championship. Then we also have Acosta, who has moved to the factory Ducati, who is also certainly one of the favourites.",
+          "zh": "我们有阿普利亚双雄——佩科（巴尼亚亚）和马尔科（贝泽基），他们两人都将瞄准世界冠军。此外还有转投杜卡迪厂队的阿科斯塔，他也毫无疑问是夺冠大热门之一。"
+        },
+        "video_hooks": [
+          {
+            "angle": "剧情反转 / 赛事复盘",
+            "title": "第 12 位发车逆袭夺冠！马里尼领跑全场却在最后被翻盘，罗西牧场百公里大结局有多抓马？",
+            "note": "前一天刚夸完马里尼三冠清台，正赛立刻被雅马哈试车手奥古斯托从 P12 翻盘；再加上罗西/阿隆索摔车、贝泽基爆缸，戏剧张力拉满。"
+          },
+          {
+            "angle": "2027 格局预测",
+            "title": "马奎斯退役后谁接班？罗西亲口点名 2027 三大争冠热门：阿普利亚双子星围剿阿科斯塔！",
+            "note": "直接引用罗西原话做 2027 夺冠赔率与阵营实力前瞻，顺带提一嘴罗西对自家 VR46 车手阿德格尔和布莱加的期待。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (正赛战报)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5bQOiuoe3JNHPqt_19Gfl44_cW4SygvURR2C9pOzbv83lJDO28cu3v7oDnAoBT8RN063Daj1A0lazarkQc-ZQfnMzAt6TKewu1GrxfaDE1iFxGdbRAXnq8bhH4af4c8rfuFCIZMBG1ZM5kKlDgMaF1-jTWHnD7rA0mYHo6TKz4K-JlnvQx-6tnRnuZF6swi4fYv_RhU01MNcRmydQW6OAdR7G2Vn1-VQxwHA="
+          },
+          {
+            "name": "Crash.net (罗西专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Ts0jZhduzeGteZPKtp8GJmmq8f-VpjeUxkD5QYhciU7Y055myJbI2KMj8vVZRdYWOppgNOihRstQnFgiXew53HR9O_2XzwF4hQ6csrXcoTY2VODLY-zT3Jnjgm4yLSKBQu6hk4oidjB-Lj6UIuE3Xd56MSjd6lstmINM5msHEmGOuqZfEUGj4C5v2_Tw1EywNEVahN84"
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwsSr2NFHnf86FE-Vz29YhVvE3p2RruOECodvChDPcCo5MTBIjHiHwcYXejPFwVSFTju3bJWLKEa0yFanm-lk1jopfEcs9ld1n6BQgbAr4albhgBaKBiSGF12sVOMAIPIyvghTxs97DuRx-3RvnDhJBJgjaAOjfkDzG2q6AzLx5juQ"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-14-3",
+        "rank": 3,
+        "title": "850cc 新纪元战力大洗牌！雅马哈单圈差距从 1.5 秒缩至 0.9 秒，KTM 新援迪吉安南托尼奥首测发声",
+        "tags": ["权威媒体", "技术分析", "850cc 新规"],
+        "team_focus": "雅马哈 V4 / KTM / 2027 新规",
+        "summary": [
+          "尽管雅马哈在瓦伦西亚 850cc 首测（由 Toprak 的新队友格瓦拉独自扛起测试重任）中仍居圈速榜尾且直道极速存在短板，但 Pramac 雅马哈车队总监吉诺·博尔索伊（Gino Borsoi）向 Crash.net 透露了积极数据：此前 1000cc 时代排位赛高达 1.5 秒的差距，已在 850cc 新规下大幅收窄至约 0.9 秒，引擎综合性能“距离竞争对手并不遥远”。",
+          "另一边，明年从 VR46 杜卡迪转投 KTM 厂队的法比奥·迪吉安南托尼奥（Fabio Di Giannantonio）首次评价 850cc 新车与倍耐力轮胎，直言新车“骑起来非常有乐趣”，并在马奎斯退役、技术规则巨变和车手大换血后认为明年“牌局已被重新洗过（cards are being reshuffled a bit）”。",
+          "不过迪吉安南托尼奥也冷静指出，从首测展现的各厂牌相对实力来看，2027 赛季集团竞争依然会非常贴近；而在告别效力五年的杜卡迪阵营时，他深情将这段经历总结为一段刻骨铭心的“爱恨交织之旅（love/hate relationship）”。"
+        ],
+        "quote": {
+          "speaker": "Gino Borsoi（Pramac 雅马哈车队总监，接受 Crash.net 专访）",
+          "en": "In terms of engine performance, we can see that we are not too far away from the other manufacturers. There is still a lot of work to do to catch up with them, but the step forward is clear, and we are happy with what we are seeing so far.",
+          "zh": "就引擎性能而言，我们已经可以看到自己距离其他制造商并不太远。要彻底追上他们还有很多工作要做，但迈出的这一步非常清晰，我们对目前看到的进展感到满意。"
+        },
+        "video_hooks": [
+          {
+            "angle": "数据逆袭 / 雅马哈希望",
+            "title": "从落后 1.5 秒追到只差 0.9 秒！雅马哈新总监曝光 850cc 关键数据：2027 规则真把蓝军拉回牌桌了？",
+            "note": "接续昨天梅雷加利谈 1000cc V4 阵痛，今天用博尔索伊的 0.9 秒进步数据形成情绪反转，顺带交代格瓦拉代班受伤的 Toprak 完成首测。"
+          },
+          {
+            "angle": "转会视角 / 战力洗牌",
+            "title": "离开杜卡迪去 KTM 骑 850cc 是什么体验？大迪哥亲口评价：牌局重洗，新赛制观众有福了",
+            "note": "利用迪吉安南托尼奥“从小贴满杜卡迪海报到转投 KTM”的真情实感，配合他对比 850cc 的专业反馈，人物温度与信息量兼备。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (博尔索伊专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsjjk8gk9XXdT48NW4RqSTY2tVVJ6EfnSN9Xc-xEPPbAAgknHN9mxXg0eai4bBjkTw9k-JepcNop7CPj6rPmoXD2G-LOPSavDS-Yav414Ei5BOjEMqcTJ-P4hoemTCwUXjORmn_dM88CrXaCxiPiJ8jeReYwIurjM-ni0KRSq8RJqrVVgrNku3sE0cCs_Bnpygias8xsPEZRso"
+          },
+          {
+            "name": "Crash.net (迪吉安南托尼奥专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoeXSkM0hB8-ngq3RsQTfBqd8p7KG0oj_owAezW4t5Q08_Ro3SL3t_r9YgifVypSKx2DkG_mBpqSv8UrP9Vca5rvEK962CPO4ucn_FhfDp6j1Fzu3nfiZwvm8Cyv6MpXqlWAgXBrT53t4kqe3hQ3WtIEaZHPIqeqB0IJ6C4Oif5dOLqp86C2-vK9X7UuwrO4xeFAteE2QK532o"
+          },
+          {
+            "name": "Crash.net (大迪哥告别杜卡迪)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzJCmEYq9lkCEpdtzPJDRNDOMx7RjTJwdUxNET5kA-90bFmhLSffT78YdDAulIdcl6Sb4JZkuMXWeiVW3p3S8YgI3Km9RUHFkz6CNhwrFjNzPoIUI-XL2zrR2rXXjFhLJpdd0wLdmnO02kjVKqwBMI885rkycRZq324phyeaaTms2R92rZcDASeGxwktNaSVJhS66SQEH7Vuty16uy8w=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "罗西恩怨 · 后续进展",
+        "title": "罗西父亲格拉齐亚诺发公开信打破沉默：呼吁与阿戈斯蒂尼、马奎斯“四人同桌和解”",
+        "detail": "就在瓦伦蒂诺·罗西怒怼阿戈斯蒂尼、挚友梅兰德里心疼发声后，与罗西疏远一年多的父亲格拉齐亚诺·罗西在《Il Resto del Carlino》发文呼吁儿子放下执念：“也许有一天我们四个能坐在同一张桌子上——我、阿戈斯蒂尼、马奎斯和瓦伦蒂诺，没有秒表、没有积分榜、没有对抗。”",
+        "source_name": "Il Resto del Carlino",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi866vKLMuDHR3i06lgJ4A4K82mYTphSIN5xihj_e0zJ1w4Sk2IyRQvBUOhv0OiOZqF00Gzqr5_4Lh_YcDsuBDi5HPZrFbTmxG6jObkoi7-eyBgkglSLppAZ15cfSOLl0AzuJxxLWP3eXqW-0bGyeyoIVfLIgQSfxY5dBoK59_sESozeJFlJ50w6amS3inZkIEIQ=="
+      },
+      {
+        "category": "阿普利亚 · 850cc 首测",
+        "title": "贝泽基揭秘阿普利亚瓦伦西亚测试用偏硬倍耐力胎收集基准：早料到夸塔拉罗骑本田会飞快",
+        "detail": "2026 年度亚军马尔科·贝泽基接受 Sky Italia 采访时透露，阿普利亚在瓦伦西亚低温赛道刻意测试了前后更硬配方的倍耐力轮胎以摸清全面换代基准；对于夸塔拉罗驾驶本田 RC214V 首测刷紫，贝泽基直言鉴于本田的密集私测投入“完全在预料之中”。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw6JOfwaXJspgLMlJyFfYMrETv9UPhin7M5kXQTPPinf3CGypS1UVHdTyd5mEM2Sh1_wSP0-XPRiqWz1-mXni-gFqmnAFm18gbRO3Y71YRk1B5vtBLEuIMGDEoyAwrUwjbr0WRs6vqYRndCmFd0HN-v1wXWli8zPZmVqg9aDoX8tYgzEn9Ux8zzrbue7uknO7UF4hTXqx8wjuSB0A_il5W8_Pl_aR-AB2TXxdSiw=="
+      },
+      {
+        "category": "传奇专访 · 伤病心理",
+        "title": "丹尼·佩德罗萨深度剖白摔车阴影：“最震撼的是意识到重伤过后，你再也回不到从前”",
+        "detail": "谈及顶级车手的伤病代价与马奎斯的退役抉择，传奇试车手丹尼·佩德罗萨在 Relevo 专访中坦诚剖白车手直面恐惧的真实心理——并非所有创伤都能靠手术彻底复原，身体留下的永久印记会深刻改变车手的骑行心态。",
+        "source_name": "Corsedimoto",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR5A4PLKgmTm7YQKIXSELRyQUm4Dtc5iY854IECBIMZf4RnXYeTlA-Q6_NLcGfSjmaL4roSNPwVkd4OrT1IGUxQTRpinVMK2A1M821OzuHi0bnvmJvs0ou8eA_RT7Pg5IuD6gJhvc2jBNkhA4XyEkdVK0zqtTvZZRQADx5badqioovgF-sBO7s5ik9Rw1th-2ysgEioPcCclXzCIfZ4flJeoR6A9Cri9E9x5yIz90NPtEkzJ9BQhnuMNq_6V_K4h6xLg=="
+      },
+      {
+        "category": "马奎斯传奇 · 致敬",
+        "title": "阿戈斯蒂尼再评马奎斯追平顶级组八冠：波尔蒂芒泪洒当场，只因“他付出了沉重代价”",
+        "detail": "回顾马奎斯 2026 赛季强势逆袭夺冠并追平自己保持的顶级组八冠纪录，84 岁传奇阿戈斯蒂尼接受专访动容表示，马奎斯在波尔蒂芒领完金头盔后当场落泪，恰恰印证了那些复视、臂伤神经压迫与无数次手术背后“极其沉重的代价”。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb0nqGG6ad6-aZ8spoaY8c4v2l0odSlGFvqGQTD4Rq8XPJkuVd-5ENeWbMWL5SM8sDZ5B_n8pu0LanwB_gYqr-pA987ubm2XGcQZZJ_jp7sy_ohQL45Qi8DBS_qjV__OX9DH2uZgCl9H7kmtqXEZyhSUSxDPtR5OqiiS3Eke7qifja7YmsztJjkZnxpVD2uPpK9ZmPqg=="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "劳尔·费尔南德斯“清空简介”引爆 r/motogp 转会推理",
+        "heat": "爆",
+        "summary": "随着费尔南德斯删除 IG 简介中 Trackhouse 与阿普利亚字样，Reddit 车迷迅速将其与“600 万欧买断”和“冈萨雷斯与 Trackhouse 谈判”拼成完整时间线，直呼 2027 官宣已进入倒计时。"
+      },
+      {
+        "topic": "100 公里正赛反转：雅马哈试车手掀翻学院霸主",
+        "heat": "热",
+        "summary": "看着前一天还横扫三冠的马里尼在 50 圈耐力赛末段被奥古斯托·费尔南德斯从 P12 翻盘，加上阿隆索带摔罗西、贝泽基爆缸，车迷调侃“本届牧场百公里剧本比正赛还刺激”。"
+      },
+      {
+        "topic": "2027 周末新时间表与 2026 摔车统计持续热议",
+        "heat": "热",
+        "summary": "周末期间 r/motogp 仍围绕 2027 周五新增 15 分钟冲刺排位赛、周日取消热身赛并延后至 15:00 发车，以及小马奎斯 24 摔登顶 2026 摔车榜展开长帖讨论，普遍担忧 22 站赛历下的体能与伤病风险。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "weekday": "周六",
     "heat_level": "高热",
