@@ -3,6 +3,186 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-15",
+    "weekday": "周二",
+    "heat_level": "高热",
+    "overview": "2027 新纪元生态与规则改制持续刷屏：MotoGP 体育娱乐集团（MGPSEG）被曝计划自 2027 年起在具备条件的分站将顶级组与 Moto2、Moto3 围场物理隔离并收紧分级通行证，副 CEO 卡洛斯·埃斯佩莱塔强调意在告别“低配版 MotoGP”模式，却在 r/motogp 引发“F1 化”争议；轮胎方面，倍耐力赛事总监乔治·巴比耶确认 2027 年将继续保留最低胎压规则，但称新胎工作窗口更宽、压低胎压“毫无性能红利”，而熟悉倍耐力的 WSBK 冠军布莱加则爆料 GP 版胎更硬且抓地力低于 WSBK；数据端，2026 全年 327 次官方摔车榜出炉，缺战四场的阿莱克斯·马奎斯以 24 摔登顶，全勤的夸塔拉罗仅 5 摔荣膺最稳车手；此外，KTM 领队阿基·阿乔警示 2027“无人准备就绪”、杜卡迪经理塔多齐大度祝贺阿普利亚终结六年制造商垄断、里沃拉盛赞马丁季军逆袭以及 SPOTV 亚太转播权丢掉泰国与台湾地区同步引发关注。",
+    "top3": [
+      {
+        "id": "2026-12-15-1",
+        "rank": 1,
+        "title": "2027 围场重大改制！MotoGP 拟与 Moto2/Moto3 物理隔离打造“专属围场”，车迷吐槽“太 F1 化”",
+        "tags": ["官宣", "权威媒体", "社区热议"],
+        "team_focus": "全围场 / 自由媒体 / 2027 新规",
+        "summary": [
+          "据 Visordown、Autosport 等媒体披露，MotoGP 体育娱乐集团（MGPSEG）计划自 2027 赛季起对赛事围场动刀：在具备相应基建条件的赛道，将顶级组 MotoGP 围场与低级别组别 Moto2、Moto3 彻底物理隔开，并大幅收紧跨区通行证与嘉宾准入限制。",
+          "官方表示，此举旨在缓解近年来围场过度拥挤的顽疾，为顶级组车队与车手腾出更私密高效的工作环境，同时让 Moto2 与 Moto3 在各自独立区域开辟更具互动性的车迷体验区。",
+          "副 CEO 卡洛斯·埃斯佩莱塔（Carlos Ezpeleta）回应质疑时指出，此前的混合模式让低级别组沦为“低配版 MotoGP（MotoGP lite）”，分开是为了让两者定位“不同而非低等”；但在 r/motogp 社区，大批老车迷担忧此举正加速清除围场原本亲民互通的草根文化。"
+        ],
+        "quote": {
+          "speaker": "Carlos Ezpeleta（MotoGP 副 CEO，接受 Autosport 专访解释 2027 分区围场规划）",
+          "en": "What we will achieve with this is to make the MotoGP experience different from that of Moto2 and Moto3. Until now, I think Moto2 and Moto3 have essentially been positioned as a sort of 'MotoGP lite', which cannot compete with MotoGP on equal terms. And the Moto2 and Moto3 experience shouldn't be inferior; it should simply be different.",
+          "zh": "我们通过此举要实现的，是让 MotoGP 与 Moto2、Moto3 拥有截然不同的围场体验。直到现在，我认为 Moto2 和 Moto3 本质上一直被定位为某种“低配版 MotoGP”，无法与顶级组在同等条件下竞争。Moto2 和 Moto3 的体验不该是低人一等的，它只是应该与众不同。"
+        },
+        "video_hooks": [
+          {
+            "angle": "围场生态剧变",
+            "title": "2027 围场也要搞“阶级隔离”？MotoGP 拟把 Moto2/Moto3 踢出主围场，自由媒体到底想怎么改？",
+            "note": "串联日前官宣的 2027 周末新时刻表（正赛推迟至 15:00、单设冲刺排位），透视自由媒体接手后“赛程+围场全面 F1 化”的商业野心与争议。"
+          },
+          {
+            "angle": "升组与车迷权益",
+            "title": "以前低级别车手走两步就能找大佬聊天，2027 分家后“MotoGP lite”时代要结束了？",
+            "note": "从车迷门票可触达度、赞助商曝光以及 Moto2/3 新秀跨区社交机会三个角度拆解利弊，引导评论区老粉站队讨论。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Visordown",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe3PKXPQOAIQO9A86izZZMdPcyMFbXoEnUzo20_PByiO1C_DjzCVRdy_wSW4vqjVjePezf7Bwq1q_2PqAoG5KFWNPzMkA6FOjQjJ2-s6sOWWW6s_6o8d-TSI9UxTmuUF8GUTV9ClJIOzFOLybKdxLqX9U4q8rAaO3v3khBS7k8dlJY9v79VbdLrM7zKn_OZuk="
+          },
+          {
+            "name": "News.gp",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_8Q1oa1J9pU6yT69hiTZmimmEZiXptkt3o3fTQGwVTjpsPVVDtNkJjTDypdMITPNdUrEDd7YQjVIOXk1LOjKdfJ9SN5IjyroooKinxUWFhZgiv1xdE22znXhkNeV_GuHdd_7gR-X11JEIkXpH013ACHbr3V6HfCdSRT3Jc2I8-lJqM96Bw3d9DoR6"
+          },
+          {
+            "name": "Visordown (埃斯佩莱塔专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsdLA5StgjaEqeEy5zhopzLoqfRRNMahifp4frnihCAX11_D_FmGsB6chlcEpfD--F2h9MsKp3jQho4OwhRtsIGiPzlwN418ShCJrN57ZQLa_2jR3OEA8KW3nRMuOskz29wVEMvEMKaIkyFQayC3vk4IRTDlC5buhryG6gkBwgb1KiOOPP98Tb0uJrTYIoy8o="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-15-2",
+        "rank": 2,
+        "title": "2027 倍耐力仍保留“最低胎压规则”！赛事总监反问“没红利还赌什么”，布莱加曝 GP 版抓地力更低",
+        "tags": ["权威媒体", "技术分析", "850cc 新规"],
+        "team_focus": "倍耐力 / 2027 新规 / 杜卡迪 VR46",
+        "summary": [
+          "据 Crash.net 与 Speedweek 报道，即将于 2027 年接手 MotoGP 独家轮胎供应的倍耐力，其摩托车赛事总监乔治·巴比耶（Giorgio Barbier）正式确认：米其林时代饱受争议的“最低胎压安全规则”在 2027 年不会取消。",
+          "但巴比耶向围场吃下定心丸，指出倍耐力轮胎拥有更宽的工作压力区间，且测试数据证明刻意压低胎压“并未带来任何单圈优势”，因此车队不再需要像过去那样在正赛中刻意跟车吸尾流保胎温、赌到红线边缘。",
+          "另一边，深谙倍耐力特性的 WSBK 冠军尼科洛·布莱加（Nicolò Bulega）揭露了重要技术细节：由于 MotoGP 赛车极速、重刹负荷与空力下压力远超量产车，GP 规格倍耐力胎胎体更硬、“绝对抓地力比 WSBK 更低”，车手必须调整进弯释刹节奏并更早扶正车身。"
+        ],
+        "quote": {
+          "speaker": "Giorgio Barbier（倍耐力摩托车赛事总监，谈 2027 胎压规则与测试表现）",
+          "en": "Our tyres operate within a wider pressure range. Some riders run with lower pressure, others with higher. We're not tied to a single value without which nothing works... In our tests, that didn't bring any advantage. So why risk it?",
+          "zh": "我们的轮胎可以在更宽的胎压区间内工作。有的车手用低一点的胎压，有的用高一点的。我们不会死死卡在一个非它不可的单一数值上……在我们的测试中，刻意压低胎压并没有带来任何优势。既然如此，何必去冒这个险？"
+        },
+        "video_hooks": [
+          {
+            "angle": "痛点反转 / 规则科普",
+            "title": "米其林最讨厌的“赛后罚胎压”2027 年居然不取消！但倍耐力总监一句话让所有车手放心了",
+            "note": "先抛出“胎压惩罚还在”的悬念钩子，再用“低胎压没快多少+宽窗口”讲透为什么 2027 年有望告别领奖台被赛后剥夺的闹剧。"
+          },
+          {
+            "angle": "WSBK 跨界真相",
+            "title": "别以为 Toprak 和布莱加换回倍耐力就能躺赢！GP 版新胎“比 WSBK 更滑”，过弯方式全要重学",
+            "note": "结合布莱加实测反馈与 r/motogp 技术党讨论，拆解为什么 MotoGP 下压力和重刹逼着倍耐力把胎做硬。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (巴比耶专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHExU5GhnScNsmrFwe3q9acEbSR6Z63ice0cYrmLbZ_C8qnbu_vMJGrrfFLa3_sTQJqfAWm5Zf1mfC_i6AYRiUvdwknyywmCF8BZl3OinT4xu8SRnKhKcFloLtupnedY6gn1rtFWzyPtzKhK_MXsUCBgUulBFQzo3ctnU7CbqdgRVd4-IAwvu4TKYVGb38zeiuwDE_1dboJgPIJ7yjd-ZL_-NM9B48mRfG4"
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGAvPL9HAdnFZaa8paaVAxXk18Cie4V4wGovKC-fLLkv4kC7WqqSJBda01WWkPIUsZfmbeOODDjAnz7ClRz3E4hFPe7KTNREw9FTJN2YjrBRLsBFJ0gvya8x2HPGPUw8rnUT-ujPuCwBYmWpfG7fZvt7GXDmqtKtK1B80zRAQ6GXMV9vqkUccF1A=="
+          },
+          {
+            "name": "Crash.net (布莱加谈 GP 倍耐力)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIwO8PZfVcCEKqRsj2gOMLDiTdRySdPJRhrRxuNzNFf9gZPQS8Omj7cdHtfFx_h00PC0sqxqR-0_B4jRGbIxvGoQsmMbY1yPrc4iKMkZ9dcBzGcJbe0kf-Z8b0DQCbdMFSELGXMpBc8Q1O2e8gQcfSbnghFx1xoyOJ5YdICgjZWAxK0oZvfoWdn9Ksl2PYOjpSuLWrR5oHlsxf01Po"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-15-3",
+        "rank": 3,
+        "title": "2026 全季 327 摔数据榜出炉！小马奎斯缺战 4 场仍 24 摔居首，夸塔拉罗全勤仅 5 摔成“最稳先生”",
+        "tags": ["权威媒体", "数据盘点", "社区热议"],
+        "team_focus": "杜卡迪 Gresini / 雅马哈 / KTM / 本田",
+        "summary": [
+          "随着 2026 赛季完整官方数据汇总出炉，MotoGP 顶级组全年 22 站共记录 327 次摔车。效力格雷西尼杜卡迪的阿莱克斯·马奎斯（Álex Márquez）即便因伤缺席 4 站分站（含加泰站与失速的阿科斯塔追尾事故），依然以 24 次摔车高居榜首并创下个人单季新高。",
+          "摔车榜第一集团还包括同样拼到极限的佩德罗·阿科斯塔与杰克·米勒（同为 20 次），新秀迪奥戈·莫雷拉（19 次），以及豪尔赫·马丁与约翰·扎尔科（同为 18 次）；十冠王马克·马奎斯全年则控制在 15 次，较过往明显降低了冒险阈值。",
+          "反观低摔车阵营，除因伤缺阵半季、仅摔 4 次的维尼亚莱斯外，常规全勤车手中最稳的是即将转投本田的法比奥·夸塔拉罗——他在骑行竞争力垫底的雅马哈赛车条件下全年仅摔 5 次，成为围场控车稳定性的极致代表。"
+        ],
+        "quote": {
+          "speaker": "Crash.net（2026 MotoGP 官方年度摔车统计分析）",
+          "en": "Alex Marquez topped the premier class faller list with 24 crashes despite missing four rounds due to injuries, while Fabio Quartararo recorded the fewest among regular full-time riders with just five.",
+          "zh": "尽管因伤缺席了四站比赛，阿莱克斯·马奎斯仍以 24 次摔车位列顶级组摔车榜首；而法比奥·夸塔拉罗则以仅仅 5 次摔车，成为全勤常规车手中倒地最少的一位。"
+        },
+        "video_hooks": [
+          {
+            "angle": "年终趣味榜单",
+            "title": "2026 年终“地板王”与“不倒翁”揭晓！小马奎斯缺赛 4 站照样 24 摔第一，夸塔拉罗全季只摔 5 次",
+            "note": "用可视化排行榜形式快速过一遍 24/20/19/18/15/5 几个关键数字，对比哥哥精算夺冠与弟弟/阿科斯塔的极限风格。"
+          },
+          {
+            "angle": "人物心境折射",
+            "title": "骑着最慢的雅马哈却只摔 5 次，夸塔拉罗这赛季到底是在“神级救车”还是已经不想拼命了？",
+            "note": "串联梅雷加利自曝雅马哈 113 分垫底与夸塔拉罗远走本田的剧情，既有数据支撑又有情绪看点。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV99eVW2eCl_5N2KXr7RE4z9NLWV1Ij60srfzZ6T6y0UXsTKlHQhFbVrABv26qb_nC7QfGez8O5YHIAALjGc-NQS-WHORCcuZJimZQYHpCpRkqSdtBrWopcZi5l_9NH7A72UdtjpOo9qfXzjzlQK0bRNxk1fUzxOk68g3Nv7GHgNyjr__OnMIvFg=="
+          },
+          {
+            "name": "Corsedimoto",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqEVpQP2u1VUTbMRf_NXVC4dWHBfMIIT8hGkPmoWUTKNOJbm8ZmdkFiEJsLi5In8nm1YnH4JVCkAsDcnnyEU-vnYAw5miktddGN-R3dmdUew1FZisyEgdUtVOjSmMV9aa7WarS7g76_GQPxqN_4XttHxz9D4kfjF5yvqnfX0PEeFO6qydg722df2gkCV2BVCLqi5WgchPV2jM="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "KTM 阵营 · 2027 预警",
+        "title": "阿基·阿乔敲响 2027 变革警钟：“没人知道标准在哪，全围场无人准备就绪”",
+        "detail": "红牛 KTM 厂队经理阿基·阿乔接受 Speedweek 专访展望 2027 大改制，坦承面对 850cc 与空力限制“没有人知道新标杆会是什么，这是一场巨大挑战且没人真正准备好了，真正的硬仗还在后面”，凸显明年接棒双杜卡迪新援的磨合压力。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWkt13KgloxeHAEMfneXYQ1aglKz0Xyf8uuY-vAIldtzwI-5IG5Sfw658rHZ1i5pcHP360sktvNgj1_F-CsfWJ_wm08e0Vx6eZGMubOWH9Xs3qf8D_Jq2KSJ0CalMp9TAKhe6qHT4XLQg8HRAqa-MsWJb7mRQ-aHwPygQfpopk3HAGmxBresJE"
+      },
+      {
+        "category": "杜卡迪 / 阿普利亚 · 高层对话",
+        "title": "六年连冠终结后展现格局！塔多齐大度致敬阿普利亚夺制造商总冠：“他们配得上”",
+        "detail": "在阿普利亚于瓦伦西亚以 21 分优势打破杜卡迪长达六年的制造商总冠军垄断后，杜卡迪车队经理达维德·塔多齐 12 月 14 日向 MotoGP.com 大度认输致敬，直言对手赛车极具竞争力、“能赢下来是因为他们确实配得上”。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2MPRi-1RnVV1SgUN6fCWR4t_ovPu0P1wPp8EKVaBwww28Q4adO0cRWOuq3BtdBuOCc2yBD0ievVQb1V7LPvNIZ5yhCQKRbmfgbGGurFgMtT2RcEBwfmXqo9XGlpF6ALyg4OsCGjz15ksOha62w2YAR3KdsS4B9Rqa1QaSfH0P5dasbnpA2XwtM88woy39ZltK7Me6bkJBE-_N04YCwxJP7GC1S1qqdE8Bbg=="
+      },
+      {
+        "category": "阿普利亚 · 季终复盘",
+        "title": "里沃拉盛赞豪尔赫·马丁年度季军逆袭：“哪怕经历波折，他绝不会后悔来到阿普利亚”",
+        "detail": "告别 2025 重伤梦魇后，豪尔赫·马丁在 2026 斩获 4 个冲刺冠与 1 个正赛冠并拿下年度第三，随后开启 2027 转战雅马哈新篇。阿普利亚 CEO 里沃拉直言这段“相当感性”的合作让双方都更强大，马丁绝不会后悔加盟诺阿莱。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLwJoCmuMO-U-ezXOfFlLbNcsDFIFoq6V5dKTcJ87Jvykx0CLGj3bbcjX8bZ1CxBMamjyt0WfFPySQWDZRrr__2J1M_KTeLZtWFL_tmAx3pn4k32xWMvmu29yWWhOmNhCEPb2_thx9HHF2J7_a7zj4dQinktofTOXPMvAWpgzFNdA7fP37q1DcNFMZgvpvHvfySnon-N9zgFHsxdOI-sAO4byBnJyKS-1ypkvcog=="
+      },
+      {
+        "category": "商业转播 · 亚太版图",
+        "title": "SPOTV 续签 2027-2029 东南亚 14 国 MotoGP 转播权，但痛失泰国与台湾地区版权",
+        "detail": "区域体育转播商 SPOTV 宣布与 MotoGP 续约至 2029 年，继续覆盖马来西亚、印尼、新加坡等 14 个亚洲市场；但泰国已被电信巨头 AIS 以 2027-2031 五年独家合约抢走，台湾地区版权亦从 SPOTV 名单中剥离。",
+        "source_name": "Sportcal",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiE_nsJ3thZ0vr3f6mCBuUJJLkqmONuoIE9IqqHOOjWdyBUesE7_lkINpP8WtR0UiNUc-QOTVnqT05h-KQmi3RIKoKWe3UT8yrncUMN9DH6XY3SI52KAGi-84rgmjuI7hNNcJ_MTkD87lYVJiuSnXJycN0taURfeWAkN-J2iRpHZ3xq15FUPcRajRGD6yJQTL_ROKveo-9Xx8="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "“2027 分割围场”引爆 r/motogp 反对 F1 化大讨论",
+        "heat": "爆",
+        "summary": "针对 MGPSEG 计划在 2027 年把 MotoGP 与 Moto2/Moto3 围场物理隔开，Reddit 高赞评论直指围场原本“全员混居、亲切接地气”才是摩托赛事的灵魂，担忧资本接手后过度追求精英商务化。"
+      },
+      {
+        "topic": "布莱加“GP 版倍耐力抓地力更低”引技术流拆解",
+        "heat": "热",
+        "summary": "对于布莱加透露 MotoGP 规格倍耐力比 WSBK 更硬且抓地力更弱，社区车迷深入分析极端极速、重刹与空力下压力对胎体强度的刚性需求，认为这会抵消部分 WSBK 车手换胎后的天然红利。"
+      },
+      {
+        "topic": "2026 摔车榜成“车手心态与赛车极限”照妖镜",
+        "heat": "热",
+        "summary": "小马奎斯 24 摔登顶、阿科斯塔与米勒 20 摔并列，对比大马奎斯 15 摔夺冠与夸塔拉罗全勤仅 5 摔，社区车迷热议不同处境车手的风险取舍。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "weekday": "周一",
     "heat_level": "高热",
