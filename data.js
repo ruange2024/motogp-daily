@@ -3,6 +3,190 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-16",
+    "weekday": "周三",
+    "heat_level": "高热",
+    "overview": "杜卡迪在博洛尼亚盛大举办“Campioni in Festa”冠军庆典，刚退役的十冠王马克·马奎斯亲口揭露封车真相——除右臂与肩伤痛感外，勒芒法国站后“复视复发”成为压垮骆驼的最后一根稻草，且已明确拒绝出任试车手，现场同步揭晓 93 台与 32 台限量版 Panigale V4 R；商业版图方面，MotoGP 官宣携手美国全国性免费无线电视网 The CW 联合 ESPN 打造 2027-2028 北美转播矩阵，明年巴西、阿根廷与奥斯汀三大美洲站将登陆免费黄金档；新秀与技术端，Pramac 雅马哈新秀伊赞·格瓦拉于巴塞罗那顺利完成右前臂“神经减压+泵臂症”二合一微创手术，与肩伤康复中的 Toprak 共同冲刺 1 月底雪邦首测；此外，阿普利亚“可变刚度自适应车架”专利曝光、大 E 完成本田 850cc 雪邦私测警示倍耐力胎衰翻倍、马奎斯与洛伦佐相继回应 2015 旧账以及劳尔·费尔南德斯千万欧买断方案细节同样看点十足。",
+    "top3": [
+      {
+        "id": "2026-12-16-1",
+        "rank": 1,
+        "title": "杜卡迪“Campioni in Festa”盛典：马奎斯亲揭“勒芒后复视复发”致彻底封车，明确不当试车手！",
+        "tags": ["权威媒体", "后续进展", "车手言论"],
+        "team_focus": "杜卡迪 / 马奎斯 / 布莱加",
+        "summary": [
+          "当地时间 12 月 15 日，杜卡迪在博洛尼亚萨拉博尔萨图书馆及恩佐王宫盛大举办年终“Campioni in Festa”冠军庆典，CEO 克劳迪奥·多梅尼卡利、赛车部门总经理吉吉·达里尼亚携新科 MotoGP 总冠军马克·马奎斯与 WSBK 冠军尼科洛·布莱加同台亮相，共庆品牌百年辉煌。",
+          "马奎斯在现场首次深度揭露退役内幕：他其实早在重夺世界冠军之前就已萌生退意，除了右肩与手臂多次手术后的长期疼痛外，法国勒芒站后“复视（重影）症状再度复发”真正让他停下思考、权衡头部重创风险并决定收手；同时他明确表示将彻底告别赛道，“连试车手（collaudatore）也不会当”。",
+          "达里尼亚高度盛赞马奎斯今年“在心理、技术与策略层面都近乎完美”；杜卡迪亦在现场正式揭幕两款限量版 Panigale V4 R 世界冠军纪念车型——马奎斯金色涂装版限量 93 台，布莱加银红三色赫雷斯涂装版限量 32 台（致敬其 WSBK 32 场胜绩）。"
+        ],
+        "quote": {
+          "speaker": "Marc Márquez（12 月 15 日博洛尼亚“Campioni in Festa”冠军庆典采访）",
+          "en": "I had decided even before becoming number one in the world again. It was a wonderful season, but also a difficult one. Yes, because of my physical problems, the shoulder and arm surgery that always hurt. But above all, it was the diplopia that made me think, that led me to the decision to stop.",
+          "zh": "其实在重夺世界第一之前我就已经决定了。这是一个美妙但也艰难的赛季。是的，有身体伤病的原因，肩部和手臂手术后的伤痛一直都在；但最重要的是复视（重影）再次出现，让我真正开始反思，并最终促使我做出了就此封车的决定。"
+        },
+        "video_hooks": [
+          {
+            "angle": "退役内幕反转 / 人物深度",
+            "title": "原来勒芒站后“复视”又犯了！马奎斯博洛尼亚亲口交底退役真相：重夺第 8 冠前就已决定彻底封车",
+            "note": "围绕“夺冠前就决定退+勒芒复视复发+拒绝当试车手”三重独家内幕展开，对比波尔蒂芒夺冠落泪的画面，情绪张力拉满。"
+          },
+          {
+            "angle": "庆典仪式感 / 车型彩蛋",
+            "title": "93 台黄金 V4 R 封神谢幕！杜卡迪百年庆典排面有多足，达里尼亚用四个词评价马奎斯最后一舞",
+            "note": "切入杜卡迪发布的 93 台马奎斯纪念版与 32 台布莱加纪念版 V4 R，顺带回应马奎斯那句“不想回头纠结旧事，只为庆祝而来”。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Motorionline",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfAPFyC2pJIVMdL1tgnmdtQhJd_HfndYiYMZK7kJREmimuGvT9g03N_J7kCpx05B2YIoamQO9cMKPqI1eRYpxMfYQN-VVBNbVCFZbKY7YIjMmgWTS-8oOqqd5_-gcSU8nqIHVcYVDU3mmw5m_231iNFgOpUeP4Ko1gyvVfkqG_EW_gU0tjqaIQRPdusaEEowaKGbhcMbvwgT13dK07015PgWuEPNxFlqRFz8ukbhLwUqg="
+          },
+          {
+            "name": "Quotidiano.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDAcwQsEuWIvpbyaI1d0ZzCua8oE_fvgg61MjTPjd8iaXjKkhNr_KtsNVPVZS_y0jmMv65o15ziGlf62qVTDKwyVSRHqvZj8xipKl_DxcFN79L_GRqzTp_VPqef252RsPriRXDhsY-EkBGTPh-xYgh1aVpk1uepjFG_4A-iFqyYL121_NKxv7hXbchXo4MSPw7wPf2hkTZ3XJ7mF1rpma9tPQe3lUlM6sDWQ=="
+          },
+          {
+            "name": "Sky Sport Italia",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF54M-h6QdPR3a47nSw0DsWxMIlhDy_s3cROXZ2XKcFMJ-8YxrjweMqHoeLiQY6HpaIYaDosHlrGVJ07sAM_kIxBlt9Lew1OTVS2UPiIX5nL72_1J47Pf4U2PLa4lQkJqlTjTDGIWriEVI3rzlqYLvd66URR3RoC0F_Qokndbs="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-16-2",
+        "rank": 2,
+        "title": "MotoGP 官宣牵手 The CW 电视网冲刺北美免费台！2027 联手 ESPN 覆盖全美，巴西/阿根廷/奥斯汀三大站打头阵",
+        "tags": ["官宣", "权威媒体", "商业版图"],
+        "team_focus": "全围场 / 自由媒体 / 北美转播",
+        "summary": [
+          "MotoGP 官方于 12 月 15 日正式宣布与美国全国性免费无线广播电视网 The CW Network 达成多年转播协议，将从 2027 赛季起与原有美国核心版权方 ESPN（覆盖 2027-2028 全季 22 站）形成双平台互补，把顶级组正赛重新推向美国主流免费公共电视屏幕。",
+          "根据排期，The CW 将在 2027 年美洲赛季连续承接三场旗舰分站的全美免费播映：4 月 4 日巴西大奖赛（美东时间 13:30 直播）、4 月 11 日阿根廷大奖赛（15:00 延时 90 分钟播出）以及 4 月 25 日得州奥斯汀美洲大奖赛（14:30 直播），同时这三站仍可通过 ESPN App 同步收看直播并在 ESPN2 同日重播。",
+          "MotoGP 副 CEO 卡洛斯·埃斯佩莱塔表示，借力美洲三站打入免费无线电视是扩大美国核心受众的关键一步；结合此前 SPOTV 续约东南亚却丢失泰国与台湾地区版权的动态，自由媒体（Liberty Media）接手后的全球商业版图重心正加速向欧美高价值市场倾斜。"
+        ],
+        "quote": {
+          "speaker": "Carlos Ezpeleta（MotoGP 副 CEO，就牵手 The CW 电视网官方声明）",
+          "en": "Partnering with The CW Network is an important step in MotoGP's continued growth in the United States. By bringing audiences races from Argentina, Austin and Brazil, we're showcasing three key events that reflect the strength and growing popularity of MotoGP across the Americas.",
+          "zh": "与 The CW 电视网达成合作，是 MotoGP 在美国市场持续增长的重要一步。通过向观众呈献阿根廷、奥斯汀与巴西分站，我们正在展示三场彰显 MotoGP 在美洲地区实力与人气攀升的核心赛事。"
+        },
+        "video_hooks": [
+          {
+            "angle": "商业版图透视",
+            "title": "自由媒体真的急了！MotoGP 2027 联手美国免费大台 The CW，把巴西/奥斯汀直接送进北美黄金客厅",
+            "note": "把 15:00 正赛新时间表、围场物理隔离和今天的 The CW+ESPN 组合拳串起来，一针见血剖析自由媒体“F1 式北美破圈”打法。"
+          },
+          {
+            "angle": "全球转播冷暖对比",
+            "title": "一边疯狂砸钱抢美国免费观众，一边泰国台湾地区转播商却变天！2027 MotoGP 商业重心正在大迁移",
+            "note": "承接昨日 SPOTV 亚太版图缩水新闻，对比美洲市场重返无线电视的扩张动作，视角独特有深度。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "MotoGP.com",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBKAnSMXEqwJRm1IKNpd8X0yNEAHUz5ge7ur8GDdrL6ohVnlnBQcjCowD43YcF3uqQntebLPjR9xKZAiY6gL2AS7uPSPj7nyGpBwoOgdYWBF_C9-ni1LSdRi_iACMsy_SSUfYkCbkUAY8jalvNf_5hlrS3U7dZey4vs0OoTGWce2yWd11Dgv9kCe09OmUmeW0wYn412r1-rDX9Y-Nq1ORrwN5o5f-GE8rlBtOxlGupVA=="
+          },
+          {
+            "name": "Forbes",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDQqoPSPifBmgRgnZv7O6pumLwNy884donPWTuPV0cPm4gX3CPNV6sJMSoXpKY8K2q-Run6Oz3ZC2cWhJUacZUZt-Qs97eHN0Ak3-pJ8jgtVn1lXJ2eO8YMx1JksUEyi4x8QLDGMP8QCqUgL5nlGvAJMXzG6DYcIdq4umMHK-mLXghpddQvS68X0EnsMbjZQFqimE7LSjFNdYT3SATJbMlG0nJrLeREbzegfbPvKQA9c91lDOM7Gj6Ckc6W5cO"
+          },
+          {
+            "name": "Nexstar",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPidLMsQA68t_Z9Megd3MkDJFtaRWDJTMgqjn3Cf-YyM3ehxx5awEobmyutZ49SNJ0kk8_e4LSNvNDYkgdv8763ic3hm_49svwM2_fV9SJT19Mc434wW0CVvJkTsJAPq1nRI3IiCU0n30Gj12cHYreB2hl9BwxIDNztBbVCfSi_5c6IjDzQms8AJiUUc_kC9mFDLmBto8Weg3WDJEuahR6tfAaIs1rjHacGY8KmqohyOuPch7wbG_HQ27iNhB7rxzr8hEI-g=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-16-3",
+        "rank": 3,
+        "title": "Pramac 雅马哈新秀格瓦拉巴塞罗那完成右臂“二合一”手术！与肩伤复健的 Toprak 双双冲刺 1 月底雪邦首测",
+        "tags": ["权威媒体", "雅马哈 V4", "车手伤病"],
+        "team_focus": "雅马哈 Pramac / 格瓦拉 / Toprak",
+        "summary": [
+          "据 Crash.net 与 Speedweek 报道，将于 2027 年搭档 Toprak 升入 Pramac 雅马哈的 Moto2 年度亚军伊赞·格瓦拉（Izan Guevara），已于 12 月 14 日在巴塞罗那顺利接受了右前臂“二合一”微创手术，主刀医生为围场名医华金·卡萨尼亚斯·辛特斯（Joaquin Casañas Sintes）教授。",
+          "车队披露，格瓦拉在 2026 赛季 Moto2 收官阶段便明显感到右臂发力异常，本次手术同步解决了骨筋膜室综合征（俗称“泵臂症”）与外周神经压迫问题——此前受阻的神经导致其手臂力量无法完整传递至手掌控车。",
+          "术后格瓦拉预计三周内恢复约 80% 机能，全力瞄准 2027 年 1 月底的雪邦试航测试实现 100% 满血复出；值得一提的是，在瓦伦西亚 850cc 测试中独挑大梁的格瓦拉刚刚动刀，而他的队友 Toprak 仍在右肩术后康复期，Pramac 雅马哈明年两位新援正双双与康复时间表赛跑。"
+        ],
+        "quote": {
+          "speaker": "Pramac Yamaha 车队官方通告（说明格瓦拉右前臂神经压迫手术原因）",
+          "en": "The nerve was effectively obstructed, which meant the strength in his arm wasn't fully reaching his hand.",
+          "zh": "那条外周神经实际上处于受阻压迫状态，导致他手臂的力量无法完整传递到手部。"
+        },
+        "video_hooks": [
+          {
+            "angle": "车队隐忧 / 新秀故事",
+            "title": "Toprak 肩伤还没好利索，新队友格瓦拉又进手术室！Pramac 雅马哈 2027 双新人正双双和康复时间赛跑",
+            "note": "把瓦伦西亚测试 Toprak 缺席、格瓦拉独自扛旗却早已带伤，以及两人瞄准 1 月底雪邦 Shakedown 合体串成一条故事线。"
+          },
+          {
+            "angle": "硬核科普",
+            "title": "为什么 MotoGP 车手老切胳膊？从格瓦拉“神经减压+泵臂”二合一手术，看懂顶级赛车的握把负荷",
+            "note": "结合 2027 减重与倍耐力抓地特性，科普外周神经受压与传统 Arm Pump（泵臂症）的区别。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhDf1_6IMcwnUyWVpoBH5PIAsNf9dG_M3z7dc_woIrSyfA9F2OuOFSRpS4k-VNpCJXbkwAJXk5xPfwzIHn7T6XdqzUR9coyZQyk1j3PoPPO87woNX83SpA3bOy6N_yjsdAL6YQKjV3tkJxAwtYI1vPO0o85g87lXfLxX-cejSfn7VSL5ewmjxTG7RQrX-42NxIF-fF"
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNaVMc0eOuWVw1bp1WO3yQUJhwCxO6zd5EopFWXmu_k8pF6SmJF7KBuqYKEpbTcTPxLb8f5S1QnE6FTEZ-ooQcYTpR5NhEKUVp4ZGsRX_9UboQNOk6glqpVOQZ0R3w7-719nRbv_uqrN76-EhVSIgZm7bzHhfoJvHbodroMaMrr0k="
+          },
+          {
+            "name": "Corsedimoto",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKS1-25VxEvYKLnOOkB49rP__u5wR0H2nwk9AnuFF56OgkjbuCvPLrwpnmivnjCkxC9haaDG9j6X9fsZUtPBFED-KzQJ2v5K76dzO_tg6R_yd1tbk-I78iy1zAGv0an6M3tw3wM4zWVDR6M3UetQ2qtRKRY-WccHxrqDjRDZRMshhPk82IksFGEUw_hB8wPJAk_ke4kJvaL4rGhQ=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "阿普利亚 · 专利黑科技",
+        "title": "阿普利亚“可变刚度自适应车架”专利曝光：重刹自动锁死保稳定，入弯解锁增抓地还支持不对称设定",
+        "detail": "Speedweek 披露比雅久/阿普利亚最新公开的车架专利：在转向头与引擎前吊耳之间布置可变结构连杆并由刹车油压联动，直线重刹时锁死提升纵向刚性，松刹入弯时释放允许车架形变吸收颠簸与提升倾角抓地，甚至支持左右不对称介入。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSJnTr9QVdWVGH3AhZSPoTPd_7-JA-h-YqhJsgMX90llfdEBHo7iuSi8HGpl-LaKw-M3k6lmZe-yAsjQmL-MloQ4eKEpjp8fAigDFjMxjmKljwEn61Rf_R4wzS0DzRDrwqdciA6cGV4uWuiRLbYFRhB4WHQUWABlLv_iRwtzn4cdA="
+      },
+      {
+        "category": "本田 · 850cc 雪邦私测",
+        "title": "大 E 完成雪邦两日本田 850cc 原型车私测！盛赞轻盈易超车，但警示倍耐力胎衰“几乎是米其林两倍”",
+        "detail": "本田试车手阿莱克斯·埃斯帕加罗在雪邦完成两日 RC214V 850cc 秘密测试后向 Speedweek 反馈：更轻、空力更小的 850cc 赛车有助于近身缠斗，但全场正赛模拟显示倍耐力轮胎衰减速度接近此前 1000cc 米其林时代的两倍，直言“起步抓地力爆棚，不省着跑末段就得还债”。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD4kBdbAKMNymu15nkMeWDI7fclcT8SMVPy0KAa-W_khDNbSzPVl7S8_qyJhofCn0_B0r8_e873ZhlY9OLVaaJv2EjRs6cMQCOhvdAahemAAAVZyaRUIL1KhmI45zWWJEZ2u52m-SjFmuy3TQgfoY5BCAULA4pEfdVdTu53koM_NgPSA=="
+      },
+      {
+        "category": "2015 恩怨 · 后续进展",
+        "title": "马奎斯、洛伦佐相继回应罗西旧账：一个称“只愿记住赛场传奇”，一个直言“替九冠王感到悲哀”",
+        "detail": "围绕罗西新书宣传期再度重提 2015 争议，马奎斯向《El Periódico》表示更愿记住赛道上那个让自己学到争冠心态的偶像罗西；而 2015 年总冠军豪尔赫·洛伦佐则在《Duralavita》播客强硬反击，指出自己当年胜场、杆位与积分全面占优实至名归，替只顾纠结丢冠而非庆祝九冠荣光的罗西感到“悲哀”。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZR618-S35B6Q7cdPuw0r9OQwZhJtYbA2GgeXgCeoB2PvPuBPdF-kdtT5lQoe_gB_KvijQMZE4DRNQxZIn2HAEOoqfDV3LqpwXJno05-7Gp2Y4umgIqAS5IFLl-2-AWMJ_gByVX1-9aiztncPV0qQQZcJOAj3CKcZFbNu5POwSC_VxBwQpEqGvIeg7MHBwtpiXK2SQ43t-doz-suq4"
+      },
+      {
+        "category": "转会市场 · 后续进展",
+        "title": "杜卡迪“千万欧抢人方案”细节曝光：600 万欧付给 Trackhouse 解约，400 万欧两年签劳尔·费尔南德斯",
+        "detail": "随着劳尔·费尔南德斯清空社媒老东家标识，Motor Sport Magazine 进一步披露这笔潜在史诗级挖角的总包构成——向 Trackhouse 老板贾斯汀·马克斯支付 600 万欧元（2027-2028 每年 300 万）买断合同，再加两年 400 万欧元车手薪资共 1000 万欧元；2026 Moto2 冠军曼努埃尔·冈萨雷斯已进入 Trackhouse 深入谈判。",
+        "source_name": "Motor Sport Magazine",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElvnJixwlu9tmrTILjG7pXI_mSZLyvB-ezGi93S2e89xOycYd5ZDmNWifwQL3peyccAnS5XlBKyY9f_sLtuiHfFRtk7g2pPfx3iS39nLX7Nq5SpIuvtM_2cvXsEbbFKr_5OZHPwMr4oncsWGyqopw7AN6_B65ADU3CreIB1g4CalkzmeyhTiF2WzUnOisswAlsLd4foOvDc-7XO6oaKUNezWHthyZxC88-fKPP8H08"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "马奎斯“勒芒后复视复发”引爆全球车迷泪目与致敬",
+        "heat": "爆",
+        "summary": "博洛尼亚庆典上马奎斯揭露在夺得第 8 个顶级组世界冠军前就因复视复发决定封车并拒绝担任试车手，外网与 Reddit 车迷纷纷感慨“拿着巅峰十冠全身而退是最好的结局”，不再苛求其继续冒险。"
+      },
+      {
+        "topic": "阿普利亚“自适应刚度车架”与 850cc 胎衰翻倍引技术党激辩",
+        "heat": "热",
+        "summary": "一边是阿普利亚机械刹车联动变刚度专利引发工程宅拆解，另一边大 E 警告倍耐力胎衰比米其林翻倍，车迷热议 2027 赛季是否会从“极限冲刺”彻底转向“保胎大师赛”。"
+      },
+      {
+        "topic": "2026 年终票选与 MotoGP“北美商业扩张”讨论持续",
+        "heat": "热",
+        "summary": "r/motogp 进入冬歇期年终车手与名场面票选节奏，同时官方连续抛出的 2027 物理隔离围场与 The CW 美国免费转播方案，让社区持续围绕“商业破圈 vs 传统围场灵魂”展开激辩。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "weekday": "周二",
     "heat_level": "高热",
