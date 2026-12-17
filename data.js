@@ -3,6 +3,182 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-17",
+    "weekday": "周四",
+    "heat_level": "高热",
+    "overview": "转会市场迎来重磅官方信号：杜卡迪 CEO 克劳迪奥·多梅尼卡利在博洛尼亚庆典现场向天空体育公开证实，围绕签下 Trackhouse 阿普利亚车手劳尔·费尔南德斯顶替退役马奎斯的谈判“进展非常接近”，仅剩合同细节待敲定；车手言论方面，即将转战雅马哈的豪尔赫·马丁连放双响炮，一方面警告转投阿普利亚的巴尼亚亚“贝泽基比他想象的更强”，另一方面直言 2027 年缩缸至 850cc 的技术新规“让人感觉像在开倒车”；名宿发声中，三届世界冠军豪尔赫·洛伦佐盛赞加盟本田的法比奥·夸塔拉罗与马奎斯同属“绝世天才”，直言“给他发挥的自由就是天才”；此外，阿普利亚官宣 2027 年 2 月 10 日重返诺阿莱总部发布 850cc 新车、马奎斯追忆多维齐奥索为生涯最难缠对手、FIM 主席维加斯 97% 高票连任并发声控成本、MotoGP 官方放出 2026 冷却室未听见特辑等同样热度不减。",
+    "top3": [
+      {
+        "id": "2026-12-17-1",
+        "rank": 1,
+        "title": "杜卡迪 CEO 多梅尼卡利亲口实锤：“正谈判签下劳尔·费尔南德斯，已非常接近！”",
+        "tags": ["权威媒体", "后续进展", "转会博弈"],
+        "team_focus": "杜卡迪 / 阿普利亚 Trackhouse / 费尔南德斯",
+        "summary": [
+          "针对连日来发酵的“千万欧挖角”传闻，杜卡迪 CEO 克劳迪奥·多梅尼卡利（Claudio Domenicali）于当地时间 12 月 16 日在博洛尼亚“Campioni in Festa”庆典期间接受天空体育 MotoGP 频道采访时首度打破沉默，公开证实杜卡迪确已与 Trackhouse 阿普利亚车手劳尔·费尔南德斯进入深度谈判阶段。",
+          "多梅尼卡利直言俱乐部“不打算隐瞒任何事”，并透露双方距离达成协议“非常接近”，目前仅余部分合同条款细节尚待收尾；据多方媒体披露，杜卡迪正利用马奎斯退役腾出的薪资空间，动用约 1000 万欧元总预算（含向 Trackhouse 支付的 500 万至 600 万欧元解约补偿）买断其至 2028 年的合同。",
+          "若交易顺利落锤，2026 年收官站瓦伦西亚夺冠的费尔南德斯将在 2027 年搭档佩德罗·阿科斯塔组成杜卡迪厂队新双核，而 2026 Moto2 世界冠军曼努埃尔·冈萨雷斯则被普遍视为 Trackhouse 空缺席位的头号接班人。"
+        ],
+        "quote": {
+          "speaker": "Claudio Domenicali（杜卡迪 CEO，12 月 16 日接受天空体育 MotoGP 采访）",
+          "en": "We're not hiding anything; there are negotiations underway, and I'd say we're very close, although there are still some details to work out.",
+          "zh": "我们不隐瞒任何事情；谈判确实正在进行中，而且我认为我们已经非常接近达成一致，尽管还有一些细节需要敲定。"
+        },
+        "video_hooks": [
+          {
+            "angle": "官方实锤 / 转会连环扣",
+            "title": "杜卡迪 CEO 亲口认了！谈判已“非常接近”：劳尔·费尔南德斯联手阿科斯塔进入倒计时",
+            "note": "承接前两日“清空 IG 简介”和“千万欧预算”线索，用多梅尼卡利首次公开松口作为实质实锤节点，串联冈萨雷斯顺位升组的多米诺骨牌。"
+          },
+          {
+            "angle": "预算与风险评估",
+            "title": "花 600 万欧违约金买断卫星车手！马奎斯退役留下的薪资空间，杜卡迪这笔买卖值不值？",
+            "note": "对比布莱加内部提拔与重金挖角费尔南德斯两种方案，分析达里尼亚为什么宁可破费也要锁定即战力。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAqnFXQUy5YLHs1zvqRfYVIWfkrJ1fdWB-sowfql8Zob9bLSLZXyZF9wbwFX9kPR2xIPdN4JA4bz5Q7vutQ0UXqLXn233esHE-4RbVy7SsYbjUka-QVEoKtKigKXWD2j966-KVG0NXbm2Sqjx49EJE7XcIMt8tfmwOM7TjCjfY4dyUVbH1g3xoG6IG"
+          },
+          {
+            "name": "Grande Prêmio",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2q0-zFr1TTm9lbZIEK4N6kq1Xdbz-5iglPRpuCebRMq5WpnGdZfhT5j661YuajBUz2Q2ep-LrFtVjUfwuaJtYy42g81-B2U6KYS9LGpmM9qAPtJmGIjW8IHwpDBI2MNcROl2iLoBv3snof9uCNlq4ixgxpB8VD4MGtuw0Q4gWHLRy8Zll5AsKB6ORj2Jubs41CK3sBs2l4r_YoGu4VwBbpTjOLT6YzX95"
+          },
+          {
+            "name": "GPblog",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpQ4xEW3wB6veKkVDuZAGF5SR49YEhP9PyxuD2WYt-Y5TCsEmD3F_77KrjUA9fWyjlxNbywpBrbOmk71AzRzA1-Iq5lYtsEpT6QuZ5LJYntOplwre2y2zuwjg-Ye3oluU-mzqGZ2Yt4EE_XZXGGNPcnLmCDn6WCfPXQB2K8nRhsvMS38NCEcA-OOtyyTlLnRg="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-17-2",
+        "rank": 2,
+        "title": "豪尔赫·马丁双响炮！警告巴尼亚亚“贝泽基比你想的更强”，吐槽 2027 850cc 新规“像在开倒车”",
+        "tags": ["权威媒体", "车手言论", "850cc 新规"],
+        "team_focus": "阿普利亚 / 雅马哈 / 巴尼亚亚 / 马丁",
+        "summary": [
+          "即将离开阿普利亚转投雅马哈厂队的豪尔赫·马丁（Jorge Martín）在 12 月 16 日见报的 Crash.net 与 Motorsport.com 专访中接连抛出重磅言论。谈及将顶替自己空缺、与杜卡迪分手后以多年长约加盟阿普利亚的弗朗切斯科·巴尼亚亚（Pecco Bagnaia），马丁率先向老对手送上犀利“预警”。",
+          "马丁指出：“佩科是一位天生的冠军级车手，我也认为他需要一切都处于完美状态才能发挥出色，我相信阿普利亚能给他提供这种动力。”但话锋一转，他明确提醒巴尼亚亚切勿低估新队友、2026 年度亚军马尔科·贝泽基的恐怖水准，直言贝泽基处于不可思议的巅峰状态，且“会比他想象的更强”。",
+          "同一段采访中，马丁也对 2027 年全面切换至 850cc 引擎、削减空力并禁用车身高度调节装置的新规表达了保留态度，坦言刚过去的 1000cc 时代拥有史上最快、最具竞争力的赛车，“让人感觉我们像是在开倒车（going a bit backwards）”，转骑性能相对下调的新规赛车需要心理适应。"
+        ],
+        "quote": {
+          "speaker": "Jorge Martín（接受 Motorsport.com / Crash.net 专访评价 2027 850cc 规则）",
+          "en": "From my side, I look forward to the future. But it's a bit strange because it seems like we're going a bit backwards. For me, these [1000cc] bikes are the most competitive bikes in history, the fastest times, records... I really like them, I really enjoy them, and it will be strange to go to a more less performing bike.",
+          "zh": "就我个人而言，我期待着未来。但感觉确实有点奇怪，因为这看起来像是我们在开倒车。对我来说，这些（1000cc）赛车是历史上最具竞争力的战车，拥有最快的圈速和纪录……我非常喜欢它们，也很享受骑行它们，接下来换到一台性能有所下降的赛车会显得有些怪异。"
+        },
+        "video_hooks": [
+          {
+            "angle": "车手心理学 / 内斗预警",
+            "title": "离开阿普利亚前留下一句大实话！马丁警告巴尼亚亚：别小看贝泽基，他比你想的更强",
+            "note": "用“刚离队的前任评价新欢组合”制造吃瓜视角，深度拆解贝泽基 2026 年度亚军统治力与巴尼亚亚“需要完美环境”的性格弱点。"
+          },
+          {
+            "angle": "技术流争议",
+            "title": "850cc 真的是在开倒车吗？马丁一句吐槽炸出围场分歧：史上最快的 1000cc 时代正式落幕",
+            "note": "结合前几日大 E 吐槽倍耐力胎衰翻倍与布莱加谈抓地力下降，汇总现役车手对 2027 降速新规的真实不满与期待。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (评巴尼亚亚与贝泽基)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdMty5WJn8169q2XZtL_5uu2G4yuGByRMb-PR-N9OirqUrnS2fSkn-JOPSUqlsIDS5iuGFrx8tDN2hYBISNL4buPyl1H7YyJYgiYkSaxfVufuIx9EAWxgC9TAcA6At7qzHojYQz9neSK7q9jxmSorG03LcqUnNaBRCABDZxYmEI856rRxUWi8YViihnbhJit9FcGjI0q9pIj-MUmdjBQN_jOpSK-oNyg=="
+          },
+          {
+            "name": "Crash.net (评 850cc 新规)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF--Q3zDKG9yhg1u9J1LhNLBY7WC2wpQi-64O-2FPokypN6JtGwVnbJSUsqt9l1Q6dEvXywFVuSIzSqjT9kYAyDTEOLrpCpdmIsPyfdWge5VG7yf79jQiEQpWubOUP8joYulPBfIdYqisvpBVb3D0aNHsrraBAsA9AeuxI9yPwM9tp14QD3sbGkeaD-1JJtW-Q="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-17-3",
+        "rank": 3,
+        "title": "洛伦佐重磅评点 2027 天赋格局：盛赞转投本田的夸塔拉罗“给他自由就是天才”，与马奎斯同属绝对天花板",
+        "tags": ["权威媒体", "本田 HRC", "车手市场"],
+        "team_focus": "本田 HRC / 雅马哈 / 夸塔拉罗 / 洛伦佐",
+        "summary": [
+          "随着法比奥·夸塔拉罗在 2026 瓦伦西亚 850cc 测试中驾驶本田 RC214V 首秀刷出圈速榜首，三届 MotoGP 世界冠军豪尔赫·洛伦佐（Jorge Lorenzo）近日在西班牙热门播客《Dura la Vita》及 Speedweek 报道中对这位法国车手给出了极高评价。",
+          "洛伦佐将夸塔拉罗与刚退役的十冠王马克·马奎斯并列为围场过去几年仅有的两位“现象级天赋车手”，直言尽管雅马哈近年赛车竞争力低迷让夸塔拉罗陷入漫长挣扎，但他的纯粹速度从未褪色。",
+          "洛伦佐断言：“如果你给夸塔拉罗自由发挥的空间，他就是个天才！”——这番话也精准呼应了外界对本田 HRC 大刀阔斧重组管理层并围绕夸塔拉罗打造 850cc 新车的高度期待，在马奎斯退隐后，谁能接管围场头号门面正成为热议焦点。"
+        ],
+        "quote": {
+          "speaker": "Jorge Lorenzo（《Dura la Vita》播客 / Speedweek 12 月 16 日报道）",
+          "en": "Marc and Quartararo are two exceptional talents, two incredibly fast riders. If you give Quartararo the freedom to flourish, he's a genius!",
+          "zh": "马克（马奎斯）和夸塔拉罗是两位极其罕见的绝世天才，两位快得不可思议的车手。只要你给夸塔拉罗尽情绽放的自由，他就是个天才！"
+        },
+        "video_hooks": [
+          {
+            "angle": "名宿背书 / 本田复兴叙事",
+            "title": "洛伦佐罕见盛赞：除了马奎斯，现役只有夸塔拉罗称得上“绝世天才”！转投本田真要起飞了？",
+            "note": "把夸塔拉罗瓦伦西亚本田首测第一、全年仅摔 5 次的控车极限，和洛伦佐“给他自由就是天才”合流，直接拉满 2027 本田复兴悬念。"
+          },
+          {
+            "angle": "雅马哈扎心对比",
+            "title": "五年浪费了最黄金的巅峰期？洛伦佐一语戳中夸塔拉罗与雅马哈分手的全部遗憾",
+            "note": "结合梅雷加利自曝 113 分创现代新低与夸塔拉罗转投 HRC，引发车迷关于“车手与赛车谁成就谁”的深度评论互动。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzTRBL9-36suyt9a_WmYXA6KhjFLMOMMDUUjQm3YKoS_Ac6aJiBz5558ys-79s_UBQV1875jnZtJSLGbb1p7tPSmpU-3DPTIwNHckFKLwYy-rMMFRzizqFJexzJasmDnDdu5IdsHG-TTOHcvO--NTGhnZBkWhP0dhJHmBbOyR8p3votLUxOwToaQF0pj4DY2wHQmw8eeD9ZvM="
+          },
+          {
+            "name": "MotoGP.com",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdedhGkBJSaNJEEk2M2ORAZa3GJrIpof6q7rZWAye3eYJktue6wh8dTCeNeLVSiZ3LyzAtvBHgi9Khm8wbvkcmtrovUc0DFXhRuXzSPFXUyvrKfOFbedOhJMSHPi4OZmcPqipqvC-Mru8xLsZLq5ERsiD9CbxGiggSTaVhW7aJMnDq1uQgR_6Ry5Fx-3NQIHLcgw9j"
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "阿普利亚 · 2027 官宣",
+        "title": "阿普利亚官宣 2027 年 2 月 10 日诺阿莱主场发布新车！巴尼亚亚携手贝泽基首发 850cc RS-GP",
+        "detail": "阿普利亚车队 12 月 16 日正式公布 2027 赛季官方发布会日期：定档 2 月 10 日（泰国武里南季前测试结束数日后），打破往年赴米兰等地办展惯例、重返诺阿莱研发总部，由马可·贝泽基与重磅新援巴尼亚亚共同揭幕全新 850cc RS-GP；与此同时，意媒曝出阿普利亚 CEO 里沃拉被传进入法拉利 F1 管理层视野的围场流言。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGli4YpAq6A0whY330E8JhKwxTbbKpumJtZQ-7qgzvd6N4eWyTHi2HycgAzSwyFktRlVbLGlf94hTjIKvbDgbG8JHJ-IKQpazXWnDANhhzvBVQhDwcgZIeZHMVQ9UIarsszgPPsm-fQK3rIReAtU1iFtiqrxhDdzonuyeA9W55EJRl0A4Il1V6mB0H-1Pk="
+      },
+      {
+        "category": "杜卡迪 · 后续进展",
+        "title": "马奎斯庆典追忆生涯最硬宿敌：点名多维齐奥索是“缠斗最多、输给他最多次”的人",
+        "detail": "在博洛尼亚“Campioni in Festa”庆典采访的更多细节披露中，马奎斯回顾生涯曾与佩德罗萨、洛伦佐、罗西、夸塔拉罗、巴尼亚亚与马丁等众多高手交锋，但明确指出 2017-2019 年效力杜卡迪的安德烈亚·多维齐奥索才是自己“并肩缠斗最多、输给他最多次”的对手；他同时详述了今年勒芒冲刺摔车脚部骨折后咬牙在穆杰罗复出的煎熬历程。",
+        "source_name": "Moto.it",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6iugIijvLByjHgy5vjs4C9HztIe_FVGdHasim7DTMVgtBq40nF0nUzLQO0Qzmg1EDQTxxDsqYkxyExrINBzv9QDiZmgDhDKMTthsv-LprZJbCfLHx6WBCoLSw2zPjvUfCLcvFVQJXsCyMOWkeOO6nN9tZ88yZTgSUa244k6_03h8w0huJSSjX6Vb588fWCZfO7hqcI6_u4mG59-ijimZr-Q=="
+      },
+      {
+        "category": "FIM / 赛历 · 官宣",
+        "title": "FIM 主席维加斯 97% 高票连任第三任期！巴西戈亚尼亚发声警示控成本，痛批巴西站路面“灾难”",
+        "detail": "国际摩联（FIM）主席豪尔赫·维加斯以 97% 得票率压倒性连任第三届任期后，现身巴西戈亚尼亚第二届 FIM 洲际运动会，联合 MotoGP 体育娱乐集团强调“必须压低参赛门槛、不能让年轻天才因缺钱止步”，同时直言 2026 赛季巴西站此前出现的赛道沥青路面问题是“绝不能重演的灾难”。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPhyK3dK2MxDu4Bv786N_xexpvyfPt7POMhuGE73avEk_6liLc8-VeO1huG3lHfH2uott9Kpy3HSMkKEvkUgqWH4KdVq13JiHEa2dJ8LqQSX8ogg7bs8yxhbz9c5sAfwbTPePmdvd_EHjGvwsmf5LJHs7fFQLbX8T-lUDYUGnQFVOMTn-Tgoqb-UVlR5BJzH8Sn57HbGMxlI7Jp8pEXCo="
+      },
+      {
+        "category": "官方特辑 · 冬歇回顾",
+        "title": "MotoGP 官方放出《2026 冷却室未听见》名场面：马奎斯惊呼“看到火花”，阿科斯塔自嘲“再摔车队要杀了我”",
+        "detail": "进入冬歇期，MotoGP 官网于 12 月 16 日上线 2026 下半季赛后冷却室搞笑与幕后对话集锦：包括阿拉贡站马奎斯、阿科斯塔与贝泽基复盘碰撞时爆粗惊叹“我看到火花，到底发生了什么”，奥地利站阿科斯塔夺得 KTM 首胜后自嘲“要是正赛再摔车队非杀了我不可”，以及日本站车手们把阿科斯塔和巴斯蒂亚尼尼搞混的乌龙瞬间。",
+        "source_name": "MotoGP.com",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS4Er8clYgXrX-PgVkXuuzUFi6T9VBD98cC7RR3ptdfOz69CFXJycPrvQmj6_PIf9RQFUa9I_f280ZB9o5Tmy-E9ETjVt-UcqF3_IiST2q4-2ptegPNLPWtmgA4C0H0zaMoE2VxnLFtQWyodRi8_TtxbpCesVV6-xi320iAIY7xXBh3MdGMH7K6BOCqzyFNGp7DRglWaF47dYPLws5SkexPVBkZGXuTw=="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "多梅尼卡利松口“接近签下费尔南德斯”引爆 r/motogp 阵容大洗牌讨论",
+        "heat": "爆",
+        "summary": "杜卡迪 CEO 亲自证实谈判接近尾声后，Reddit 车迷热烈讨论 2027 杜卡迪“阿科斯塔+费尔南德斯”与阿普利亚“巴尼亚亚+贝泽基”的正面硬刚，同时感慨劳尔·费尔南德斯从险些跌出 MotoGP 到接班马奎斯的逆袭剧本。"
+      },
+      {
+        "topic": "马丁吐槽 850cc “开倒车”与巴尼亚亚阿普利亚内战预警引发热议",
+        "heat": "热",
+        "summary": "车迷对马丁“850cc 像在开倒车”的评价分成两派：性能党怀念 1000cc 极速狂飙，竞技党则认为减空力与禁高低调节装置才能找回近身超车；而他警告巴尼亚亚小心贝泽基更让阿普利亚明年的队内戏码提前升温。"
+      },
+      {
+        "topic": "马奎斯追忆多维齐奥索 vs 阿戈斯蒂尼盛赞“当代最伟大”唤起时代情怀",
+        "heat": "热",
+        "summary": "随着马奎斯在庆典点名多维齐奥索是最难缠宿敌，外网与社区涌现大量 2017-2019 红白巅峰对决剪辑回顾，许多老粉感叹那个没有过度空力干扰的近身拼刹年代令人格外怀念。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "weekday": "周三",
     "heat_level": "高热",
