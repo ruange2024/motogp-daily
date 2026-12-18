@@ -3,6 +3,194 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-18",
+    "weekday": "周五",
+    "heat_level": "高热",
+    "overview": "2027 转会市场重磅靴子正式落地！杜卡迪联想厂队与 Trackhouse 阿普利亚同步官宣，劳尔·费尔南德斯签下 2027-2028 两年厂队合约接替退役的十冠王马奎斯，与佩德罗·阿科斯塔组成全新全西班牙青年双核；杜卡迪总经理达里尼亚盛赞其契合红军价值观，而 Trackhouse 老板贾斯汀·马克斯则模仿马奎斯经典举牌桥段发视频幽默“在线招人”，Moto2 新科世界冠军曼努埃尔·冈萨雷斯亲承合同含“MotoGP 放行条款”，随时零阻递补空席。深度专访方面，即将转战格雷西尼杜卡迪的 2020 世界冠军琼·米尔首度揭露今年在本田崩溃离场的隐秘真相——竟因长期代偿“视觉处理障碍”在 360 km/h 极速下过载；The Race 专访本田功勋施特凡·布拉德尔，揭秘其从试车手转型“车手翻译官”助阵夸塔拉罗与莫雷拉的全新定位；此外，Pramac 领队博尔索伊肩部手术后晒医院全员拼图自嘲“冬歇手术马拉松”、名记解析杜卡迪看重费尔南德斯携阿普利亚研发情报以及扎尔科新传记上架同样引发热议。",
+    "top3": [
+      {
+        "id": "2026-12-18-1",
+        "rank": 1,
+        "title": "杜卡迪正式官宣签下劳尔·费尔南德斯！2027-2028 搭档阿科斯塔接班马奎斯，Trackhouse 老板晒牌整活“招人”",
+        "tags": ["官宣", "后续进展", "转会博弈"],
+        "team_focus": "杜卡迪 / 阿普利亚 Trackhouse / 费尔南德斯",
+        "summary": [
+          "当地时间 12 月 17 日，杜卡迪联想厂队与 Trackhouse 阿普利亚车队同步发布官方通告，正式敲定 MotoGP 冬歇期最受瞩目的席位归属：26 岁西班牙车手劳尔·费尔南德斯（Raúl Fernández）以一份覆盖 2027 至 2028 赛季的两年厂队合约加盟杜卡迪，将顶替十冠王马克·马奎斯退役后的空缺，与佩德罗·阿科斯塔组成全新全西班牙青年厂队阵容。",
+          "杜卡迪赛车部门总经理吉吉·达里尼亚（Luigi Dall'Igna）在官方声明中热情欢迎费尔南德斯加盟，强调其展现出的天赋、野心与决心与杜卡迪 Corse 价值观完美契合，并特别感谢 Trackhouse 团队在谈判中展现的透明与建设性精神——此前杜卡迪已通过多方披露的数百万欧元级补偿方案买断其原定至 2028 年的合约。",
+          "告别效力三载并携手拿下 3 个分站冠军（含 2026 瓦伦西亚收官战登顶）的爱将后，此前曾强硬回怼杜卡迪的 Trackhouse 老板贾斯汀·马克斯（Justin Marks）在官宣当日也上演幽默公关：模仿马奎斯昔日经典手牌桥段发布社媒短片，举牌调侃“好吧……现在场面有点尴尬了，有谁认识靠谱的好车手吗？”并向费尔南德斯和马奎斯致谢，引发全围场围观其新援人选。"
+        ],
+        "quote": {
+          "speaker": "Luigi Dall’Igna（杜卡迪 Corse 总经理，12 月 17 日官方欢迎声明）",
+          "en": "We are thrilled to welcome Raúl Fernández to the Ducati Lenovo Team. Raúl embodies talent, ambition, and determination—qualities that align perfectly with Ducati Corse's values and that he has already demonstrated across every category of the World Championship in which he has competed.",
+          "zh": "我们非常激动地欢迎劳尔·费尔南德斯加入杜卡迪联想车队。劳尔身上体现了天赋、野心与决心——这些品质与杜卡迪 Corse 的价值观完美契合，他也在自己参加过的世界锦标赛每一个组别中都证明了这一点。"
+        },
+        "video_hooks": [
+          {
+            "angle": "官宣落锤 / 逆袭剧本",
+            "title": "正式官宣！劳尔·费尔南德斯接班马奎斯披上杜卡迪红袍，从险些跌出围场到厂队顶薪的疯狂反转",
+            "note": "承接前几日“清空 IG”与“CEO 认了很接近”的连续剧，用官方签字+达里尼亚盛赞+2026 瓦伦西亚力压马奎斯夺冠画面收尾，完成终极闭环。"
+          },
+          {
+            "angle": "整活公关 / 多米诺骨牌",
+            "title": "收了杜卡迪支票后，Trackhouse 老板举牌在线“招人”！下一个坐进阿普利亚卫星车的是不是冈萨雷斯？",
+            "note": "用贾斯汀·马克斯致敬马奎斯的搞笑手牌做开场 3 秒钩子，顺势切入 Moto2 冠军冈萨雷斯“合同含免费放行条款”的后续接棒悬念。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "MotoGP.com",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM4PwodQfkUGWZ_CAUqLdZTf4bHdX8FKiWBsGYseZX0nG5_PbLn7326PlPYyHTri2Ymjd6s9imDUmMXaXXl5z4hphlhGi9BIZrOHv5dLCeLNUb_-IsUU-3Xr6-GrjuKNw9fAVbIRCVmRiRVoDfjDYgN-fZPaRKrG6leUFG-ThyNNjkjIxNDvv1fqDEGJCgurzQAeEYq4qu6FO1dhfpexwQoH5drh738oUCdVDG1B9IyYvdlmyzlNffaKkyrQdnkuq3N1JX-l6U2dVFnwg="
+          },
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0GFKkR8twSbKIWSJ9HGMrv-rB0EK4CpSRvI5taRgTKvydD5xFy4vSq6JOwoug_vO2Rj86J2zrOBv5yJAG_HpihEYSPMBkBocmyqceeqtQB1JOojxWSlFrryn7oQQFoWfotgNDGKdclstnOkz8ezRk2bDW7_sIKz9wNLjMPTC-7ISfF3N7Ir1cZQQQ8svIYKttAlXSWFl0Xys="
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG2O6b2KfFv4uKVDIzxOFk7_2SCBkqu4CfH3cp7Xsx-8SdLgVDUqEvNBhArLk3YBYVdTcxXI_tN8apgbg8pXg45TpsgTFRbbOGFCllmPpwh25Cis8WbnX1-B1SvaudI2DzVQ_gtmZRkg5MInnYIN-ftezTpMMrg0crQAGKXKvr08wrGZQstcaRvvE="
+          },
+          {
+            "name": "GPblog",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRA4i5_7WotODM0OqpuP0U9EMfBMeIETEJiCFndV4yuCuStcz0QKGsD4qNBTypNrb05hjKeK_gnBrm4PyAWkZnhXb1Y0vT9qmBHOtyeglsNbv3AhyUe_xoLNVnjJQGEWChFfMBZxphlBRQj1R9PQEjeO62nPS7I2y5U8kQzjIB-XaGsb3C4kIr8zsND4gDY5vI1t7eLw=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-18-2",
+        "rank": 2,
+        "title": "琼·米尔坦承“灾难性”本田末季隐秘真相：竟因隐藏“视觉处理障碍”在 360 km/h 极速下崩溃",
+        "tags": ["权威媒体", "车手专访", "车手健康"],
+        "team_focus": "本田 HRC / 杜卡迪 Gresini / 琼·米尔",
+        "summary": [
+          "即将于 2027 赛季转投 Gresini 车队、骑上厂队规格杜卡迪赛车的 2020 年 MotoGP 世界冠军琼·米尔（Joan Mir），近日在接受 Speedweek 与 Grande Prêmio 专访时，首度剖析了自己在本田 HRC 惨淡收官的 2026 末季背后鲜为人知的健康真相。",
+          "米尔透露，从今年圣马力诺站米萨诺周末开始迫使他退赛休战的危机，并非外界普遍以为的单纯撞车挫败或体能下滑，而是他职业生涯长期强行代偿的“视觉处理障碍（visual processing issues）”彻底失控——并非基础视力问题，而是大脑在面对高速变化画面时无法高效处理视觉信息，引发了慢性剧烈头痛、视力模糊与极度精神衰竭。",
+          "米尔感慨，若自己只是普通运动员或从事常规工作，甚至根本不会察觉到这个隐疾，但在 360 km/h 极速狂飙与持续光线冲击的 MotoGP 赛场上他最终“彻底崩溃了”；所幸此后接受的专项神经疗法与视觉康复训练已有效缓解症状，帮助这位前冠军重整旗鼓备战明年格雷西尼首秀。"
+        ],
+        "quote": {
+          "speaker": "Joan Mir（2020 世界冠军，近日向媒体揭露 2026 本田末季健康危机）",
+          "en": "If I'd been an ordinary athlete or someone with a normal job, I wouldn't even have noticed it, but we're racing at 360 km/h, with constant changes, and in the end I broke down.",
+          "zh": "如果我只是一名普通运动员或者干着一份常规工作，我甚至根本不会察觉到这个问题；但我们是在以 360 公里的时速狂飙，面对瞬息万变的画面，到最后我彻底崩溃了。"
+        },
+        "video_hooks": [
+          {
+            "angle": "伤病内幕 / 深度共鸣",
+            "title": "在本田频繁摔车退赛的背后，琼·米尔首度自曝“视觉处理障碍”：360 公里时速下大脑直接过载！",
+            "note": "先用外界对他“玻璃人/本田摆烂”的刻板印象做反差，再揭晓视神经与大脑高速信息处理失衡的真实医学困境，车迷共情力极强。"
+          },
+          {
+            "angle": "2027 战力重估",
+            "title": "治好隐疾又换上格雷西尼杜卡迪！2027 年的琼·米尔，有机会找回 2020 世界冠军的稳定本色吗？",
+            "note": "结合米尔此前在瓦伦西亚首测初试杜卡迪的动向，展望他搭档奥尔加多在格雷西尼触底反弹的可能性。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2c50MLtr27Ki7PVi-lzuVgwBKNifMhsVtaDZcO2qzK3ykT4m_0479r1XVxI_p5WIXp4BNCGpMOUmZwb_d1wR08q7Ehwf9gJ1hqSE0kLd6qA71ejdFe4XtUivO0WglXvEWUNZP8vjn_pSLrB67uQ1LCR2M-Zb3mNXSIJr9qz0-JC7F7ay8ycnAQsIVz5hQxDbxqS3qgxhgYGzH"
+          },
+          {
+            "name": "Grande Prêmio",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbopYLTk4Za6CJUFwsZh9jprtOJ-9XB0ST0oikxQItxSu02Q5wAfFhAg-EEhBkpfeUfz4PFIFCOR52tjSEYx6KqxfSK3outa4t48lfsNz7r-AjtTFrUDHNhyqVl_9GEk4WzQ97SgWpBjjncpOoQBKyCNkOaE5zztlwLSajT355WpDbqgNHgzYKOV1Z6dzn5ZDv-z8UZDU6dGy9uC1zabRJDwqvwQvkDi7z6Ppk7AqT"
+          },
+          {
+            "name": "Motociclismo.pt",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHji6lV5rHYvl8fnJlODET27sN9LARSo6R9YxnexRTCpw9WoPcKHPsjzxaSH15Gnh7mOkTyiiwJkak_6zSNOBPDwSuVQMetyznwE6Bv0zQNcE1Xzrc9W8FLSxecymplik8pcW__hxvMsTJD0IZNQq9JqG3d"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-18-3",
+        "rank": 3,
+        "title": "本田 2027 复兴拼图再落一子！The Race 专访布拉德尔揭秘新角色：“车手翻译官”专职对接夸塔拉罗与莫雷拉",
+        "tags": ["权威媒体", "后续进展", "本田 HRC"],
+        "team_focus": "本田 HRC / 夸塔拉罗 / 布拉德尔",
+        "summary": [
+          "The Race 于 12 月 17 日发表长篇专访，深度拆解本田 HRC 围绕 2027 年 850cc 新时代的内部重组拼图：长年担任试车手的施特凡·布拉德尔（Stefan Bradl）已正式卸下主力测试任务（由阿莱克斯·埃斯帕加罗与中上贵晶接手），转而出任全新的赛事协调员（Sporting Coordinator）一职。",
+          "布拉德尔在采访中被定位为日系厂队的“车手翻译官（rider translator）”——随着技术经理川濑干彦（Mikihiko Kawase）接替退居 HRC 顾问的阿尔贝托·普伊格担任厂队领队，布拉德尔将在每个比赛周末站上赛道边，在车手下车的第一时间贴身捕捉其技术反馈与真实情绪。",
+          "面对重磅空降的新核心法比奥·夸塔拉罗与巴西新星迪奥戈·莫雷拉，布拉德尔坦言在顺风局时车队无需复杂协调，但当顶级赛场遭遇硬仗与瓶颈时，自己这座横跨欧洲车手思维与日本工程总部之间的桥梁将发挥关键润滑作用。"
+        ],
+        "quote": {
+          "speaker": "Stefan Bradl（本田 HRC 新任赛事协调员，12 月 17 日接受 The Race 专访）",
+          "en": "I mean, I will be closely listening to the riders. It's not going to be one [specific] job that I have to do. It's going to be something more.",
+          "zh": "我的意思是，我会非常近距离地去倾听车手们的心声。这不会是一件单一固定的差事，而是涵盖更广泛沟通与协调的核心角色。"
+        },
+        "video_hooks": [
+          {
+            "angle": "管理层透视 / 本田转型",
+            "title": "签下夸塔拉罗还不够！本田把老试车手改成“车手翻译官”，日系巨人终于要解决沟通顽疾了？",
+            "note": "串联夸塔拉罗瓦伦西亚 850cc 首测登顶、洛伦佐“给他自由就是天才”以及川濑取代普伊格，讲透 HRC 为什么需要欧洲文化桥梁。"
+          },
+          {
+            "angle": "角色科普 / 围场岗位",
+            "title": "除了领队和技师长，MotoGP 围场里的“车手翻译官”到底是干嘛的？布拉德尔亲口拆解真实日常",
+            "note": "借由布拉德尔从车手变管理者的转型故事，向观众科普现代厂队如何管理顶级车手的情绪与研发诉求。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Race",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFT7NuUat8DgQNmoGmx9ZtEm3-B9Iznw3j08s6fpM_260hAPsQI0KjjKSjF_rFwjAkDaYf9-kmkU4U8Od-ojtNLoMZrGvZFnw1j761mjCqptwqUZybH3qo06bv8SAYGX7YRuKtdEm1nDo5T73IAWpBt-zWlSiPDljB9VownQYxwHx8aMz-7hd-nCWcDqTQTpIUgoYZR4w=="
+          },
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUG9WQ4GEI7P9nt7VaTbTQEpLLrynXtjCup0C307BVoD3Eh_SBmY0KYHVGVK67nsr0Mw5avJlPPoSNzvdAohQ2JaCUFjno3oOqJN3Z6NR1nRD350pH1U7g5q5VMvEfgHVMRTRXVUqN-NzifG3F9O8LPTjOVANW2wJWTZ7IiNCrdjA2hHAat9uug0T04c1tUnM7tbbhSVn8Ul5LuY-eI1fkbA=="
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHswNqCQXaArIIQa_IIpvwXVAcxqfB7uesaU2EKy2yeef5CZ_EVYPqw2CbXgl54Rf32pn7lYux3FEfdR6l2zJV3ELwshf88gMfKeMvIhKGjoVAvtTWvyxXSRybJ0o7MP97DzMl3bQoFmBR4VX5BB2LCUKRnLklIYOGKARVs-z_k0TUFzkMP6Q=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "转会多米诺 · 后续进展",
+        "title": "Moto2 冠军冈萨雷斯亲承合同含“MotoGP 放行条款”，随时零阻上位 Trackhouse",
+        "detail": "随着费尔南德斯正式官宣加盟杜卡迪，2026 Moto2 世界冠军曼努埃尔·冈萨雷斯（Manuel González）成为接替其搭档巴斯蒂亚尼尼出战 Trackhouse 阿普利亚的头号热门；他向 Crash.net 证实自己与 IntactGP 签有免阻升组条款：“只要有 MotoGP 车队想要我，没有什么能拦住我。”",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi45IdrEdV3zyXMVlxdw03b2U4q8oPMI7U1jnx-vmNhPQTNVvb7GCrtgF788O8gP2UP-JAdgV9Od7otEZvXquS53TlHfzq_69onUZYhZGQKEtYgN2WMjTHRS1eGFfUYkreY_9SNPNLyOItICQGYyLpvltZSyE0doZAzoTEnl7tlClZdieEvbDF6J4CFZCFpsHnSl9jondwVq01gaExzep8E3YV7_kcdPZtNFpi"
+      },
+      {
+        "category": "雅马哈 Pramac · 车队动态",
+        "title": "Pramac 雅马哈上演“手术马拉松”！领队博尔索伊完成肩部手术，晒医院拼图自嘲抱团",
+        "detail": "Speedweek 披露，经历仅积 52 分车队榜垫底的 V4 艰难首季后，Pramac 领队吉诺·博尔索伊也在意大利接受了推迟已久的肩部手术；车队社媒随后晒出博尔索伊与同样处于术后康复期的 Toprak、格瓦拉的住院拼图打趣：“这正说明我们全队同舟共济！”",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsO-4_c_SIMf1yDBtFgws95NBdVYVh0EJEqvobkW6S-JU5i1vxX9UkP5YUhrS9phhzcL61UCpfyjJmbX_-6QypTYMmqv9ycCnY4Jzv4UjP3JU10CpNZW5AyM1MKYXPzM6MMtUFfEB1ZDncDzqkFahYvR8RDq69f8EQTtcnEppEbHpQVY1122ox5BYUonvY8TRARcgd4DA2GZDqOIsUhxHswpu4mCfJyy-RWBuH"
+      },
+      {
+        "category": "围场幕后 · 转会拆解",
+        "title": "名记复盘杜卡迪重金抢人深意：不止看重单圈速度，达里尼亚意在撬动阿普利亚 850cc 研发情报",
+        "detail": "Mat Oxley 与意大利天空体育 Rosario Triolo 联合披露这笔约 1000 万欧天价买断的战略逻辑：在 VR46 拒绝放人后，杜卡迪不仅以两年+可续约选项锁定能配合阿科斯塔的即战力，更看重费尔南德斯在阿普利亚体系积累的赛车调校与 850cc 研发认知。",
+        "source_name": "Motor Sport Magazine",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqCGvktC3eN6eBhrdDliFK0FFjutlAOqF0I7YqE9qumsFXGdC4l-uh613vk_HZLXRV4ljYGvH2kBScAweNPyfqng5RSjNVN-P-wAtTfk3lHuooP11mLGjYiAzreChHzn_qOr-38wuDt7P_hH1yfmpUn-jzG_8uXseuw5MurYDZO4VuS_3u_xynnb5LqJQTXjip1CHGnrXktoOAuFnwmfO2XYfLefNXi1kv2SlYPRNL"
+      },
+      {
+        "category": "围场人文 · 冬歇书讯",
+        "title": "扎尔科官方授权传记《胜利与宽恕》获 Speedweek 推荐，深挖前经纪人阴影与勒芒圆梦路",
+        "detail": "进入冬歇阅读期，Speedweek 重点推介法国名记 Michel Turco 执笔的扎尔科传记《Johann Zarco – La Victoire et le Pardon》，全书回顾这位本田老将脱离早年经纪人劳伦·费隆严苛控制后的自我重建，以及最终在勒芒主场雨战夺冠的感人历程。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3l8T79MIohn2rJK4Y3vnmQ1iQ0tX4BngR_DX29cPVbfqzTVaD_9nweL-8wBhVOUMzL7TJXUzjLm_Ah-Xin6bQc6Cw-Bn-8HKlj5HF9PnKGgi6GKtTYRHtg4fetl2zoaxRrp1WZ89XBPGSQ-fLXJd6agYHE_fV8OPuUzqsqDGqsnGPoy_Z-buf7dPzPPqZM7ID"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "费尔南德斯官宣接班马奎斯引爆 r/motogp，“史上最狂逆袭”刷屏",
+        "heat": "爆",
+        "summary": "随着杜卡迪官方宣布 2027-2028 合约，Reddit 车迷集体感慨劳尔·费尔南德斯从当年 KTM 失意甚至濒临离开围场，到两年后坐进红军厂队搭档阿科斯塔的戏剧性反转，同时猜测其带来的阿普利亚技术经验价值。"
+      },
+      {
+        "topic": "Trackhouse 老板举牌“在线招人”笑翻社媒，全网催更冈萨雷斯",
+        "heat": "热",
+        "summary": "贾斯汀·马克斯致敬马奎斯举牌视频上线后，车迷纷纷在评论区玩梗“这就是 600 万欧落袋后的松弛感”，并集体点名 2026 Moto2 冠军曼努埃尔·冈萨雷斯抓紧接棒。"
+      },
+      {
+        "topic": "琼·米尔“视觉处理障碍”自白引发舆论反转与同情",
+        "heat": "热",
+        "summary": "得知米尔并非单纯控车失误，而是常年在 360 km/h 极速下硬扛视觉过载直到米萨诺崩溃后，r/motogp 不少曾质疑其频繁摔车的车迷表示理解，并期待他明年在格雷西尼杜卡迪重焕生机。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "weekday": "周四",
     "heat_level": "高热",
