@@ -3,6 +3,190 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-19",
+    "weekday": "周六",
+    "heat_level": "高热",
+    "overview": "冬歇周末围场暗流涌动！在瓦瑟尔闪电辞任法拉利 F1 领队后，阿普利亚赛车 CEO 马西莫·里沃拉与马拉内罗的接触全面升级：意媒披露法拉利已开出正式报价并安排其与主席约翰·埃尔坎高层会晤，前 MotoGP 车手梅兰德里昨日更在 GPblog 报道中直言“我认为他们已经拍板”，但里沃拉强硬索要完整决策自主权、拒受高管架构架空成为最大博弈焦点，刚夺制造商与车队双冠的阿普利亚正面临管理层地震风险；技术复盘方面，雅马哈技术总监马克斯·巴托里尼接受 Speedweek 深度复盘 2026 年弃直四转投 V4 的艰难首季，坦承研发周期被大幅压缩且早期可靠性危机迫使引擎性能升级全线让路，直道极速落后 10-15 km/h 最终垫底；跨界管理层视角中，前 F1 领队冈瑟·施泰纳总结接手 Tech3 KTM 首年教训，自曝“低估了 MotoGP 车手权重与伤病杀伤力”，并确认红牛 2027 年退出冠名；此外，MotoGP 副 CEO 卡洛斯·埃斯佩莱塔表态“对后马奎斯时代毫无恐惧”、萨克森灵百周年早鸟票售罄近半、The Race 拆解杜卡迪为稳住 VR46 而高价挖角费尔南德斯以及 KTM 官宣公路部门元旦换帅同样值得关注。",
+    "top3": [
+      {
+        "id": "2026-12-19-1",
+        "rank": 1,
+        "title": "阿普利亚双冠掌门遭法拉利 F1 强挖升级！梅兰德里称“已拍板”，里沃拉与埃尔坎会面硬刚“绝对自主权”",
+        "tags": ["权威媒体", "后续进展", "管理层震荡"],
+        "team_focus": "阿普利亚 / 法拉利 F1 / 马西莫·里沃拉",
+        "summary": [
+          "随着法拉利 F1 领队弗雷德·瓦瑟尔突发辞职，关于阿普利亚赛车 CEO 马西莫·里沃拉（Massimo Rivola）重返马拉内罗的传闻在 12 月 18 日至 19 日持续发酵。GPblog、Grande Prêmio 与意大利媒体 AutoRacer 披露，法拉利管理层已向这位曾于 2009-2018 年担任法拉利体育总监兼青训主管的功勋高管递交正式报价，并已排定其与法拉利主席约翰·埃尔坎（John Elkann）的面对面关键会晤。",
+          "前 MotoGP 车手马尔科·梅兰德里（Marco Melandri）在 GPblog 12 月 18 日刊发的点评中语出惊人，直言：“对我来说，里沃拉会去法拉利，我认为他们已经做出了决定。”他指出相比强硬要求全盘掌控车队而遭拒的霍纳，曾把阿普利亚从垫底鱼腩带成 2026 年 MotoGP 制造商与车队双料世界冠军的里沃拉已成为头号人选，并形容这是一个“一生一次、不容错过”的机遇。",
+          "不过意媒同时指出协议尚未最终落笔：里沃拉在谈判桌上把“完整的运营自主权”列为不可妥协的底线——面对法拉利正评估由 CEO 贝内代托·维尼亚与 WEC 掌门人安东内洛·科莱塔实施高层监管的传闻，里沃拉明确拒绝接受“徒有其名的形式主义头衔”。一旦这位核心舵手在此时抽身，明年即将迎来“巴尼亚亚+贝泽基”超级组合的阿普利亚恐将面临突发帅位真空。"
+        ],
+        "quote": {
+          "speaker": "Marco Melandri（前 MotoGP 车手，GPblog 12 月 18 日报道点评里沃拉与法拉利传闻）",
+          "en": "For me, Rivola will go to Ferrari. I think they've already made a decision. The logic would be to suggest Horner as Vasseur's replacement, but sometimes that logic isn't there.",
+          "zh": "对我而言，里沃拉会去法拉利。我认为他们已经做出了决定。按常理人们会推举霍纳接替瓦瑟尔，但有时候事情并不按那种逻辑走。"
+        },
+        "video_hooks": [
+          {
+            "angle": "双圈层地震 / 深度剖析",
+            "title": "阿普利亚刚抢来巴尼亚亚、拿到双冠王，老板却可能被法拉利 F1 挖走了？里沃拉进退马拉内罗的内幕博弈",
+            "note": "先回顾里沃拉 2019 年弃 F1 投 MotoGP 并把阿普利亚带成双冠王的逆袭履历，再拆解他与埃尔坎谈判“拒当傀儡”的强硬底线。"
+          },
+          {
+            "angle": "2027 连锁反应",
+            "title": "劳尔·费尔南德斯刚被杜卡迪挖走，CEO 里沃拉又被法拉利盯上！2027 年阿普利亚还没开赛先遭双重考验？",
+            "note": "把 Trackhouse 核心车手被买断与厂队掌门被 F1 挖角两条线合并，评估诺阿莱军团明年卫冕之路的管理隐患。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "GPblog",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI-PixlMyVAsrZnodhAi75UwytQsLvE3a_DRcUnhdUlQ_nPZ3eeVjR7nWv1K2Y6IsP31EIf8O3rJFiV3f0V1MA9qRGRQryUIfuufWpe2nH7UJ5u3fFXYbSnj9ddQQ385EhQURs5KUe1GLE8g2v1sgHldToBpw6uX-B4GnG7RTWM5-0JIBCYL1jdd-RtzQ="
+          },
+          {
+            "name": "Grande Prêmio",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVPfjxZzZYeWTWZcvVxKsn9b1cNH3_M4DnRgAXFpW6Nu5zQe6Akl6uK5fH_ZjcKh1hUAArCHaMhJvM7TycaRxBaooc-twJYItB_LCQLtTzqBsSDgr2Tq1i66KuaIIU3mQ7Hd8XZ-WonXVN8Yuy4l7wL5pTg8yHuOabR36DyR1oMflTYmO2ETNkHY4teKqD_6PxZS3gWOqea9kTelAftHjMv_QcUCo="
+          },
+          {
+            "name": "GPFans",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7nHrAhJ0W9-BoouFyIaTFrhUBZ-DMb1LKRczS8oE36R9rmPvPHyvCL9IYAcZj0Y9N7-FkJYNqguK8q3qQ77Qup3d1rgrWG9YNk8J91p-rgf-d48E4ry85uXMf1Qg0GHMzpLGDiz9EZ_jeMGwkmt2PAUEIA83UgQp7IG8GrycD1Biucaf0ILpLKESChDZb1_EBWkUERQAJyHWMrbBT9mJTQUArpCTa7R7l"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-19-2",
+        "rank": 2,
+        "title": "雅马哈 V4 惨淡首季真相！技术总监巴托里尼复盘：研发周期被大幅压缩，可靠性故障让马力升级全线让路",
+        "tags": ["权威媒体", "雅马哈 V4", "技术复盘"],
+        "team_focus": "雅马哈 / Pramac / 巴托里尼",
+        "summary": [
+          "在经历告别经典直列四缸、全面换装 V4 引擎却在 2026 制造商积分榜垫底（落后本田 90 分）的艰难赛季后，雅马哈 MotoGP 技术总监马克斯·巴托里尼（Max Bartolini）近日接受 Speedweek 长篇专访（Crash.net 等媒体同步转载），首度完整揭开 YZR-M1 V4 项目陷入泥潭的工程真相。",
+          "巴托里尼坦言，雅马哈这台全新研发的 V4 战车是在“比正常流程大幅缩短的极限时间表”下仓促推向赛道的；尽管车队原本预料到新引擎初期马力不及老牌 V4 竞争对手（直道尾速常落后 10 至 15 km/h），但从雪邦测试开始暴露出的可靠性隐患与连带工程短板“比预期严重得多”。",
+          "巴托里尼解释，车队原本计划在赛季中段集中发力压榨引擎马力、缩小极速差距，却不得不将绝大部分精力与资源转投“保完赛、解故障”等基础可靠性抢修，导致性能升级计划一再搁浅；随着 2027 年 850cc 新规将至，雅马哈也只能提前抽调研发重心转向新一代 850cc 平台。"
+        ],
+        "quote": {
+          "speaker": "Max Bartolini（雅马哈 MotoGP 技术总监，接受 Speedweek 专访复盘 2026 V4 首季）",
+          "en": "We knew our engine would have less power than the competition. However, we expected to be able to work on it specifically and reduce the gap. Instead, we had to devote a lot of energy to solving other problems.",
+          "zh": "我们很清楚自家引擎的马力会落后于竞争对手。但原本我们指望能有针对性地打磨它、逐步缩小差距；结果事与愿违，我们不得不把大量精力消耗在解决其他层出不穷的问题上。"
+        },
+        "video_hooks": [
+          {
+            "angle": "工程复盘 / 硬核拆解",
+            "title": "直道慢 15 公里、厂队卫星队包揽倒数！雅马哈总监亲口拆解 V4 首年为何彻底跑偏？",
+            "note": "对比前几日夸塔拉罗转投本田 850cc 首测即拿第一、Toprak 苦练 V4 却挣扎，用巴托里尼的原话讲清“改型踩坑+周期压缩”的代价。"
+          },
+          {
+            "angle": "2027 850cc 赌局",
+            "title": "1000cc V4 交了整整一年学费，雅马哈明年 850cc 时代加上马丁和 Toprak 能翻身吗？",
+            "note": "串联马丁即将加盟与雅马哈提前把研发重心切往 850cc 的决定，讨论这一年的可靠性试错能否变成明年的技术红利。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_NPVHCNCCAB89_xNkMWTyxFUyZo-bXYbb1EXnxUCJt7yMPSOoi6qo3Jj2vxaTnmqxbPWvEKZxXntza5FZH2JdwnryeLpaqbxfJ5A-mRrU-ljdjjg-393zECScktnBj5codre438tsrC6RGbI6IKGKGwFlwP3dafCeghWRY0t744cYRRPjTFvFO-2Zi7qtm-VryduoKw=="
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSjTDMxdUO3GrWCDHcFV79Q34opodlCynKQY4l-0Nkbu5LbXHAKrAjcaD9ARqcOZlj_EY9S6d_eydXveh7IJAyHwLDtkHQhE2DcI9wwXTllWIes8m-V37_aOZVSOdouhrI4hrGFVpYpskn3w7qVIAFonZDeMyumUHYmyhSuw=="
+          },
+          {
+            "name": "Motorcycles.news",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJMUGuDdDHgoq5FQd2wwIybCuG-0FHWJQEYEgbKfe5axMTdKlOMtwHh_ZMMCiB_mx1WjuwyjPSpulqygyvN0snv7-puxV8GHd_7mBz88XQAnOkGNzXfUDvPPuWHwnZfCI78NtPvsX3l8XRTUDbVN1tG5ot7fe88LfUrA=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-19-3",
+        "rank": 3,
+        "title": "前 F1 领队施泰纳复盘 Tech3 KTM 首季教训：“低估了 MotoGP 车手权重”，确认红牛 2027 撤资准备单飞",
+        "tags": ["权威媒体", "车队专访", "KTM / Tech3"],
+        "team_focus": "KTM Tech3 / 施泰纳 / 维尼亚莱斯",
+        "summary": [
+          "从 F1 哈斯车队掌门跨界入主 MotoGP Tech3 车队担任 CEO 兼老板满一周年后，网红领队冈瑟·施泰纳（Guenther Steiner）近日接受 Crash.net 与 GPOne 年终专访，对自己在两轮顶级赛场的“新秀赛季”进行了毫不掩饰的坦诚复盘。",
+          "施泰纳直言，自己在 F1 积累的管理经验并未完全预判 MotoGP 的残酷现实：“比起我原本熟悉的领域，我大大低估了车手本身在 MotoGP 中的决定性权重，以及应对伤病与替补的复杂程度。”由于马弗里克·维尼亚莱斯（Maverick Viñales）受困严重肩伤缺席了 22 站中的大量比赛，Tech3 全年约 90% 的时间都沦为单车作战，最终仅列年度车队榜第七。",
+          "更受关注的商业动向是，施泰纳证实能量饮料巨头红牛（Red Bull）将在 2027 赛季正式结束对 Tech3 的赞助合作，且车队目前尚未签下新的主冠名商；尽管如此，施泰纳霸气表态 Tech3 已做好“靠自己双脚站立”、无主赞助商开局的财务准备，并顺带辟谣了库尔特哈德起哄其接班法拉利 F1 领队的玩笑，重申自己 100% 留守 MotoGP。"
+        ],
+        "quote": {
+          "speaker": "Guenther Steiner（Tech3 MotoGP 老板兼 CEO，接受 Crash.net 年终专访）",
+          "en": "I underestimated how important the rider is compared to where I come from, and how difficult it is with the injuries and all that stuff.",
+          "zh": "比起我原本来自的那个领域（F1），我低估了车手在 MotoGP 中的重要程度，也低估了应对伤病等各种状况有多棘手。"
+        },
+        "video_hooks": [
+          {
+            "angle": "F1 vs MotoGP 跨界对比",
+            "title": "F1 网红领队跨界交学费！施泰纳复盘执掌 Tech3 第一年：原以为车最重要，结果发现 MotoGP 伤不起车手",
+            "note": "用“F1 替补席随时无缝顶上 vs MotoGP 维尼亚莱斯一伤全年报废九成战力”做强对比，非常适合双栖车迷科普向爆款。"
+          },
+          {
+            "angle": "商业危机与格局",
+            "title": "2027 红牛正式退出 Tech3 赞助！没有主冠名商的施泰纳，能带领 KTM 卫星队熬过过渡期吗？",
+            "note": "结合红牛收缩支线赞助与施泰纳“做好准备靠自己双脚站立”的表态，点评 2027 独立车队的生存之道。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX2XK_Hd-UPbSLq80HHGxlhDQYeTI9JeSoDgVZL-eTeCb9KAvsUHAGeXGJJzptuAjiemVDvvKmYhSnasg8UVlK2VuumOQkvaLcjEbkeZFk1z_295pnwsS5mAchRvAFkF2-0WUe2wzdtPnGd7g9NYqR7XLxFWGb2uBWsunPMRt_SeHyMqHyvYRaw9BDpd2-DL9SX2LJE2ARIveq416qgyAk8QjVnUSAUkOKYQ=="
+          },
+          {
+            "name": "Grande Prêmio",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8fHyi5PU0W8pF3UzVT-CdLKov2dwfvm6vv5SW4tz0H-VLQGeIQGZ950aF94EpKftHb-AbIvW0cacIcxuG8M3SM9Nj61KPh2fUMW8sKDH0zAxn4grtNFzIrlNMFzI9NZ4Loi7uVktvhe_U_QanyY9zsAfUD2CSJDKyFPUx56jA1qaFg_fyUYGGI1vQt7Z8cwBfL_tjxITWcuGh0b11JPXoSPilLUO4IwsEi_Vn6_gKHTg9v_C-vNg="
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLIoJveoXjw9vkl0uF7rlRleqeJRBggR5FNVdJSKtNi4BJ8BiYh02XzVCmQ7K62UfEO_jYoeye5-jdGJ4eYHgwWAW0nIqnAutmQ16AOGE30qwn1jdNFbRsRhl3CUCURHPnScoo81mXPEjIObmb2Y_4tRjVOzNiRu12QJUCDQUUGVSoGnyszkuS0bKu1IzDDKlp3LClMXLsjNKHve_s6JOd0bYl6c5jlDtgrDaP"
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "围场商业 · 后续进展",
+        "title": "埃斯佩莱塔回应“后马奎斯时代”收视隐忧：直言“毫无恐惧”，萨克森灵百周年早鸟票已售出近半",
+        "detail": "GPblog 12 月 18 日结合 Speedweek 售票数据报道，针对外界担忧十冠王马奎斯退役后赛事热度会像当年罗西退役一样下滑，MotoGP 副 CEO 卡洛斯·埃斯佩莱塔强硬表态管理层“毫无恐惧”，以罗西退役后意大利市场持续增长为佐证；实战数据同样亮眼——素有“马奎斯后花园”之称的德国萨克森灵站（2027 年 7 月 9-11 日）借百年庆典东风早鸟票已售出约半数，50 欧元起的优惠票价将持续至明年 1 月 31 日。",
+        "source_name": "GPblog",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqDmb4JVHHkAHML1aFSQOhIHAP5i2P_jzUGY_EYPDU_IBqyhjUv921XXMyYNyXj3C_lSBlPUGx_TcLdiOEeeBJycL-5eUzqAbriHqUscRh_63NOrOxI-0pf7hjRUReSHPIXHC3mcogMoTKR6sfQ1-sK0GFs62XUva5c9oEXl_nW1GTijKeTqS57pM-Z2o="
+      },
+      {
+        "category": "杜卡迪系 · 后续进展",
+        "title": "The Race 揭秘杜卡迪为何舍近求远重金签费尔南德斯：VR46 拒绝放走阿德格尔或布莱加成关键推手",
+        "detail": "劳尔·费尔南德斯正式签约接班马奎斯后，The Race 深度拆解了红军放弃内部提拔转而斥资买断外部车手的幕后原因：起初外界普遍预期杜卡迪会从 VR46 抽调费尔明·阿德格尔或新科 WSBK 冠军尼科洛·布莱加，但瓦伦蒂诺·罗西的 VR46 车队明确拒绝在短时间内被打乱既定阵容；杜卡迪最终选择高价撬走 Trackhouse 爱将，既安抚了核心卫星盟友 VR46，又直接削弱了卫冕制造商阿普利亚的战力。",
+        "source_name": "The Race",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4ayRVhxpvVeKAsgzEP5_v7E78lolSp1AjWmKxFWlHqM7mqJoBRcZT0KEUtGVywxXuhJZLjV0iQk8QldIZY1rpTomdUDP8GflTl2iYkxhIi1d56qRB5vRiBaOfYz9X67D4Dny5qhW5I5MnYCemy_TLbkqUmxZSYEt5dK8ODrUxNszhoQu53OHYQ0q3gn60Pdsykatnrj0U"
+      },
+      {
+        "category": "KTM · 架构重组",
+        "title": "KTM 官宣公路赛车部门元旦换帅！弗洛里安·佐普夫接替海因巴赫，阿基·阿乔话语权同步扩大",
+        "detail": "Speedweek 报道，面对主力佩德罗·阿科斯塔即将离队与 2027 年 850cc 新纪元挑战，KTM 赛车部门总监皮特·拜勒（Pit Beirer）确认进行内部管理层重组：原公路赛车部门负责人延斯·海因巴赫（Jens Hainbach）卸任，由此前管理 KTM 美国越野赛事五年的奥地利人弗洛里安·佐普夫（Florian Zöpfl）于 2027 年 1 月 1 日正式接掌大奖赛与红牛新秀杯等全部公路项目；与此同时，红牛 KTM 厂队领队阿基·阿乔（Aki Ajo）在 MotoGP 组织架构中的职权进一步扩大。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcDy3d-oS71LobsoA2-r464PLm-qfZUGax2oNDfVwKF_ywGkxwLrt2ayRmZKR8KGbzME6upZtGQuVtM2xG3uZVW0GAr6V-tdiHfhF-FiZUSFM_yXvL-ZYsjmXPJ8YNgyzD0Ya_fKnFK0kfjiZ1CbT1lOabALp2TSO1OOKZ2tUbWW6amiKjUGMdqT7hw_SZCFwYOvFlfOG2_dRIZJDZ8AJ4F4lVClchFDWVCmRJp8ndsYPL"
+      },
+      {
+        "category": "官方技术 · 2027 前瞻",
+        "title": "MotoGP 官方发布空气动力学与超车专题解析：拆解“尾流红利”与“乱流惩罚”如何倒逼 2027 减空力新规",
+        "detail": "MotoGP.com 近日上线技术深度专题，系统解析当前定风翼与重型空力套件对比赛观赏性的“双刃剑”效应：尽管长直道跟车仍能借助真空尾流（slipstream）实现减阻提速，但入弯与重刹区前车制造的高强度紊流“脏空气（dirty air）”不仅让后车失去稳定下压力，更直接诱发前胎压力飙升与轮胎加速磨损——这也成为 2027 新规大幅削减空力面积并禁用车身高度调节装置的核心技术依据。",
+        "source_name": "MotoGP.com",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCxqbTD2_0Z4RXYv7tJ5OBOy6bwy-zlXKXWAdxEu5xLCWTtjCt0HtZPpkytW26wVD9DIytRo41Mtwzt5j3GnQuJqqNeBClHwjNMXxzMwvifeqgkYTwki9oCrJyi_NDhcXJFGiDlZZ8Ik5C7Z5qh6AkDtKr8UeCFzXsHqdYMBD1LNAIzkq6JwqpOD69LiGg3V-vfNBWoWN-DrfRI9swJ4gxghk="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "费尔南德斯“1000 万欧转会包”持续霸榜 r/motogp，车迷复盘“KTM 弃将”翻身史",
+        "heat": "爆",
+        "summary": "随着买断费（500-600 万欧）与两年 400 万欧年薪细节在 Reddit 广泛传播，车迷继续围绕劳尔·费尔南德斯展开长贴讨论，许多人翻出他破纪录的 Moto2 新秀季数据与早期被贴“KTM 弃将”标签的经历，热议他能否在 2027 年抗衡同门阿科斯塔。"
+      },
+      {
+        "topic": "法拉利挖角阿普利亚 CEO 里沃拉引发 MotoGP 与 F1 双圈层跨界激辩",
+        "heat": "热",
+        "summary": "外网与社区车迷高度关注里沃拉与埃尔坎谈判中的“自主权拉锯战”：F1 粉丝担心法拉利高层掣肘会毁掉又一位名帅，而 MotoGP 车迷则忧心若里沃拉今冬离任，刚组建“巴尼亚亚+贝泽基”的阿普利亚恐失去灵魂舵手。"
+      },
+      {
+        "topic": "2027 新赛历、周末赛程调整与萨克森灵售票热度成冬歇长讨论焦点",
+        "heat": "热",
+        "summary": "r/motogp 本周末多条长帖聚焦 2027 年赛历分站间隔、自由媒体削减热身赛与调整正赛发车时间的新规，同时结合萨克森灵百周年门票热销争论“没有马奎斯的 MotoGP 能否靠新规稳住票房”。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "weekday": "周五",
     "heat_level": "高热",
