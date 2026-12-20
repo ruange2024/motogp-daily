@@ -3,6 +3,182 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-20",
+    "weekday": "周日",
+    "heat_level": "中热",
+    "overview": "冬歇周日围场聚焦车手心声与 2027 技改前瞻：行将告别杜卡迪转投阿普利亚的弗朗切斯科·巴尼亚亚在 Crash.net 专访中首度坦言与红军分道扬镳是一场“遗憾的分离”，感叹“再完美的婚姻也有走到尽头的时候”，而恩师瓦伦蒂诺·罗西亦在 VR46 牧场点名巴尼亚亚、贝泽基与接班杜卡迪的阿科斯塔同列 2027 850cc 时代争冠热门；技术法规层面，2027 新胎供应商倍耐力赛事总监乔治·巴尔比耶拆解最低胎压规则走向，确认监控框架仍将保留但新胎工作窗口显著拓宽，“降压赌博已毫无速度红利”；本田 HRC 技术总监罗马诺·阿尔贝西亚诺则前瞻新核心法比奥·夸塔拉罗的适应节奏，指出倍耐力偏爱重刹的早期特性正中这位瓦伦西亚首测第一名的下怀；此外，十冠王马奎斯今日现身诺坎普为巴萨西甲赛前开球、法拉利主席埃尔坎与阿普利亚 CEO 里沃拉于本周末展开决定性面对面谈判、Toprak 伤后押宝 2027 倍耐力红利以及阿戈斯蒂尼出任萨克森灵百年经典赛荣誉嘉宾同样看点颇丰。",
+    "top3": [
+      {
+        "id": "2026-12-20-1",
+        "rank": 1,
+        "title": "巴尼亚亚首度坦承与杜卡迪“遗憾分手”：“再完美的婚姻也有走到尽头的时候”，罗西力挺其携手贝泽基在阿普利亚争冠",
+        "tags": ["权威媒体", "车手专访", "杜卡迪 / 阿普利亚"],
+        "team_focus": "阿普利亚 / 杜卡迪 / 巴尼亚亚 / 罗西",
+        "summary": [
+          "在为期八年的杜卡迪体系生涯画上句点、正式转投阿普利亚迎战 2027 年 850cc 新时代之际，三届世界冠军弗朗切斯科·“佩科”·巴尼亚亚（Francesco Bagnaia）在 Crash.net 12 月 18 日刊发的深度专访中，首度剖白了离开博尔戈帕尼加莱的真实心境。",
+          "巴尼亚亚将这段经历 2022-2023 年背靠背夺冠并斩获 31 场大奖赛胜利的功勋合作定义为一次“遗憾的分离（reluctant separation）”。他坦承过去两年随马奎斯加盟及队内重心变化，双方诉求逐渐出现分歧：“就像再完美的婚姻一样，有些关系有时也会走到尽头。过去两年情况确实发生了变化，但我更愿积极记住那些胜利、领奖台与我的团队。”",
+          "与此同时，恩师瓦伦蒂诺·罗西在塔武利亚牧场接受天空体育采访时也明确看好这位爱徒的新篇章，直接将阿普利亚“巴尼亚亚+贝泽基”双子星与转投杜卡迪厂队的佩德罗·阿科斯塔并列为 2027 赛季世界冠军头号热门。"
+        ],
+        "quote": {
+          "speaker": "Francesco Bagnaia（Crash.net 12 月 18 日专访回顾杜卡迪分手）",
+          "en": "Like even the best marriages, relationships can sometimes come to an end. It's obvious that things have changed in the last two years... But we must always think positively, which in my opinion is much more than what has happened in the last two years. Because the victories, the podiums, the relationship, my team...",
+          "zh": "就像再完美的婚姻一样，有些关系有时也会走到尽头。很明显过去两年里一切都发生了变化……但我们必须始终往积极的方面想，在我看来，那些积极的回忆远大于过去两年的波折——因为那些胜利、领奖台、彼此的情谊，还有我的团队……"
+        },
+        "video_hooks": [
+          {
+            "angle": "人物叙事 / 情感共鸣",
+            "title": "“再好的婚姻也有尽头”！巴尼亚亚亲口剖白离开杜卡迪的心碎与释然，为什么这八年终究没能一起走到最后？",
+            "note": "以 2022 终结 15 年冠军荒的高光与 2025-2026 马奎斯统治期的失落形成强烈情感对比，非常适合深度人物志。"
+          },
+          {
+            "angle": "2027 格局前瞻",
+            "title": "罗西亲自划重点！2027 新纪元三大争冠热门：阿普利亚双王牌围剿杜卡迪阿科斯塔",
+            "note": "结合前日马丁“别小看贝泽基”的警告与罗西的争冠点名，分析巴尼亚亚在诺阿莱到底需要警惕什么。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (婚姻隐喻专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIJCJRr3zwiO9YZLOzFX8G3zDioxmSNtXCFyVnJzD6KvgYgsr7Pnu8XrcHiw9bLRBWI5ID3rI7KuYuE9f2tkfLF04FcMUEvYHw7ONepHFUKRHTRYunX8XYyrEC0lqPDZ7bY5klmbBteOz9K8SXVcyBdS41ziTG_NNSRklUEtwbAOV6IMyrXqnOQ6AwUhy4XG5KY5-CpcE5Ob1K"
+          },
+          {
+            "name": "Crash.net (遗憾分手报道)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmO_JqgJw6eG_SK-GgC-62JCug7QRrVstEhO9h80I_wzb-aiHtXsWWLvZcPlAYiiqqLsY9HWaWOp06ee1SC1yK0ZFpm9dlP2yKhGF0XpiypatjyEz3Jm5KFzV_T_j8Kik0mPjuJwzL3M0OZByHk8Fwd5XmGRGVXkaFAQT4S1pE2NMdvkSZbUKCyK40QZnXjCjMUBg7UmVBYpdq"
+          },
+          {
+            "name": "Motorsport.com (罗西预测)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPtPH0MEZQreE7bJ4neyDjAlzdeCzYy2X_lYi3bR7ZxbrNFi1QxiP-bIQZZRkUQUV3jcIfSSNGHRhZkFmgejrXLYzca9DKTdswUW7SLqktwnhbOo0ZFsU4wyhyR8JoAy4XmVqS4ahFzuU7ZQOEHxM1PiW1nL1SUhi7bk4ZmB-qWaIhtkdNtLgd-1FNeSfo0DW_UdzP-fc5nss8hmmcPy6Or2M_8OGN3-i979Y-e-ZWqC0nl1jSSLrUNpOUJMk2cw=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-2",
+        "rank": 2,
+        "title": "倍耐力能终结 MotoGP“胎压扑克牌”闹剧吗？赛事总监巴尔比耶拆解 2027 新胎：工作窗口拓宽，“降压赌博已毫无收益”",
+        "tags": ["权威媒体", "2027 新规", "技术拆解"],
+        "team_focus": "全围场 / 倍耐力 / 轮胎技术",
+        "summary": [
+          "近几个赛季以来，米其林时代严格的“最低胎压处罚规则”屡屡在赛后改写领奖台结果，被围场讽刺为“胎压扑克牌（pressure poker）”。随着倍耐力（Pirelli）将在 2027 年全面接棒成为 MotoGP 官方轮胎供应商，倍耐力摩托车赛事总监乔治·巴尔比耶（Giorgio Barbier）近日接受 Crash.net 与 Speedweek 专访，详解新规时代的轮胎逻辑。",
+          "巴尔比耶确认，出于高速赛车的底层安全边界考量，最低胎压监控规则在 2027 赛季仍将继续保留；但他指出，由于倍耐力的胶料配方与胎体结构拥有明显更宽广、容错率更高的工作窗口，车手不再面临米其林那种一碰即崩的悬崖边缘。",
+          "巴尔比耶透露，在前期测试中已有车手分别尝试偏低与偏高胎压，结果证明在倍耐力新胎上刻意压低胎压“根本无法解锁任何圈速或抓地力作弊红利”；一旦车队发现冒险压线无利可图，赛后大规模罚单争议有望在 2027 年自然大幅消退，真正做到“冲线即终局”。"
+        ],
+        "quote": {
+          "speaker": "Giorgio Barbier（倍耐力摩托车赛事总监，接受 Speedweek / Crash.net 专访谈 2027 胎压规则）",
+          "en": "In our tests, that [running lower pressure] didn't bring any advantage. So why take the risk?",
+          "zh": "在我们的测试中，刻意运行更低的胎压并没有带来任何性能优势。既然如此，又何必去冒这个风险呢？"
+        },
+        "video_hooks": [
+          {
+            "angle": "规则科普 / 痛点直击",
+            "title": "再也不用等赛后两小时才知道谁是冠军了？倍耐力总监亲揭 2027 终结“胎压罚单大战”的技术真相",
+            "note": "回顾过去几年赛后罚秒改写冠军的闹剧，用“米其林高压窄窗口 vs 倍耐力宽窗口无降压红利”做硬核对比科普。"
+          },
+          {
+            "angle": "850cc 暗战变量",
+            "title": "除了换 850cc 引擎和拆定风翼，2027 年最大的隐形洗牌手其实是倍耐力轮胎？",
+            "note": "串联大 E 前几日提示倍耐力磨损变大与巴尔比耶谈胎压窗口，讲清“热衰减控制”将成为明年新赛车的胜负手。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZUN2m8SE745K007ltso6OOkvL4rj6AG_WiptjLEsP5WklOJb-DvmjRw89NWuJaI2wxcj6wVDlzp-6j0eBx4GP4Hr2uDJffyThvQZTRWPVpS6QOHkdhlTAygQdcJnscxB0606TPk9lz8IXkusnqVHwQ8-yBvHkQ_pzF3udZx1TMtvaXfJY0rtay3iUUliJX6B5g9pvJqHIlA3FoTwKxN931lWFtypnnsHI"
+          },
+          {
+            "name": "Speedweek",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVKslUUpDtvHpH19hMWER_QVx7IcQtmzWyOI1BGW83iv8sX5CRtr_gsHkfpHngXWJTBymauM0g8Cg2nfkIR26GSWLYPyY5Txm-3o1wAVM-pNknO_GfyUkZTAdcikDX7nBYcAlUFQuaDm2lfvKuMe5RuLkCn_xpvGM8rtekUQIgGy9xN18aC2PmEA=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-3",
+        "rank": 3,
+        "title": "本田技术总监阿尔贝西亚诺拆解夸塔拉罗适应密码：倍耐力偏爱重刹风格，“他需要用不同方式榨干新胎”",
+        "tags": ["权威媒体", "后续进展", "本田 HRC"],
+        "team_focus": "本田 HRC / 夸塔拉罗 / 阿尔贝西亚诺",
+        "summary": [
+          "法比奥·夸塔拉罗（Fabio Quartararo）在 12 月 1 日瓦伦西亚季后首测驾驶本田 RC214V 惊艳登顶后，这位 2021 年世界冠军能否真正激活日系巨人的 850cc 复兴工程成为冬歇核心悬念。本田 MotoGP 技术总监罗马诺·阿尔贝西亚诺（Romano Albesiano）近日接受 Crash.net 专访，从工程维度给出了冷静判断。",
+          "阿尔贝西亚诺直言对与夸塔拉罗这样的顶级车手合作充满兴奋，但他同时强调，2027 年的最大变量并不仅是 850cc 引擎本身，而是全面从米其林切换至倍耐力轮胎——夸塔拉罗必须尽快吃透新轮胎与过往截然不同的发力逻辑。",
+          "值得玩味的是，早期的赛道反馈显示倍耐力轮胎的特性更偏向支持激进晚刹车（harder braking）的骑行方式——这恰恰是夸塔拉罗职业生涯最引以为傲的招牌绝技；若本田能稳住前端支撑感与电子系统调校，法国人在 2027 年的上限将极为可观。"
+        ],
+        "quote": {
+          "speaker": "Romano Albesiano（本田 MotoGP 技术总监，接受 Crash.net 专访谈夸塔拉罗）",
+          "en": "As for Quartararo, I'm really excited to work with a rider like him. I hope he understands how to use the new tyres, especially because they need to be used a little differently.",
+          "zh": "至于夸塔拉罗，我非常期待与他这样级别的车手共事。我希望他能尽快吃透如何使用这些新轮胎，尤其是因为它们需要用一种略微不同的方式去驾驭。"
+        },
+        "video_hooks": [
+          {
+            "angle": "技术匹配度分析",
+            "title": "为什么夸塔拉罗骑本田首测就拿第一？技术总监阿尔贝西亚诺道破天机：倍耐力天生偏爱重刹狂人！",
+            "note": "把前阿普利亚大脑阿尔贝西亚诺的工程视角、夸塔拉罗晚刹天赋与瓦伦西亚 RC214V 首测头名三线合一，逻辑极具说服力。"
+          },
+          {
+            "angle": "日系豪门重组全景",
+            "title": "技术总监调车+布拉德尔当翻译+夸塔拉罗冲锋！本田 2027 三驾马车已就位，能终结六年低谷吗？",
+            "note": "串联前两日布拉德尔任“车手翻译官”与川濑接班普伊格，完整梳理 HRC 2027 的管理与技术拼图。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoAYNXB0HejIG29FjXTg56FlKGcVTT99eRGLNXlBXQ3hFtY23DRhCZxBQbLa3laGUI3K7vxRJB3YN3lLnhwpd_OoB7csn96Xh9hPzPf2_4sWN082c3ur5E8eXQ3qBckYWWVcvKMtsZimc3cfRrXM0GijXIpdQaWm-tCsVBak_ysDl9v-fnlVcUrPa2E12qF_3PM_LF0Hiozt3DATrVPg4boA=="
+          },
+          {
+            "name": "The Race",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPRId-wYEcHgE5tQzLUO0cr56QRtL8OGJF_uxTr7JHoQdOkPlGRm1oJg6ar8wpOsUW__dxdjsuYc2UN1gOAb7EvfxDOofX3wDAx5DgnogSQS4GW7FxnkG6SCAss7bBYoYnMtQTgylLB4NprT5FADePbhj_DeLYk9NW2anGjeIhE7kvG4qN6a3X-_JDrXrrXw=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "跨界热点 · 马奎斯",
+        "title": "十冠王马奎斯今日现身诺坎普为巴萨开球！另忆莱里达童年练车往事感悟成名责任",
+        "detail": "刚退役的十冠王马克·马奎斯于今日（12 月 20 日）受邀亮相 Spotify 诺坎普球场，在巴塞罗那对阵皇家社会的西甲焦点战前驾驶定制版杜卡迪 Panigale 携冠军奖杯绕场并完成开球仪式；此前原定在加泰罗尼亚赛道举行的大型粉丝庆典则因安保需求远超预期被迫延后。此外，Crash.net 12 月 19 日刊发其回忆早年在莱里达练车未戴头盔挪车被小车迷效仿的旧事，坦言那句“马克也这么做”让他彻底懂得公众人物的责任。",
+        "source_name": "Azernews / Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdZ_ilDgWtsE0ZWUtQwKH5bMYTrt_OyCplGZYe4FYRKIlwM33L0mNqYuutP3yC-lkKnM0H4ejvb651E2MhwkQOPt97xkSoaL-hcrjEA2G9g8QpL7lNeYKdtWDIcGWNXw=="
+      },
+      {
+        "category": "管理层地震 · 后续进展",
+        "title": "里沃拉与法拉利主席埃尔坎本周末展开面对面决断会谈，若谈妥自主权或迅速官宣",
+        "detail": "继此前获法拉利正式报价后，意西媒体（《晚邮报》《马卡报》及 Crash.net）追踪披露，法拉利主席约翰·埃尔坎与阿普利亚赛车 CEO 马西莫·里沃拉在本周末（12 月 19-20 日）推进关键面对面磋商。报道指出里沃拉能否比照阿普利亚时期拿到完整的 F1 车队运营独立决策权是最后关卡，一旦谈拢，马拉内罗有望迅速发布官方任命。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_qKGnKrqgZl9pncDx_8074I6lMedQSQKSoMb3vGbhtbmHYlHVm10MWfhxRlSlVzPP7yhqfYzQ-YDQVY72nw8LRrmstdq40Ov_IaYPIK61L6ceRcG_vWd2lLiSusPwn1kU1NrFbWdLhuiY8fL_1KgXeZEbLcNMMIFUvjmyUO5hdrvuWM2dstryjqLK6VIEMOSHl6gTq2RMMDmsipZVusGsdQ=="
+      },
+      {
+        "category": "WSBK 跨界 · 雅马哈",
+        "title": "Toprak 伤愈后瞄准 2027“倍耐力红利”！外媒拆解土耳其天王如何借轮胎切换翻身",
+        "detail": "回顾托普拉克·拉兹加特利奥卢（Toprak Razgatlıoğlu）加盟 Pramac 雅马哈后的艰难 2026 新秀季——十月印尼站严重摔车导致肩伤手术并缺席收官数站，The Race 与外媒分析指出，在摆脱伤病阴影的同时，Toprak 正把翻身希望押注于 2027 年全围场告别米其林、换装自己 WSBK 生涯统治多年的倍耐力轮胎。",
+        "source_name": "The Race",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiP8cvBS-lCeDAbvfjSLXh-rzTXJDHNeMTq54JrAfKHe8mGSOaJI9Kcje6XmqSmEldxOtjMBS81fhy-jMpnK2oEB1YB9Li_WHlLurAgk1aRmBF-gdQu1kLCekmTEOytdBdGZyQCv448wZx9lqhKHBywex2baXhgoXQrWydTd6uS9mp5LPftOXTkE3ULu15tuFp"
+      },
+      {
+        "category": "围场趣闻 · 冬歇动态",
+        "title": "15 冠传奇阿戈斯蒂尼出任 2027 萨克森灵百年经典赛荣誉嘉宾；贝泽基现身安东内利伊莫拉派对",
+        "detail": "Speedweek 最新消息，MotoGP 史上最多总冠军纪录保持者贾科莫·阿戈斯蒂尼（Giacomo Agostini）正式获邀担任 2027 年 5 月 7-9 日 ADAC 萨克森灵经典赛的荣誉嘉宾，共庆该赛道建场 100 周年；另一边，阿普利亚年度亚军马可·贝泽基近日被拍到现身伊莫拉，出席 F1 新星基米·安东内利的“From Here”冠军庆祝派对，两轮与四轮意大利新生代互动引热议。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrZ4mhlERox6M_oMDKeZljptKDEooKvp43x_E9LGkMw2vedmH-xilKrQyh9w2vhXCUkmrhgtRvu_LHTnL3ySBsDJHn3nsAf-3TcpK91I1k5tMnGWHjLNOgCKGOF2jVSTBAChOguBdTW0bwMrFjnsZvXnmYqT2rHBHf"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "倍耐力能否彻底终结“胎压罚单闹剧”？r/motogp 掀起硬核轮胎技术辩论",
+        "heat": "爆",
+        "summary": "随着巴尔比耶确认 2027 保留最低胎压监控但窗口更宽，Reddit 车迷分为两派：乐观派认为“降压无收益”将让比赛回归纯正拼杀，谨慎派则担心 850cc 初期数据不足仍可能引发磨合期争议。"
+      },
+      {
+        "topic": "2027“雪花球大洗牌”最终积分榜预测贴霸屏社区，贝泽基/阿科斯塔/夸塔拉罗人气领跑",
+        "heat": "热",
+        "summary": "在车手席位基本锁定且迎向 850cc、减空力、禁高低调节与换胎四重巨变之际，r/motogp 涌现大量明年年终预测长帖，阿普利亚双星与转投本田的夸塔拉罗成为最多车迷看好的破局者。"
+      },
+      {
+        "topic": "自由媒体版 2027 周末赛程与澳大利亚等分站调整持续引发观赛党激辩",
+        "heat": "热",
+        "summary": "车迷热议 2027 年赛历变动及周末冲刺赛/排位赛流程向 F1 靠拢的趋势，同时讨论没有十冠王马奎斯之后，年轻一代车手能否靠近身肉搏新规撑起全季关注度。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "weekday": "周六",
     "heat_level": "高热",
