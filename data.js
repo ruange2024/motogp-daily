@@ -3,6 +3,186 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-21",
+    "weekday": "周一",
+    "heat_level": "中热",
+    "overview": "冬歇周一围场聚焦 2028 合约周期错位、杜卡迪数据复盘与年度亚军贝泽基“冰与火”总结：Crash.net 12 月 20 日深度梳理全围场车手长约版图，指出在 850cc 新时代几乎全员锁定至 2028 年底的背景下，Toprak 拉兹加特利奥卢（Pramac 雅马哈）与约翰·扎尔科（LCR 本田）因原有长约周期错位将在 2027 年底提前到期，叠加格瓦拉仅签至 2027 年，Pramac 雅马哈明年年底恐面临双席位同步空缺；技术与数据复盘层面，杜卡迪 Corse 总经理吉吉·达里尼亚在 Speedweek 专访中回顾“最难忘数字 102（穆杰罗后落后分差）”，直言“绝不容许任何失误”，外媒与联想同步披露团队依托 1500 次仿真与 300 GB 专属数据分析助马奎斯绝地翻盘的幕后细节；阿普利亚阵营方面，Speedweek 盘点年度亚军马尔科·贝泽基 2026 年“17 摔、锁骨手术、布尔诺停赛风波却助厂队夺双冠”的跌宕赛季；此外，保罗·西蒙切利出售 SIC58 Moto3 车队、Moto2 SpeedRS 突发解约卢内塔、里沃拉卸任 MSMA 主席叠加法拉利密谈动向以及马丁携手大 E 在马德里开张“Kumo”日料店同样值得关注。",
+    "top3": [
+      {
+        "id": "2026-12-21-1",
+        "rank": 1,
+        "title": "2028 合约周期“错位警报”！全围场主力几乎全锁死至 2028，唯独 Toprak 与扎尔科 2027 年底到期、Pramac 或迎双席位大洗牌",
+        "tags": ["权威媒体", "转会市场", "雅马哈 / 本田"],
+        "team_focus": "Pramac 雅马哈 / LCR 本田 / Toprak / 扎尔科",
+        "summary": [
+          "随着 2027 年 850cc 与倍耐力新纪元临近，Crash.net 资深记者 Peter McLaren 于 12 月 20 日发表长篇盘点，逐一梳理全围场车手直至 2028 赛季的合约版图。数据显示，绝大多数顶尖车手已同步签署覆盖新规头两年的长约：巴尼亚亚与阿普利亚长签至 2030 年底，阿科斯塔、劳尔·费尔南德斯、夸塔拉罗、马丁、小椋蓝、米尔、奥尔加多、迪吉安南托尼奥、小马奎斯与莫雷拉等均已锁死至 2028 年（贝泽基与阿隆索亦持多年长约，布莱加则为 1+1 含 2028 选项）。",
+          "然而在这场罕见的“全员对齐”中，三位车手的合约节奏却明显“脱节（out of sync）”：WSBK 跨界巨星 Toprak 拉兹加特利奥卢（Pramac 雅马哈）与老将约翰·扎尔科（LCR 本田）因原本就带有跨越 2026-2027 的厂方协议，双双在 2027 年底就会恢复自由身，绕开了常规的 2028 续约大潮。",
+          "更值得雅马哈体系警惕的是，Toprak 在 Pramac 的新队友伊赞·格瓦拉（Izan Guevara）目前也仅获官宣出战 2027 赛季、合同中并未提及 2028 年条款；Crash.net 直言这意味着到了 2027 年夏季，“Pramac 雅马哈的两个席位都可能同时变成无主抢手货”，一旦 Toprak 在 850cc+倍耐力首年表现未达预期或遭到其他厂队挖角，卫星军团的阵容稳定性将面临严峻考验。"
+        ],
+        "quote": {
+          "speaker": "Johann Zarco（LCR 本田车手，接受 Crash.net 专访谈及 2027 年底到期后的职业节点）",
+          "en": "In my mind, yes... At the moment! But when I signed in 2023, I thought that 2025 would be my last season. Then I got this second breath that gave me the energy to say, 'Why not two more years?' So maybe now I will have another breath, a third one! You never know.",
+          "zh": "在我心里目前是这样想的（到 2027 年为止）……至少现阶段是！但 2023 年我刚签合同时，还以为 2025 年就会是自己最后一个赛季呢。结果我迎来了“第二春”，这股能量让我敢再说一句“为什么不再跑两年”？所以说不定到时候我还会迎来第三春呢！谁知道呢。"
+        },
+        "video_hooks": [
+          {
+            "angle": "转会暗战 / 格局前瞻",
+            "title": "全围场 80% 车手已锁死到 2028，为什么只有 Toprak 和扎尔科“早一年到期”？雅马哈卫星队明年恐大换血",
+            "note": "用图表直观展示 2027-2028 全围场合约矩阵，重点标出 Pramac 雅马哈“双席位 2027 底同时解冻”的潜在连锁反应。"
+          },
+          {
+            "angle": "车手命运抉择",
+            "title": "换上倍耐力却只剩一年合同考验！2027 年是 Toprak 证明自己在 MotoGP 值顶薪的最后窗口吗？",
+            "note": "串联前日 Toprak 伤后押宝倍耐力红利与本次 2027 年底到期节点，剖析土耳其天王明年背水一战的紧迫感。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (2028 合约盘点)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuuDi2S4uM9W9qKWR2rjdSPMd-lgiPFHAb6fcUhMTC78vL-dSFRY-TZrkCasBWMZ3VMrW3w9v_DXhnWP8GVBthOfpLDAlP44SASBYICuDqIArmZGwMYJyJLxzcThBIlLIU03iveZaZYS0zRquQzFXe7xb95eX_82FqIFNMdvxeyAFU0ip3"
+          },
+          {
+            "name": "Crash.net (Pramac 席位分析)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMDL0A0284MBO7hgRskGylGvmnXLX2xdX2XS49FLWoJ3GZ-M1BRDLdANv5BeR9MwXnUzoMhJZvRHGA2P9W0oiK1BZcxQBCUZmOlFgt_Gm3M0p6mbSruzl21kKJ2CmZ9Vxtd3rQIe93aZJmPCtKp2JM-WMMeLL3vxRwsjUPcGrowAmZFFcM"
+          },
+          {
+            "name": "Crash.net (扎尔科专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3p6a4QsY6PPKK8Y-BbAbOJV6nB1EgXZwaHmJLT0BHUf2Cau9bDNcLFQBZw8VKTQ4Aoyvhac881YCFnHeg8WGiGDo8GheOhKBQcKBuSvJj9tUPMGapaRRLitbzfd0AxK5arrMCwnLyHnBP0L37Hvg1jWJpG4ZG5CEF737EMV64m6J4vhwCDEUGK0H2yu25bQ=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-21-2",
+        "rank": 2,
+        "title": "杜卡迪“102 分绝地翻盘”的数据机器真相！达里尼亚复盘“容不得半点失误”，Speedweek 揭秘 1500 次仿真与 300GB 数据战",
+        "tags": ["权威媒体", "技术分析", "杜卡迪"],
+        "team_focus": "杜卡迪 Lenovo / 达里尼亚 / 马奎斯",
+        "summary": [
+          "Speedweek 于 12 月 20 日连续推出杜卡迪 Corse 总经理吉吉·达里尼亚（Gigi Dall'Igna）年终专访及杜卡迪联想厂队后台数据分析专题，揭开了 2026 赛季红军顶住阿普利亚强力围剿、助马奎斯逆转夺得第八个顶级组冠军的工程密码。",
+          "达里尼亚在回顾全年时点名“102”是自己最难忘的数字——意大利穆杰罗站过后，因伤病与开局波折，马奎斯一度在积分榜落后多达 102 分。面对步步紧逼的老东家阿普利亚，达里尼亚坦言全队下半程每一站都抱着“必须抢下单站满分 37 分”的心态出战，“我们非常清楚绝不能犯任何错误”。",
+          "而在幕后技术支撑上，Speedweek 与联想披露杜卡迪依托升级后的高性能计算（HPC）架构（算力提升约 48%、内存翻倍），围绕马奎斯的骑行习惯累计执行了 1500 次赛前仿真并分析高达 300 GB 的车手专属遥测数据；即便在马奎斯养伤期间，达里尼亚仍每日在围场卡车内主持多轮高强度数据分析会，通过远程仿真微调空力、电控与轮胎模型，硬生生拼出这场奇迹逆转。"
+        ],
+        "quote": {
+          "speaker": "Gigi Dall’Igna（杜卡迪 Corse 总经理，Speedweek 12 月 20 日报道年终回顾）",
+          "en": "The number I like to remember most is 102, because that was the points deficit we had after Mugello, which we managed to recover during the middle and final stages of the championship. This meant that we often went into races knowing we had to get the maximum possible result... Above all, we knew we couldn't afford to make any mistakes.",
+          "zh": "我最愿意记住的数字是 102，因为那是我们在穆杰罗站之后背负的积分差距，而我们在赛季中后段成功把这笔巨额分差追了回来。这意味着我们经常在奔赴分站时就清楚必须拿到理论最高积分……最重要的是，我们深知自己绝不允许犯下任何错误。"
+        },
+        "video_hooks": [
+          {
+            "angle": "硬核工程 / 围场算力战",
+            "title": "落后 102 分如何靠算力翻盘？揭秘杜卡迪卡车里的“1500 次仿真与 300GB 数据战”",
+            "note": "用直观可视化方式拆解现代 MotoGP 厂队卡车内部一天多轮的遥测复盘流程，把“工程师治军”讲成硬核科普大片。"
+          },
+          {
+            "angle": "2027 新规悬念",
+            "title": "没了马奎斯，这套杜卡迪超级数据机器明年能把阿科斯塔和费尔南德斯也喂成冠军吗？",
+            "note": "探讨 2027 年取消高度调节、削减空力之后，杜卡迪领先的仿真与电控数据体系还能保留多少统治红利。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek (达里尼亚专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAtA4tFzeYSg9j_9a9C2hV7R1RjOKu3X2N8Gwkmj5zKrrrHJL4hlh5L_5L9sdWxfBnFQALi3JcQlFtITpnS8xR9ioGXTMH86H5V3J704pG66vN8BCC8X2uNyB7doQNdho9yhO-DjOWyA65UQMaowQeP_vpFj2ik9_kLVeQBJOekA7Zq-ukRHotPW5RtV6X4BWqaPIU0ZJOIi9lA4h3P9I0gIg="
+          },
+          {
+            "name": "Speedweek (杜卡迪后台数据)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhoF8bluIwHEu6GSrkCsQ7gvlxKkUWyNMe2vbiwskq7fhcRP1uKamERP_b8qBIVbdS7Fl46mu7fmBYy8M9W3ZYgtLLU_Ar3SnwWgcOvHXwQVMV8GsvmuaiyRoL30kgPhiItTWoDAFDVwrqoedCqZqs-TEtnH_LdJ_Nm20wof5kn92Ckbe_3-WpQP8gUGMwvJ8-fc7ezJBCTuy4ZXMNl679Kg=="
+          },
+          {
+            "name": "Lenovo (300GB 数据详情)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-8DtdYjIMx-Za-hpyqzelimfubQSFkGv3MF-pbTHtuKaRFm2WxcazsUNMUXTanQ88SgAQCvkRwyc1PGGGEh2fGJcKuxj8xq--C3INJkhcJOVIPmLPlhY0npRAmxTSBHuz2JCFWqNJp5YIe-eRX8J5yThrYYvUVKhDbnuJYDSxRQnOgweJ6rJjhTT5Vm77ThHOMaIBlYcdXGfQfsE="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-21-3",
+        "rank": 3,
+        "title": "17 次摔车、锁骨手术与布尔诺冲突停赛！Speedweek 年终复盘“冰与火”贝泽基：在争议风暴中杀出年度亚军",
+        "tags": ["权威媒体", "车手复盘", "阿普利亚"],
+        "team_focus": "阿普利亚 / 马尔科·贝泽基",
+        "summary": [
+          "Speedweek 于 12 月 20 日刊发年度亚军马尔科·贝泽基（Marco Bezzecchi）的 2026 赛季长篇年终盘点，形容这位阿普利亚主将全年制造的话题热度“丝毫不逊于总冠军马奎斯”，用“纪录、17 次摔车、手术、情绪爆发与世界亚军”五个关键词勾勒出他大起大落的冲冠之年。",
+          "数据统计显示，贝泽基在 2026 赛季累计遭遇多达 17 次摔车——其中 7 月德国萨克森灵排位赛的严重 Highside 导致左锁骨完全错位骨折，被迫接受波尔切利尼教授的手术治疗，随后又进行了左膝常规清创手术；而在 6 月捷克布尔诺冲刺赛第 3 弯意外滑倒后，情绪失控的贝泽基与赛道马修发生肢体冲突，直接招致正赛停赛处罚并不得不向全围场公开致歉。",
+          "然而正是这位在极限边缘疯狂试探的意大利车手，驾驶 RS-GP 屡屡轰出全场最强单圈并斩获多站分站冠军，不仅创下个人生涯最佳的年度总亚军战绩，更成为阿普利亚历史性包揽 2026 赛季制造商与车队双料世界冠军的绝对得分引擎；明年迎接巴尼亚亚加盟后，贝泽基能否在保留爆发力的同时降低摔车率，将决定诺阿莱军团能否真正登顶车手总冠军。"
+        ],
+        "quote": {
+          "speaker": "Marco Bezzecchi（阿普利亚车手，回顾布尔诺冲刺赛摔车及赛季极限驾驶心态）",
+          "en": "A small mistake, unfortunately; I was a bit on the limit for all the sprint, and I lost the front in Turn 3... Honestly, my feeling was not the best. But the pace was strong... at the end, when you crash, you always make a mistake. So, nothing to complain.",
+          "zh": "很遗憾是一个小失误；整场冲刺赛我都在极限边缘游走，结果在 3 号弯丢掉了前轮……老实说当时我的车感并不算最好，但速度确实很快……归根结底，只要摔车了就一定是自己犯了错，没什么可抱怨的。"
+        },
+        "video_hooks": [
+          {
+            "angle": "人物深度 / 矛盾张力",
+            "title": "一年摔了 17 次、锁骨骨折还因殴打马修被停赛！贝泽基凭什么还能压过全场拿到年度亚军？",
+            "note": "用萨克森灵重伤手术+布尔诺停赛致歉的低谷画面，剪接后半程多站封王的高光瞬间，展现极致的“情绪化天才”人设。"
+          },
+          {
+            "angle": "2027 队内宫斗",
+            "title": "17 摔猛兽贝泽基 vs 稳定控场派巴尼亚亚：2027 阿普利亚到底谁才是真正的“一哥”？",
+            "note": "串联罗西钦点双子星争冠与马丁“别小看贝泽基”的警告，评估同门师兄弟明年的化学反应与摩擦风险。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek (贝泽基 2026 盘点)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ6QRuiZfccxBF208dJonIPTDBkNCM9VBEEQfxbzIoLCpgybl6Cn7swY0x51trsGspwbvY1kLFOzK-KFwjJvfKSSdVHKyTdmECJ1ELtolvUxLKmXEpPFcIngxfzwUrBbyIsVb2Se8oHJi8xsxS9aATv1F8ge4yRI4WJFR_OmQdy4RXg0jmICDnBqTKfe1RiL040UvSntUoyc2oPy5B1w=="
+          },
+          {
+            "name": "Crash.net (布尔诺赛后原声)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG02DNZz96ov5mHOLUW-6y7vdACIXHmBGvb4BTG_cKTJ5Q9b5F1_Mg-wd2bf3Bkl-muimR2eLW4pMRt60psabivHDb_6dUdKW_7pU_2QITIvS_Qn9pMT1MiVHy7AQ4D6hTDX3dNAjD-7_g6TmDkcqAxH14vyjTb2KAYukydI0zHwQqPY-5CY9qj53d68XcoHtsKdCq8xTf4Pbcr0f2IXuyJjpxtZ_laCC92AA=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "Moto3 传承 · 重磅易主",
+        "title": "保罗·西蒙切利出售 SIC58 车队予澳大利亚 AMT 财团，保留红白涂装与队名并转任大使",
+        "detail": "Speedweek 12 月 20 日确认，马可·西蒙切利之父保罗·西蒙切利已正式将 2013 年创立的 SIC58 Squadra Corse Moto3 车队出售给大洋洲赛车集团 Australasian Motorsport Team（AMT）。交易已获 IRTA 批准，新东家承诺永久保留 SIC58 队名、红白战袍及意大利罗马涅基地，保罗本人则留队出任品牌大使平稳过渡至 2028 Moto3 新规。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM4bIvZBFey_KX2KrbTHzwKcz1TPaox_n02arN1C6-jShPY-jFQGPdlFTsBiy5oE6Vg-4ffXPrKrCBoA4P7Gwd-pfsLiYZ3pipFRspa5jFTmDHolMfKtC_eM6rtRkCvJHY9nnMGNHMNz4EwJG9tHhpiNL6kX4uhVZQwUWsI0zzvFjZdZ6RqpsD4RRKVs8e4pR-dHO4JGc="
+      },
+      {
+        "category": "Moto2 梯队 · 突发解约",
+        "title": "Boscoscuro 旗下 SpeedRS 车队突发解约意大利新星卢内塔，苏鲁图萨火线顶替",
+        "detail": "Speedweek 12 月 20 日披露 Moto2 围场突发人事地震：尽管意大利车手卢卡·卢内塔（Luca Lunetta）此前曾签下三年长约，卢卡·博斯科斯库罗掌管的 SpeedRS 车队仍决定提前终止合约，改由西班牙车手沙比·苏鲁图萨（Xabi Zurutuza）在 2027 年搭档圭多·皮尼出战，卢内塔被迫在冬歇末段紧急另寻出路。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9zfDw_XawgVFNbKa4tvqoi9jtsl2aGoZt9LbG9kXTvzbaNV9p-9t1T_ULCOWsS6enLAYp31Q8nMITmSC7pKy18m5_Y8sFxFECVs6pHHtegr_U9FRklIYI57wNyo_Y1KGQMCtJGmoJc3LejXbB4DJAaur-XKKCYIRbmvplv6drmPTsniXUd0v1L37QBre3t7B3o3sj2WA="
+      },
+      {
+        "category": "管理层 · 后续进展",
+        "title": "法拉利密谈正酣之际，阿普利亚 CEO 里沃拉卸任 MSMA 制造商协会主席",
+        "detail": "在周末与法拉利主席约翰·埃尔坎展开 F1 领队帅位决断密谈的同时，Grande Prêmio 报道阿普利亚赛车 CEO 马西莫·里沃拉也正正式卸下担任两年的摩托车运动制造商协会（MSMA）主席一职，2027-2028 年将按惯例轮值交棒给本田代表。虽属正常任期交替，但在瓦瑟尔辞职后的敏感时间点仍令“里沃拉重返 F1”传闻再度升温。",
+        "source_name": "Grande Prêmio",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtqTVeF-26AT045A4psBZY1M_TIESrmIepECBqxyEM52IFq_wCMYtfMQOLx_8GB9VHjtgVgGANfZQq_gHza5AOpQvKCM0ylwJe8b2mtUZ4AheJQ1OeGupjLLUUPXdEYiyhuLayPFAsnFf91gCTni3k3J1MuqHZws1_R2qY5IiM5LwOlSUnKIRb4UtX-UWaN3B0TtsgDuvPvw=="
+      },
+      {
+        "category": "围场生活 · 雅马哈/本田",
+        "title": "马丁携手大 E 爱将马德里日料店“Kumo”盛大开业，埃斯佩莱塔现身助阵",
+        "detail": "Speedweek 与西班牙媒体报道，即将转战雅马哈厂队的豪尔赫·马丁与本田试车手阿莱克斯·埃斯帕加罗及资深经纪人阿尔伯特·瓦莱拉合伙投资的马德里日料餐厅“Kumo”近日举行盛大开业派对，包括 MotoGP 副 CEO 卡洛斯·埃斯佩莱塔在内的多位围场高管到场捧场，延续了三人此前在安道尔的餐饮商业版图。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsvQooKXSt_5gqxZ45CNwfXIUbyU0IlqGyWm1Ubf6pjGUYm0CXZl4L6AUKGX7wm7M86rDhkHALmX5fsXQn5YyylaiLBsuDPH-EoXftZkkbA8lRUyQLlqgz4__O_l_mZDnOi-maQJP13hs5u5bD-0_2P_h5RzJ_eyRYzOTpTvnix51JUwAartTrheOsqzpBBG-z3MQ="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "Pramac 雅马哈“2027 底双席位同时解冻”引 r/motogp 热议：Toprak 明年背水一战",
+        "heat": "爆",
+        "summary": "针对 Crash.net 揭露 Toprak 与格瓦拉合同均未锁定 2028 年的分析，Reddit 车迷热烈讨论雅马哈是否在刻意保留 2028 选人弹性——部分网友担心若 Toprak 明年适应倍耐力后仍难敌厂队马丁，不排除其重返 WSBK 或转投其他围场项目。"
+      },
+      {
+        "topic": "17 摔亚军贝泽基 vs 稳健派巴尼亚亚：阿普利亚 2027 队内主导权辩论升级",
+        "heat": "热",
+        "summary": "Speedweek 复盘贝泽基全年 17 摔与布尔诺冲动停赛后，车迷对比即将空降诺阿莱的三冠王巴尼亚亚，争论 2027 年到底是速度炸裂但易冲动的贝泽基压制师兄，还是经验老道的佩科更快驯服 850cc RS-GP。"
+      },
+      {
+        "topic": "300GB 数据与 1500 次仿真：2027 减空力新规能拉近本田/雅马哈与杜卡迪的数据鸿沟吗？",
+        "heat": "热",
+        "summary": "看到杜卡迪凭借联想 HPC 算力助马奎斯逆转 102 分的消息后，技术向车迷在社区激辩 2027 年禁用高度调节装置和缩小空气动力学套件后，日系双雄与 KTM 能否真正靠简化硬件缩小后台数据差距。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "weekday": "周日",
     "heat_level": "中热",
