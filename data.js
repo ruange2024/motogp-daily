@@ -3,6 +3,186 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-22",
+    "weekday": "周二",
+    "heat_level": "中热",
+    "overview": "冬歇周二围场聚焦“车手健康与赛程红线”、2026 摔车大数据揭榜及 2027 季前测试风向：Crash.net 重点聚焦十冠王马克·马奎斯临别发出的严厉警告——指出 2026 赛季年度前十名仅两三人全勤完赛，在 2027 年新增周五下午“冲刺排位赛”高压日程下，赛事方“必须爱惜车手”，否则将加速缩短年轻一代职业寿命；同期 Crash.net 公布的 2026 官方摔车榜也印证了赛场消耗之惨烈，全年顶级组累计 327 次摔车，即将转战 KTM 的阿莱克斯·马奎斯虽缺席 4 站仍以 24 摔创生涯新高登顶，佩德罗·阿科斯塔与杰克·米勒同为 20 摔，而转投本田的法比奥·夸塔拉罗仅摔 5 次成为全勤车手中“最稳铁人”；杜卡迪方面，厂队领队达维德·塔尔多齐在 Speedweek 与 MotoGP.com 访谈中为 2027 850cc 测试定调，直言雪邦只是“半场测试”，各厂真正实力要等到武里南终测才见分晓。此外，The Race 发布 2026 全年 33 位车手终极战力榜引发马奎斯与贝泽基“榜首之争”、格雷西尼官宣明年 1 月 17 日威尼斯揭幕新车、杜卡迪推出限量 93 台与 32 台 V4 R 冠军复刻版，以及本田新星莫雷拉搭档托尼·布赢下“T.T. 圣诞”泥地慈善赛同样看点十足。",
+    "top3": [
+      {
+        "id": "2026-12-22-1",
+        "rank": 1,
+        "title": "十冠王马奎斯临别重磅警告震动围场：“必须爱惜车手！2026 前十仅两三人全勤，2027 周五冲刺排位再加码恐透支生涯”",
+        "tags": ["权威媒体", "2027 新规", "车手权益"],
+        "team_focus": "全围场 / 马奎斯 / 自由媒体赛制",
+        "summary": [
+          "尽管已在 2026 年末以十冠王荣耀功成身退，马克·马奎斯（Marc Márquez）向 MotoGP 管理层敲响的“赛程负荷警钟”近日再被 Crash.net 等头部媒体重点拎出热议。马奎斯直指，2026 赛季年度积分榜前十名中竟只有两三位车手跑完了全部 22 站比赛，高强度赛程叠加繁重的场外商业与粉丝互动，已让全围场处于身心临界点。",
+          "引发车手群体更深层担忧的，是 MotoGP 官方 12 月敲定的 2027 赛季周末新赛制：自由媒体推动的赛程将把周五下午彻底拉满，在 15:45 练习赛结束后，紧接着于 16:00 至 16:15 增设独立决定周六冲刺赛发车顺位的 15 分钟“冲刺排位赛（Sprint Qualifying）”，意味着车手从周五起便失去容错喘息空间。",
+          "马奎斯语重心长地警告：“赛事强度越高，车手能留在赛场上的时间就越短。”他强调车手们同样渴望把 MotoGP 做大做强，但管理层必须在商业秀场与车手生理心理健康之间找到平衡，并主动表态若赛事方需要一线车手视角建议，自己随时愿意提供支持。"
+        ],
+        "quote": {
+          "speaker": "Marc Márquez（2026 MotoGP 世界冠军、十冠王，Crash.net 报道其谈 2027 赛程压力）",
+          "en": "I understand that the show is there and we need to grow the show and we need to have this engagement with the fans, but we need to take care with the riders. This year, in the top-10, only two or three riders did all the races, so the amount of effort we have in the track and outside the track is quite a lot. The amount of effort for next year in the track will be more, with the new schedule... The more intense the sport is, the less time you will be here.",
+          "zh": "我理解为了观赏性我们需要把比赛秀做大、需要和车迷建立更多互动，但我们必须爱惜车手。今年前十名里只有两三个车手跑完了所有比赛，我们在赛道内外付出的精力实在太庞大了。明年随着新赛程上线，赛道上的消耗还会进一步增加……这项运动越极限，车手能留在这里的时间就会越短。"
+        },
+        "video_hooks": [
+          {
+            "angle": "车手维权 / 赛制争议",
+            "title": "前十名只有两三人跑完全年！马奎斯退役后留给 MotoGP 最刺耳的一句忠告：别把车手榨干了",
+            "note": "开篇直接甩出“前十仅两三人全勤”的震撼事实与 2026 伤病名单，再切入马奎斯原话，探讨商业化与运动员寿命的根本矛盾。"
+          },
+          {
+            "angle": "2027 新规拆解",
+            "title": "周五下午也要跑排位了！详解 2027 MotoGP 周末新赛制，F1 化改革到底是救市还是劝退？",
+            "note": "清晰拆解 2027 周五 FP1/FP2/Practice/Sprint Qualifying 时间表，结合此前车迷对“F1 化”的分歧做深度观赛指南。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (马奎斯警告报道)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe9LV2MK0pBGBm9XWRfJzXiqcXIuRAzBg5KScPh9tqaHY_JtCohmcbgwtlVDPHVMnprGW18iYl57OOsItpShn7X_rtw_-7dcKx_tu8up1wccjR9vCtT4l_Ovj4DBaN35uq0FH-FOxueHYDfAfHvEEBzIe_akZ1NvL1c_vrYQlw6fGypGOxY4y6R1yVFxLlazCSAbl9zGIw4o8O3U-VLJ-L75A="
+          },
+          {
+            "name": "Crash.net (2027 赛程剖析)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXq0EoTqSO-OSFAmImBIvckzk0MBzLJUwIjV9jgGvKEb8LF-2nja2lWt9HoI1PSPh0yfUeKdVXwkPIcLcIDAvWcu5KH50F1x4OjDdhjczmtinoY3BWGZgfoQUAqo_6Xuc3H-oQ5qz0cQ_YJ0jX2tbAv-4eKo81V_9NxCha9MTWtkVPQLxHK6F4gmdx71_QZguFMF2wKlcey7hQIKrWuzlbblQ="
+          },
+          {
+            "name": "MotoGP.com (2027 周末新赛制)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbmjkApdQEuwLUNxaEMGJS7BSY1r4iiMvRRjSHt1fFdxqed4FwJBGGp10kBU4cUiIWg33wyuia_NhqV6yTgW51JpYThR5xt1Q9Ko6hsiJn-S0wmA34qgRhN15WSAPPUdbTp0HKvlPzJKNAa0slV5dHousmhEx3Qy-U-ebfOq4rOVjEN6AO2mCLK3WZeN5M-Z4T7Xmw5KE-wcpikMIBdEBB"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-22-2",
+        "rank": 2,
+        "title": "2026 官方摔车大数据揭榜：全年 327 摔！小马奎斯 24 摔创生涯新高居首，阿科斯塔 20 摔、夸塔拉罗仅 5 摔成最稳铁人",
+        "tags": ["权威媒体", "数据盘点", "全围场"],
+        "team_focus": "格雷西尼 / KTM / 雅马哈 / 小马奎斯 / 夸塔拉罗",
+        "summary": [
+          "随着 1000cc 时代落幕，Crash.net 近日公布 2026 赛季 MotoGP 顶级组官方摔车统计榜单：22 个分站周末全围场共录得 327 次摔车（较上赛季减少 22 次），但个体两极分化却极其戏剧化，将车手与赛车的真实状态暴露无遗。",
+          "即将告别格雷西尼转投 KTM 厂队的阿莱克斯·马奎斯（Álex Márquez）以 24 次摔车“荣膺”年度摔车王，刷新个人 MotoGP 生涯最高纪录——更令人唏嘘的是，他在因伤缺席 4 站完整比赛的情况下仍居榜首，其中加泰罗尼亚站直道躲避突然断电的佩德罗·阿科斯塔而发生的恐怖高速摔车（导致右锁骨与颈椎 C7 骨折），堪称全年最惊险一幕。",
+          "紧随其后的则是同以 20 次摔车并列次席的佩德罗·阿科斯塔与杰克·米勒，以及 17 摔的年度亚军贝泽基；而在榜单最底端，即将转投本田 HRC 的法比奥·夸塔拉罗（Fabio Quartararo）全年仅摔车 5 次，除去因伤长期缺阵的维尼亚莱斯外，法国人以惊人的控车稳定性成为全勤主力中摔车最少的车手。"
+        ],
+        "quote": {
+          "speaker": "Álex Márquez（2026 赛季 24 摔榜首车手，Crash.net 回顾加泰罗尼亚站惊魂重摔）",
+          "en": "When I arrived at the hospital, I think it was 3:30 in the afternoon, [was] about when I started to remember everything 100%... And I asked to see the crash because I more or less had flashes, but I didn't remember them 100%, and I asked to see the crash for what it had been like. And at that time, I honestly realised how lucky I had been to avoid the wall on the right of [the track], how I entered the track at that moment, how I fell… That's when I became aware of all the good fortune I had.",
+          "zh": "当我下午三点半左右被送到医院时，才终于开始 100% 恢复记忆……我主动要求回看摔车录像，因为脑海里只有零星画面。直到亲眼看到当时的情景，我才真正意识到自己有多幸运——躲开了右侧护墙，以那种角度滑进赛道，那样重重摔下去……那一刻我才后怕地察觉自己当时简直太命大了。"
+        },
+        "video_hooks": [
+          {
+            "angle": "硬核榜单 / 反差对比",
+            "title": "缺席 4 站还摔了 24 次！2026 MotoGP 官方摔车红黑榜：小马奎斯登顶、阿科斯塔 20 摔、夸塔拉罗全年只摔 5 次？",
+            "note": "用直观排行榜图表呈现 327 摔分布，对比小马奎斯“搏命型”与夸塔拉罗“稳健控车+赛车缺马力”两种截然不同的处境。"
+          },
+          {
+            "angle": "跨季伏笔 / 2027 悬念",
+            "title": "20 摔的阿科斯塔明年骑杜卡迪、24 摔的小马奎斯接班去 KTM！2027 互换东家后谁能先管住前轮？",
+            "note": "把 2026 摔车榜第 1 和第 2 名明年互换门庭（小马去 KTM、阿科斯塔去杜卡迪）做成强烈戏剧悬念。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (2026 摔车统计)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuFP4EJD09Kc9LXykIlTLKp-XGYsiudBQSre6Vzq_cG4wmlg0nrSzu_uMfVFuPmbHQT-zCLF_qBC1tEDQ0Ilas52jsJogLfCFMDWnM3srdyx8m_vEhP-XmeRvnMZhelSJSajQ9U6R6o_v-mv_vrtLiqLplhfjkTsel63d65fGZ1wR_BhZ7klxypw=="
+          },
+          {
+            "name": "Crash.net (加泰罗尼亚摔车原声)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLDsnwsbNcb7j5H4LSWMUdFT_8vl62ja3vzVNe3f1_OpFBC3az5JeLP-1cZiZPcIpnHiCbtGM5goXQZN9YhfnepqBP-7-fC5bCXCqIQD9rQ4N9ZKrpuBD_3kwGGv7rn5gFFcSbx0a56LGzQkba4D3rlqxuuLRZJpSW4whSNw-R2fD7sLQzNy39GvL4Lr8SFawxMzuM0O5-7ZF6agZ7vz4W0rgmvBr9Nz0="
+          },
+          {
+            "name": "Crash.net (2026 赛季数据对比)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMWSozOl9GV9FdCTA9HdJOoeBQuKWyfVngcbQiYTORUC6gxzHbVbco6wfGMiENC2Kz98_ZuvU2FsZbP3eM8Pw2wMVYf5lgEcADt0jEbERh9BM4d79hPVDEVkTPn83Js-lMplcHmhJ4dDqiXTwGBL4cP5OGuXrk55Cdk8Hlnk7iYp0ROmqaI3ekBw=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-22-3",
+        "rank": 3,
+        "title": "杜卡迪领队塔尔多齐定调 2027 季前备战：雪邦只是“半吊子测试”，850cc 真正战力要到武里南才摊牌！",
+        "tags": ["权威媒体", "后续进展", "杜卡迪"],
+        "team_focus": "杜卡迪 Lenovo / 达维德·塔尔多齐 / 850cc 新时代",
+        "summary": [
+          "继总经理达里尼亚揭秘“102 分翻盘数据战”后，杜卡迪联想厂队领队达维德·塔尔多齐（Davide Tardozzi）近日也在 Speedweek 与 MotoGP.com 的年终及新季前瞻访谈中发声，在庆祝红军 2026 年斩获 9 场分站胜利并实现车手总冠军五连冠的同时，为即将开启的 2027 年 850cc 季前测试泼出一盆“理性冷水”。",
+          "面对瓦伦西亚首测中本田（夸塔拉罗夺头名）等对手展现出的强劲势头，塔尔多齐透露全新 850cc 杜卡迪原型车的表现完全符合团队预期，但他同时提醒外界目前根本无法看清竞争对手的真实底牌。",
+          "塔尔多齐特别指出，明年初的马来西亚雪邦测试受限于初期磨合与各厂测试重点差异，大概率只会是一场“半吊子测试（half test）”；只有等到 2027 年 3 月揭幕战前夕的泰国武里南官方测试，各支厂队才会真正卸下伪装、全面亮出 850cc+倍耐力新战车的真实统治力。"
+        ],
+        "quote": {
+          "speaker": "Davide Tardozzi（杜卡迪联想厂队领队，MotoGP.com / Speedweek 前瞻 2027 季前测试）",
+          "en": "The performance of the bike is what we were expecting; we don't know exactly what our competitors are doing. But I think it'll be more important to wait until the test in Buriram, as Malaysia will be another 'half' test, so I think only in Buriram will we see the real potential of each bike.",
+          "zh": "新车的性能表现完全在我们的预期之内；至于竞争对手到底在做什么，我们目前并不完全清楚。但我认为更重要的是等到武里南的测试，因为马来西亚（雪邦）仍会是一场“半吊子”测试，只有在武里南我们才能真正看清每一台赛车的真实潜力。"
+        },
+        "video_hooks": [
+          {
+            "angle": "烟雾弹解析 / 季前风向",
+            "title": "别被瓦伦西亚首测骗了！杜卡迪领队塔尔多齐亲口定调：雪邦只是热身，850cc 真刀真枪要到武里南才露底！",
+            "note": "结合夸塔拉罗本田瓦伦西亚第一与杜卡迪双新人阿科斯塔+费尔南德斯磨合进度，解读老狐狸塔尔多齐的战略心理学。"
+          },
+          {
+            "angle": "豪门卫冕压力",
+            "title": "五连冠后同时送走马奎斯和巴尼亚亚！2027 塔尔多齐如何带着阿科斯塔和费尔南德斯守住红军江山？",
+            "note": "聚焦杜卡迪历史上罕见的“双王同时离队”重构期，分析领队塔尔多齐在更衣室管理上面临的全新考题。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "MotoGP.com (塔尔多齐访谈)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIELgt04wFoYv1p5hUj6olrHhETjhQ_GHsUZSAReEFZINyJCE0m3x2jpM8qHWK27rE-5IZr7h0pqgJSHGUDbF91-sXohaKBnf0sq1pqifoV8-8bZU203rGfoB2nvRDig9r4QPsFyc="
+          },
+          {
+            "name": "Speedweek (2026 总结与 2027 展望)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEvq3C8PZNN0y2xeFHm5xuwN74FS1hrMeQoDKMJLSxVDLjwAx5yidj54cNircbglWn8QfxFhn0KjgUR0PbaxMKrqBnTrrbMat1ZtN_ad9_COAdLlfeeCUSUCkCbCYY9hcpQy-pcJ4a5Om53VDWedA0TQz85hvl1O4NLlsVCb6XnGUj7DJjvd4d"
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "深度榜单 · The Race",
+        "title": "The Race 发布《2026 全年 33 位车手终极排名》，马奎斯与贝泽基上演榜首双雄论战",
+        "detail": "著名媒体 The Race 近日推出年终重磅专题及播客，由记者 Valentin Khorounzhiy 联合 Matt Beer、Simon Patterson 对 2026 赛季全部 33 位参赛车手（含 22 名正式车手与替补外卡）按“相对同品牌最佳车手的修正圈速差距”从差到强逐一排位，榜首最终演变为世界冠军马奎斯与阿普利亚年度亚军贝泽基之间的激烈二选一。",
+        "source_name": "The Race",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxHsl0YZQd71PeeFh_bCGP6u5mWrxvojuxffG61v5xdv32svFs0LFCu8GsrP3zPnIzm_JR5DAH6dZqvTP9fh-nkzWOqFyO2ennipYoNPzm4v-R9EFKSvMYfSHlbpj9Us_SS-Y7QXNxidYJD-5sQ5K5qiFGJBPYEhfsnKIBc1QnJnD87DqLUP6w"
+      },
+      {
+        "category": "车队动态 · 杜卡迪 Gresini",
+        "title": "格雷西尼官宣 2027 年 1 月 17 日水城威尼斯发布新车！琼·米尔搭档新秀奥尔加多亮相",
+        "detail": "Gresini Racing 正式敲定 2027 赛季 MotoGP 发布会时间与地点：车队将于明年 1 月 17 日在意大利威尼斯历史地标 Ca' Vendramin Calergi 宫内的威尼斯赌场（Casino di Venezia）举行盛大揭幕仪式，展示由 2020 世界冠军琼·米尔（配备厂队规格赛车）与 Moto2 升组新星丹尼尔·奥尔加多共同驾驭的全新 850cc 杜卡迪涂装。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6SZ2roGQqaXnhXqrqLlZTIIxcJMzUtVwv5V-axg_-Yp27gBRgWus344AMqh2gD5D2-dwYdU77SH1JfWE2YaAydixaH6Y-bYacD4Z6kf3d2BzVkVDeOumGT1sUxgni6xkh9TsZpiwr2jtkSYMwWG_XFwGirGTNbz-LpaIt9qTYJTb9wAZtP-iVdw=="
+      },
+      {
+        "category": "经典复刻 · 杜卡迪",
+        "title": "杜卡迪“Campioni in Festa”推出 V4 R 马奎斯（93 台）与 WSBK 冠军布莱加（32 台）典藏复刻版",
+        "detail": "在博洛尼亚百年庆典压轴活动上，杜卡迪首度基于顶级认证车款 Panigale V4 R（而非过往标准版 V4）打造两款 2026 双料冠军复刻战车：马奎斯版采用瓦伦西亚收官金涂装并刻有“Not Just Any Chapter”，全球限量 93 台；WSBK 冠军尼科洛·布莱加版则致敬 1972 伊莫拉 750 银绿涂装，限量 32 台以纪念其单季 32 胜壮举。",
+        "source_name": "Ducati / Visordown",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ2KpN8zRVv16SXJGHdTfkwgOjQ-xfOHmDlBVK0JoiFtWBTdLNeH5TN_iFabWmaM7dFchL4p1mORccYNF-tPqNzdHNUUhIajWHbXrxC-p9b8nvHo7zrYncFnGQlsCqIxeiJzT34YWstG66P1cp4DRYK0bi4LGfIOJmlfYja4x_ixG6ug3FGpWkZ3C-X40Axmuh72w=="
+      },
+      {
+        "category": "冬歇跨界 · 本田/慈善赛",
+        "title": "本田新星莫雷拉搭档试车传奇托尼·布称霸巴塞罗那泥地慈善赛，组委会出动直升机悬停吹干赛道",
+        "detail": "Speedweek 与西媒报道，在巴塞罗那附近 Rocco's Ranch 举行的“T.T. Christmas”圣诞泥地平道慈善赛中，本田 MotoGP 新星迪奥戈·莫雷拉联手攀爬车传奇托尼·布实现两连冠；赛前暴雨导致场地严重积水，主办方竟紧急调来直升机超低空悬停吹干泥沙并加铺花岗岩砂才确保开赛。此外在罗西牧场第 12 届“100km dei Campioni”耐力赛中，雅马哈试车手奥古斯托·费尔南德斯搭档法里奥利从第 12 位逆袭力压马里尼/迪吉安南托尼奥夺冠。",
+        "source_name": "Speedweek / MotoGP.com",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgk9k_RcEVPh0KvlFltSso3685P8k4hKIyJAKW52u1SfSLhPjBCLa_EJb2kl4rsCmvIEnxcPJ1vWGlirXiZjDVYfC_E6mCy1N3-7pIu061lq1jlAaPOaLiJtoiZEeX_6uMX7ypCJXqksuLqA_HHiChVTmzjSZzh9Vv1jkPOigFg54okiKp"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "小马奎斯 24 摔登顶 vs 夸塔拉罗仅 5 摔：r/motogp 激辩“骑行风格还是赛车短板？”",
+        "heat": "爆",
+        "summary": "Crash.net 2026 摔车榜登上 Reddit 热帖后，车迷针对“极速极限”展开激辩：有人心疼小马奎斯在加泰罗尼亚受阿科斯塔故障波及重摔，也有人调侃夸塔拉罗仅 5 摔究竟是人车合一的极致稳健，还是 M1 V4 尾速太慢“根本没法推到前轮抓地极限”。"
+      },
+      {
+        "topic": "马奎斯“爱惜车手”忠告撞上 2027 周五冲刺排位新制：社区呼声声援减负",
+        "heat": "热",
+        "summary": "随着 2027 年周五下午增设 15 分钟冲刺排位赛的日程公布，不少车迷翻出马奎斯关于“前十只有两三人全勤”的警句，担忧自由媒体一味照搬 F1 周末密集节奏会进一步推高 MotoGP 的高危受伤率。"
+      },
+      {
+        "topic": "2027 北美转播牵手 ESPN 与 The CW 免费台，海外车迷热议商业破圈",
+        "heat": "热",
+        "summary": "MotoGP 官宣 2027-2028 美国版权由 ESPN 联合免费无线电视网 The CW 承接（直播或当日转播巴西、阿根廷与奥斯汀三站），r/motogp 北美用户普遍看好免费无线信号有望帮助没有马奎斯的后 1000cc 时代吸引新观众。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "weekday": "周一",
     "heat_level": "中热",
