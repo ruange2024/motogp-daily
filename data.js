@@ -3,6 +3,194 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-23",
+    "weekday": "周三",
+    "heat_level": "高热",
+    "overview": "临近圣诞假期围场仍爆出多条重磅动态：2027 澳大利亚站新晋主办地阿德莱德街道赛道施工现场昨日（12 月 22 日）突发致命工伤事故，一名二十余岁女安保遭挖掘机撞击身亡，南澳安全部门 SafeWork SA 紧急勒令圣诞期停工封锁调查，MotoGP 官方与南澳州长齐发声明致哀，与前一日澳洲新秀阿吉乌斯盛赞主场移师阿德莱德的欢快氛围形成刺眼反差；管理层地震方面出现戏剧性反转，GPFans 与意媒披露阿普利亚 CEO 马西莫·里沃拉与法拉利主席埃尔坎的周末面谈未能成行，因里沃拉强硬拒绝与科莱塔“分权共治”、坚持要求完整决策自主权，叠加 FIA 圣诞封厂启动，跃马已将选帅决断推迟至明年 1 月中旬并同步接触霍纳，阿普利亚暂时稳住双冠舵手；车手权益线再添猛料，刚签约杜卡迪厂队的劳尔·费尔南德斯在 Motorsport.com 发声直斥 22 站赛程过长已令车手“极度疲惫”，揭露场外 PR 义务正将围场推向极限。此外，The Race 与 Speedweek 深挖夸塔拉罗与首席技师古贝利尼八年师徒惜别长信、WSBK 霸主布莱加笑言想问马奎斯“200 个问题”、Toprak 开保时捷 911 GT3 RS 魔鬼复健特训，以及埃斯佩莱塔再实锤推动“F1 式预算帽”同样看点十足。",
+    "top3": [
+      {
+        "id": "2026-12-23-1",
+        "rank": 1,
+        "title": "阿德莱德 MotoGP 街道赛道施工突发致命事故！年轻女安保遭挖掘机撞击身亡，圣诞施工紧急勒令全面停工",
+        "tags": ["突发新闻", "2027 赛历", "安全事故"],
+        "team_focus": "全围场 / 2027 澳大利亚站 / 阿德莱德街道赛",
+        "summary": [
+          "计划从 2027 赛季起接替菲利普岛承办澳大利亚大奖赛的阿德莱德市中心街道赛道项目，昨日（12 月 22 日）上午在 East Terrace 公园区施工现场突发重大安全悲剧：一名二十余岁的年轻女性安保人员在作业区域内遭挖掘机撞击，经抢救无效不幸身亡。",
+          "南澳警方随后确认事件不涉及刑事嫌疑并移交验尸官调查，南澳职业安全监管机构 SafeWork SA 已第一时间介入调查，并签发禁止施工令与现场保全通知，整个阿德莱德赛道改造工程在圣诞假期前被迫全面停工。",
+          "南澳州长彼得·马利瑙斯卡斯（Peter Malinauskas）与 MotoGP 官方均紧急发表哀悼声明，称全围场对此感到“无比震惊与痛心”。极具戏剧反差的是，MotoGP.com 与 Speedweek 前一日刚重点推送了 2027 Tech3 KTM 澳洲新秀塞纳·阿吉乌斯（Senna Agius）对移师阿德莱德主场作战“迫不及待”的预热专访，如今这场致命工伤叠加本地居民对占用公园绿地长期抗议，令这座新晋黄昏街道赛的筹备前景蒙上厚重阴影。"
+        ],
+        "quote": {
+          "speaker": "MotoGP 官方声明（Crash.net / Visordown 12 月 22 日报道阿德莱德施工事故）",
+          "en": "Everyone at MotoGP is devastated to hear of the tragic death of a young woman working on the circuit redevelopment project in Adelaide. We wholeheartedly share the sentiments expressed by Premier Malinauskas in his earlier statement and extend our heartfelt condolences to her family and colleagues at this incredibly difficult time.",
+          "zh": "MotoGP 全体同仁在得知阿德莱德赛道改造项目一名年轻女性工作人员不幸离世的悲剧后，深感痛心与悲恸。我们完全认同马利瑙斯卡斯州长此前声明中所表达的哀思，并在这个极其艰难的时刻，向逝者的家人与同事致以最深切的慰问。"
+        },
+        "video_hooks": [
+          {
+            "angle": "突发事件 / 赛历隐患",
+            "title": "工期已勒令暂停！2027 MotoGP 阿德莱德街道赛突发致命施工事故，抛弃菲利普岛进城办赛是步险棋吗？",
+            "note": "严谨克制地交代事故时间线与 SafeWork SA 停工令，结合本地居民对公园改建的抗议，理性评估 2027 澳洲站移师市区的安全与工程阻力。"
+          },
+          {
+            "angle": "人物对照 / 本土情怀",
+            "title": "前一天澳洲新秀还在喊“迫不及待”，后一天主场工地就拉起警戒线：阿德莱德街道赛能如期亮灯吗？",
+            "note": "用 Senna Agius“I can't wait to go there!”的喜悦期盼与 22 日突发停工消息做情绪转折，切入街道赛改造的复杂现实。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (MotoGP 官方哀悼声明)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_rhdkrkvY_2fCx2q1taNIQY0NhQZm3VTS0fOwQAiT4un9cea73HtlumvjHduTChhWspNfcvUcGZDqYpHj6kkKUFdIQGCIX6UZnKh11tGk97F1yklSTFHCMosZ9izutJQJi3o8EhZWh5AB_O8Vb-r-h2pC6WnEQY746nNI_3mzKySwFwgCaQtd84v9u24_wAQLP-_Q"
+          },
+          {
+            "name": "InDaily SA (SafeWork SA 停工调查)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB3E9Q_SeyqxsZAYyBOsapnNlOyDshuLTUbuEeIMmRi_Ht7keBjjAmBDYk7whADwNoXQZwcjPC3TAa-6xkoEJaNedz_ImE0jN5VdNbiscXhYHTsjJC5LmAiSVEzeLZ4YY7OQWoewWiFI3dqlGM9y2MigpJp9D8At8u8oQ4y3CJ97fKPctehXhrleG6EKn-nGJ7ID9_eLrwEE90ls858rE="
+          },
+          {
+            "name": "Visordown (事故详细报道)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm3LQPP7ts8LhsbE-mPzLiRwbkj22oQXZbck91iRMioSPEs4FFgwimuHB1ocKi55hL-z3qmSBGlQsxYyrKv7a9wx0HRtPMyUT2wc4Zg3Sl2ZQT_Awi9DW6hGRAyXhGlXs3oVXaUsFB_9axUwaRK9wU3jye8DzzpD9gVDsek9whdVRA6GY62QJjpHoVX8tw1xQ7qoxMLquvaQ=="
+          },
+          {
+            "name": "Speedweek (阿吉乌斯展望主场)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjtesyDYaji8UAI-HaTK4tMCT7n6XNYZKPoQ1YfVSowxk6x6irOBJN9TZf0Lsrx8LqFWK8CDGdWwbMttwx_38jqOmJB3YD7Bu3xdiSS5nHtOJzjXxVo347J2ppHojXWFIUOlJujL92HRl4C0aPWKm3ajJxpdnacObJ_HgFL_V_6_MGcLACfZg="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-2",
+        "rank": 2,
+        "title": "阿普利亚暂获“圣诞喘息”！里沃拉与法拉利 F1 面谈生变搁浅，拒受“分权共治”令跃马选帅推迟至明年 1 月",
+        "tags": ["权威媒体", "后续进展", "阿普利亚"],
+        "team_focus": "阿普利亚 / 马西莫·里沃拉 / 法拉利 F1",
+        "summary": [
+          "连续数日刷屏的“法拉利强挖阿普利亚双冠 CEO 马西莫·里沃拉”事件昨日至今日迎来重大反转！据 GPFans、F1-Fansite 与意媒最新追踪披露，原定于上周末举行的里沃拉与法拉利主席约翰·埃尔坎面对面决断会谈并未如期落地，双方最终仅通过电话沟通，此前外界热传的“圣诞前闪电官宣”已彻底告吹。",
+          "导致谈判卡壳的核心病灶在于马拉内罗内部的权力架构：法拉利曾设想推行一套“双巨头架构”，让耐力赛项目主管安东内洛·科莱塔统筹赛事管理、由里沃拉出任 F1 领队；但不仅科莱塔本人倾向留守 WEC，习惯了在诺阿莱“我与技术总监眼神对视五秒就能拍板、不靠委员会扯皮”的里沃拉也强硬拒绝被分权稀释，坚持索要绝对的运营独立性。",
+          "随着 FIA 强制冬歇封厂期于 12 月 24 日正式开启，法拉利 CEO 兼临时领队贝内代托·维尼亚明确表态“我们不需要大牌名号，只需要懂得团队协作的领导力”，官方决定已推迟至 2027 年 1 月中旬，且传闻跃马已重新接触克里斯蒂安·霍纳等备选人——刚在 2026 年率阿普利亚包揽双冠的里沃拉至少在圣诞假期前暂时留在了 MotoGP 围场。"
+        ],
+        "quote": {
+          "speaker": "Benedetto Vigna（法拉利 CEO 兼临时 F1 领队，回应选帅僵局与权力要求）",
+          "en": "We don't need big names, we need leadership. And leadership skills, for me, are the product of two factors: what I call the willingness to improve and confident humility. A person must be confident in their own abilities, but also humble enough to understand that nobody knows everything and that you have to work as a team.",
+          "zh": "我们不需要所谓的大牌名号，我们需要的是领导力。对我而言，领导力由两个要素构成：持续精进的意愿，以及“自信的谦逊”。一个人必须对自身能力足够自信，但也要足够谦逊地明白没有人能无所不知，必须依靠团队协同作战。"
+        },
+        "video_hooks": [
+          {
+            "angle": "管理层博弈 / 反转追踪",
+            "title": "反转了！梅兰德里刚说“已拍板”，法拉利挖阿普利亚掌门就卡壳：五秒拍板的硬汉不愿去马拉内罗受气？",
+            "note": "对比三天前“即将官宣”与今天“面谈黄了+推迟到1月”，重点拆解里沃拉在阿普利亚的极简集权文化与法拉利官僚体系的天然冲突。"
+          },
+          {
+            "angle": "阿普利亚 2027 稳定性",
+            "title": "巴尼亚亚+贝泽基刚组好银河战舰，掌门人要是真走了怎么办？揭秘里沃拉对诺阿莱有多不可替代",
+            "note": "串联里沃拉刚卸任 MSMA 主席与 2027 阿普利亚争冠窗口，分析哪怕推迟到一月，阿普利亚仍需面对的“一月大考”。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "GPFans (谈判搁浅推迟至1月)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1YEpWqXvVcMmdQgFJKm1FZbjGJUVzJ4BgQh2km_AWwALVhFXqRz8twWZIzzZ2qv-MjNr1Dd-sDJ94PJl_qAOjIgqwNhe5v2piceczoWvi15e4hrtqBFLfsTPZkyQCC-ZdE15eIHtk5IPCfTx6sZCz2lLEXxIuB56PzKhYTGu7vCtFEF9Agx9n5I49SLd2x_mKbCD45opfU_gZcyXd0RFektyaEvD-mQ=="
+          },
+          {
+            "name": "F1-Fansite (分权分歧与霍纳传闻)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu6I3GggMJ4E_zcUEqk1N4NVfJgyTmyq-CLePKRje1ypeA8Ac8Pg41PEdQYmxbg-5ML5HAURxKjG7eyMkgQEZLfVDqVTV1Yq-5f1H8ouCD63pOE3FIjhYt2Xu5-rtFrzsh4jw4RQAwmvielnSXJpNTy2ApW8jm-W9m_ClgkDZngEU_ZCqbYSgh5_3yQuU="
+          },
+          {
+            "name": "MotorsportWeek (维尼亚选帅原声)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPNm-F5Y788698s9DO28G6J5DP5WQMvpHs9nL_zt6BYOOfrZxPFaL8qloyhjM2Q2c85NIxR29d3W5RDc4P4WvTb5CBUcK7VY6QVVlYbbpPVwWoZt3e0TnZ22HpPlLRlmyti7bMaCXxM_RaWjCM6RkLgxu22hC1FJvU2hXGN50dyzfERUWjWDSaE9heJ6fuQwdZ41EK18IX1A4tuI-l1A=="
+          },
+          {
+            "name": "Automoto.it (里沃拉决策风格)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoiUmZw3Ro96OteinwGuInUWeQrAbDZkvIY11AQ5Ptm3d9-CIFHIjDX2z1TyNdPlChqRA506seIfBB-pElqBkOzk9w8JW6wJ8SIhatWr_aS5gJbjeZEhoWPE-uv_BSHPUKns1QFLuH_0Jvnfjx4skFnC3yGJtU4XQoD1qWtUnEXwfLHAyh-ysmzFQqgv9g"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-3",
+        "rank": 3,
+        "title": "刚签约杜卡迪厂队就敢直戳痛点！劳尔·费尔南德斯斥 22 站赛程过长“极度疲惫”，揭秘场外 PR 窒息感",
+        "tags": ["权威媒体", "杜卡迪", "车手权益"],
+        "team_focus": "杜卡迪 Lenovo / 劳尔·费尔南德斯",
+        "summary": [
+          "就在刚被杜卡迪官宣重金签下、将在 2027 年搭档佩德罗·阿科斯塔接班十冠王马奎斯之际，26 岁的西班牙新贵劳尔·费尔南德斯（Raúl Fernández）在 Motorsport.com 刊发的深度报道中，接过前辈马奎斯的接力棒，从现役新生代视角对 MotoGP 现行超负荷赛程发出尖锐批评。",
+          "费尔南德斯回顾全年收官阶段时毫不掩饰倦意：“老实说现在我感觉超级累，这个赛季实在太长了。”他指出，在全季最后 11 个周末里竟塞进了多达 9 站大奖赛、叠加密集三连赛（triple-headers），令所有车手的体能与恢复窗口被严重挤压。",
+          "更耐人寻味的是，费尔南德斯明确点破真正压垮车手的并非骑车本身，而是日益膨胀的场外商业义务——尤其西班牙车手在主场比赛（如瓦伦西亚收官战）期间，面对铺天盖地的赞助商活动、媒体采访与车迷互动，形成了一种“始终紧绷在极限边缘”的怪异高压状态，他直言这正是目前 MotoGP 最危急的问题。"
+        ],
+        "quote": {
+          "speaker": "Raúl Fernández（2027 杜卡迪厂队新援，Motorsport.com 报道其谈赛程与 PR 压力）",
+          "en": "I think the season is too long. Now I am super tired... The problem is during the weekend, we have too much stress; too many things to do, and we are always a little bit on the limit. For me, this is the most critical thing right now in MotoGP. For that, I am quite tired.",
+          "zh": "我认为这个赛季实在太长了，现在我感觉超级疲惫……问题在于比赛周末期间我们的压力太大了；有太多事情要做，我们永远都处于紧绷的极限边缘。对我而言，这就是目前 MotoGP 最危急的问题。正因如此，我真的感到非常累。"
+        },
+        "video_hooks": [
+          {
+            "angle": "薪火相传 / 体制反思",
+            "title": "不仅马奎斯退役前在喊累，接班人劳尔·费尔南德斯也顶不住了！11 周跑 9 站到底有多折磨车手？",
+            "note": "将马奎斯“前十仅两三人全勤”与接班人费尔南德斯“11 周 9 站+场外 PR 榨干精力”串联，还原围场跨世代共同痛点。"
+          },
+          {
+            "angle": "豪门高压预告",
+            "title": "在卫星队都嫌 PR 太累，明年穿上传奇杜卡迪红衣后，费尔南德斯的商业日程只会翻倍！",
+            "note": "点出小车队与红军厂队商业曝光量的巨大差异，预判费尔南德斯 2027 年在聚光灯下的抗压考题。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Motorsport.com (费尔南德斯专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEPtaAIp0pS2b2qO3CXs9i_GfTktJq5Lx7Nos-6T3_eS5Kb76I5pN6LwupTu9U-0idi_Q51J4SUIKgXAAr_I7eXzKzoPBAoEYdmDheIXKziA_kUGp_J5Yi3pnmCCnDv5sEqUDe-_6vSduC0miVDR_02_224M-fzPAAW2OiF4WzFgDUq_I0y2N2-sFoY8nCC_GWZxutpe07gUku9SawcVpuyNDiKCGutpy-wrQPpfcehvZv9iiY_OKCbxOk3zJw9fClmPI="
+          },
+          {
+            "name": "Speedweek (车手负荷关注)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGilwAFy28h91AEuPOdHwI9lYdxEkeK3IndFb6TBntwi13KDUSeDYiA-mKS64KGgPzWbJkyeZv_UxsvJ10wJzebi6EShGhu-3RzK7sjBj-_F8rJXSz_pmtnUWg1DXOBZgBqSOLAcUPy36O-e9H6DJ_voF-UObbDWTByglyGc1hcAiNg4nUc3_2Lp7WDXNNWw=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "深度特写 · 雅马哈 / 本田",
+        "title": "夸塔拉罗“雅马哈叔叔”深情告别！The Race 与 Speedweek 揭秘首席技师古贝利尼临别手写长信",
+        "detail": "随着法比奥·夸塔拉罗正式告别雅马哈转投本田 HRC，The Race 资深记者 Valentin Khorounzhiy 与 Speedweek 同步推出长篇特写，复盘法国人与首席技师迭戈·古贝利尼（Diego Gubellini）自 2019 年起并肩出战 153 场、斩获 11 胜并夺得 2021 世界冠军的八年“叔侄级”羁绊。夸塔拉罗透露古贝利尼在告别周末专门给自己写了一封“极其感人的长信”，让他在周日清晨读完后倍感珍惜。",
+        "source_name": "The Race / Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPFQGKE1IQYG0pjk9wVxq6QaNEiDFADKoeK6PKaXUKGaPCtw1vKyHn9SeKPvA84bf2DKdUii33vESDQgDsZuTAGDFRs6ODP4AoDgvdX7ByF0-xn6en34V_459wG7AyRpAxbqEkJRol0I7UVRdKOGYveqoQxkbVjrhi4pD-NWvfwjkZruluNZf50kQryim3Z0mOROxa-Q=="
+      },
+      {
+        "category": "WSBK 跨界 · 杜卡迪 VR46",
+        "title": "WSBK 霸主布莱加备战 2027 MotoGP 处子季：笑称想追着马奎斯问“200 个问题”",
+        "detail": "即将在 2027 年代表 VR46 杜卡迪跨界升入 MotoGP 顶级组的现役 WSBK 统治级王者尼科洛·布莱加（Nicolò Bulega）在 Speedweek 最新访谈中坦言对转型充满敬畏，笑称如果能与刚退役的十冠王马克·马奎斯深聊，自己“想一口气问他 200 件事”，甚至恨不得花整整一个月向这位史上最强之一偷师。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSmtxBEM9e6JXm4XHW1FSJqIq5mVbOeV8x_aMtwCV49KIuXYLfmoXkT3xREUgrjn0EWZk7DViW2ETbzCNlq6qpHmPk_84yqrCutjfH5bJXlwD2fqD0_JynFIYCepzSjmyZBjcRpkJrHPG188j99OobuHcCVG92ezY8-4CYCwJrICuJvpYNX57vvQ=="
+      },
+      {
+        "category": "冬歇复健 · Pramac 雅马哈",
+        "title": "伤愈复出四轮两轮连轴练！Toprak 晒伊斯坦布尔赛道驾保时捷 911 GT3 RS 魔鬼特训",
+        "detail": "在经历十月印尼曼达利卡重摔肩部手术、提前结束 2026 处子季后，Speedweek 12 月 22 日报道土耳其天王 Toprak 拉兹加特利奥卢已投入高强度冬歇体能与反应特训，除常规摩托车与卡丁车训练外，近日更直接驾驶保时捷 911 GT3 RS 现身伊斯坦布尔公园赛道刷圈，全力为 2027 年 850cc+倍耐力大考找回巅峰手感。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1MJEyC7xuoYwfj5gkGrvrlM7Sin8lXwZ_pcfX7RVBexBkmLNggTu1MjVIp8P42HPUnUhNLvM4ohLntBdYJFI7bBsgZbUOFfFhj6WZK6447AgT0ZMjCsqKjWv56tl1h_-XWpBtOvUo5MHHUnN4H7gft4wVLXUQ2PW0auZG9I-vgFHFOz19PSgdRMf6hB8kGSvk92EoS1zeY64="
+      },
+      {
+        "category": "商业改革 · 后续进展",
+        "title": "MotoGP 副 CEO 埃斯佩莱塔再实锤“F1 式预算帽”：称其已是技术与商业双线核心工程",
+        "detail": "在自由媒体持续推进改革之际，MotoGP 副 CEO 卡洛斯·埃斯佩莱塔接受 The Race Business 独家专访时被问及是否正筹备预算帽，直接给出肯定答复“We most definitely are（我们绝对正在推进）”，并向金融时报/Crash.net 补充表示预算帽既是控制空气动力学与研发烧钱的技术刚需，也能全面抬升车队商业估值，目前正评估人员、差旅等具体纳入边界。",
+        "source_name": "The Race / Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhxChknDp73jtm1Plynw0SC2PV1VJqxVL7GkHmmXafN2Eknu0O0BW0h6iYYegL--qLMw-3Mene-oq_8x5FfGq3ltVaXncikdtnuaiS98Gw5w4hEKOXpfkf0dCERPG0zbHXMvRo__QMI6E0Uhs0WdOlgbXZEPhGQ7UymSekJPR0jWOChwNcYG4I-qZl"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "埃斯佩莱塔确认推进“F1 式预算帽”引爆 r/motogp：日系豪门烧钱复兴路要被封死？",
+        "heat": "爆",
+        "summary": "针对 The Race 披露的预算帽专访，Reddit 车迷阵营鲜明分化：支持派认为预算帽能效仿 F1 抬升车队估值并防止 KTM 式财务危机重演；反对派则质疑当前本田与雅马哈正靠高额研发预算追赶杜卡迪与阿普利亚，一刀切限费恐固化欧洲霸权。"
+      },
+      {
+        "topic": "杜卡迪重金签下劳尔·费尔南德斯后又闻“赛程疲惫论”：2027 红军新双星抗压能力受审视",
+        "heat": "热",
+        "summary": "社区一边复盘名记 Mat Oxley 曝光杜卡迪看重费尔南德斯纯粹速度与低内耗属性、重金从 Trackhouse 买断的逻辑，一边热议其抱怨“11 周 9 站与过量 PR 压垮车手”的采访，担心车手健康警报将持续发酵。"
+      },
+      {
+        "topic": "阿德莱德街道赛突发致命工伤+本地公园抗议声浪：澳洲站放弃菲利普岛再遭质疑",
+        "heat": "热",
+        "summary": "随着 12 月 22 日 East Terrace 工地悲剧导致圣诞全面停工，叠加 r/Adelaide 本地社区长期反对破坏公园绿地建赛道，海外车迷纷纷感叹放弃传奇赛道菲利普岛硬上街道赛不仅丧失纯粹竞速魅力，还面临高企的安全与工期风险。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "weekday": "周二",
     "heat_level": "中热",
