@@ -3,6 +3,190 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-24",
+    "weekday": "周四",
+    "heat_level": "高热",
+    "overview": "平安夜前夕围场压哨落子！随着 Trackhouse 阿普利亚于 12 月 23 日正式官宣签下新科 Moto2 世界冠军曼努埃尔·冈萨雷斯，2027 年 850cc 新时代的 22 席完整发车阵容彻底锁死，这位 18 号西班牙新星将接替转投杜卡迪厂队的劳尔·费尔南德斯、搭档巴斯蒂亚尼尼并沿用资深首席技师诺埃·埃雷拉；数据复盘端，Crash.net 重磅拆解 2026 争冠“周六定律”，揭露年度亚军贝泽基在周日正赛其实倒赢马奎斯 20 分，却因周六冲刺赛狂丢 60 分（冲刺胜场 2 比 10）痛失总冠军；日系豪门抢人秘辛同步浮出水面，豪尔赫·马丁经纪人阿尔伯特·瓦莱拉亲口证实本田 HRC 领队普伊格曾积极追逐马丁，但雅马哈以更快、更坚决的诚意赢下这场争夺战，并坦言 Iwata 的 850cc 工程需要如当年阿普利亚般的长期耐心。此外，Speedweek 深度剖析小马奎斯转战红牛 KTM 厂队的“十二年轮回”、保罗·西蒙切利盛赞马奎斯与亡子“骨子里是同一块料”并呼吁放下 2015 旧怨、阿德莱德工地圣诞期停工最新进展，以及 AGV 发布贝泽基 72 号签名版头盔同样看点十足。",
+    "top3": [
+      {
+        "id": "2026-12-24-1",
+        "rank": 1,
+        "title": "2027 MotoGP 22 席完整阵容正式锁死！Trackhouse 阿普利亚官宣签下新科 Moto2 冠军曼努埃尔·冈萨雷斯",
+        "tags": ["官方公告", "转会市场", "后续进展"],
+        "team_focus": "Trackhouse 阿普利亚 / 曼努埃尔·冈萨雷斯",
+        "summary": [
+          "在马奎斯退役触发杜卡迪天价挖角劳尔·费尔南德斯后，2027 赛季 MotoGP 顶级组最后一个悬念席位昨日（12 月 23 日）正式尘埃落定：Trackhouse Racing 官方宣布签下 2026 赛季 Moto2 世界冠军曼努埃尔·“马努”·冈萨雷斯（Manuel González），西班牙新星将身披标志性的 18 号战袍出战 850cc 新纪元。",
+          "官宣细节显示，冈萨雷斯将于明年搭档埃内亚·巴斯蒂亚尼尼出战 Trackhouse 阿普利亚 RS-GP27，并直接接手此前辅助费尔南德斯的资深首席技师诺埃·埃雷拉（Noé Herrera）原班工程团队；事实上他早在 2025 年阿拉贡站便曾受邀试驾 Trackhouse 的 RS-GP 并给车队留下深刻印象，定于 2027 年 1 月 29-30 日雪邦试车手试航（Shakedown）正式开启顶级组首秀。",
+          "面对爱将通过合同中的“MotoGP 优先解约条款”升组，现 Moto2 东家 Intact GP 老板尤尔根·林格（Jürgen Lingg）接受 Speedweek 独家采访时坦言失掉新科世界冠军令车队不得不推倒重来，但表示冈萨雷斯“100% 凭实力赢得了一切”，车队绝不会阻拦他的顶级组梦想；Trackhouse 创始人贾斯汀·马克斯亦称能在这场年底压哨大洗牌中迎来已熟悉自家赛车的 Moto2 世界冠军“实属幸运之至”。"
+        ],
+        "quote": {
+          "speaker": "Justin Marks（Trackhouse Racing 创始人兼 CEO，12 月 23 日官宣签下曼努埃尔·冈萨雷斯）",
+          "en": "We at Trackhouse are thrilled to bring Manu Gonzalez into the MotoGP team. While it required some late strategic shifting, the fact that we have a Moto2 World Champion, who has already been on Trackhouse machinery, ready to jump in, is quite the stroke of luck. There's a lot of changes not only for Trackhouse but for the entire MotoGP paddock in 2027 and we couldn't be more excited to dive in and continue our quest to be one of the great teams in this great sport.",
+          "zh": "Trackhouse 全体成员都为马努·冈萨雷斯加入我们的 MotoGP 车队感到无比振奋。尽管这经历了一番年底临门一脚的战略调整，但能够拥有一位此前已经驾驶过 Trackhouse 战车、随时准备跃升的 Moto2 世界冠军，确实是莫大的幸运。2027 年不仅对 Trackhouse，对整个 MotoGP 围场都将充满变革，我们迫不及待想要全力投入，继续朝着成为这项伟大运动顶级强队的目标迈进。"
+        },
+        "video_hooks": [
+          {
+            "angle": "大结局盘点 / 2027 巡礼",
+            "title": "最后一块拼图归位！Moto2 冠军冈萨雷斯压哨登陆阿普利亚卫星队，2027 MotoGP 22 人全阵容一次看清！",
+            "note": "借“最后 1 席官宣”契机，用多米诺骨牌时间线串起马奎斯退役→费尔南德斯去杜卡迪→冈萨雷斯顶替的连锁反应，顺带盘点 2027 五大厂队+卫星队终极名单。"
+          },
+          {
+            "angle": "逆袭剧本 / 黑马观察",
+            "title": "曾被多支厂队跳过，转头靠世界冠军直通诺阿莱！18 号新秀冈萨雷斯能成为下一个阿科斯塔或费尔明吗？",
+            "note": "挖掘他 2025 年已在阿拉贡试过 RS-GP、又继承劳尔·费尔南德斯原班技师组的隐藏优势，分析他 1 月 29 日雪邦首秀的看点。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "MotoGP.com (官方签约公告)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoYbgXUcWldzfbzaOiC2o3WoSXn39BNfh7G9TGAUtItJxjOBDD2wqSNe3fi0kZQBk5DstJtxJNwaGSYzxJX5Ab2_oCAt7RynJlJjkIYrbpkhuCK2oC3LBbLCzBsPnUNrXriLHIERs="
+          },
+          {
+            "name": "Motorsport.com (2027 阵容落位)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEPrvtx-7SSfyWyGxwT-QuyjxMUfIMDYVh6evB-fxqStQte8f778ftexXLzX73oJMUA7f16Aev10FYlRpgQrD6Om2kW0rSVsrG_Xm_RYdNKHXv6KPtGaBUpHqbRiaG4PP14iBLSA0hASBNhLAAa0RG11n167VjsbUsjK4BTG3FAXy8yxKFYDoBsZbNOn6reeiZ82eI34GYndSikEaFxbWU4JP6qE8ngCVNARtr7607IlU="
+          },
+          {
+            "name": "Speedweek (Intact GP 老板专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqUMIbuhH1vb-j3blCURZdgMEl-GvXeJrxUxrr-ahStu_T8YlZGko_ygf0fRfmw089Jfuk2b_3mDZ6mchrN1eaSeidnEq1j14h9_SF9B8tBQlfDsJbn5LndR5-07snCcHy0FHya_INsI7RltHmOBGR-cDrTDPsW24mtizws3W2nKJTynq8IZp-1xhS2S8iBKxyVzZDphSnDlXQ3A7q6pPKgKlMpHv0xDQy0i5neZZXlg26oLvlGGs="
+          },
+          {
+            "name": "Cycle News (贾斯汀·马克斯声明)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKjqNSFEXiH25grzpVO8wLVjm8wfA0HvntWebhbxapAbnhS_U5xBdPYbq_QxeaOxpNc8NCf11VPasmfiY3oLXYfa3PD_m1V--FLlJoRrzqcEeVwRGHoKWBOaNDGi6Hd_1sUR0PketMeDhyMb7sRskHZm57IJ0wkQ8j94Y15rFx7p6xSQI2Dewq2lSxiDJodweVOrY_3d1ZSKMC8-PuaEIKpPHLhs5x6Q=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-24-2",
+        "rank": 2,
+        "title": "周日正赛倒赢马奎斯 20 分，却在周六输掉 60 分！Crash.net 揭秘贝泽基 2026 痛失总冠军的“冲刺黑洞”",
+        "tags": ["权威媒体", "数据复盘", "阿普利亚"],
+        "team_focus": "阿普利亚 / 贝泽基 / 马奎斯",
+        "summary": [
+          "尽管阿普利亚在 2026 赛季历史性包揽制造商与车队双料世界冠军，马尔科·贝泽基也在车手总积分榜上以 40 分之差屈居亚军，不敌十冠王马克·马奎斯；但 Crash.net 资深记者 Peter McLaren 昨日（12 月 23 日）发布的一项深度积分拆解却颠覆了外界印象。",
+          "如果只统计决定传统大奖赛成色的“周日正赛（Grand Prix）”积分，贝泽基在全年 7 胜对 7 胜（且领奖台数 13 次力压马奎斯的 9 次）的硬碰硬中，实际上反超总冠军马奎斯整整 20 分，证明了阿普利亚 RS-GP 的长距离正赛速度丝毫不逊于杜卡迪。",
+          "真正击溃贝泽基冲冠梦的是一场彻底的“周六灾难”：在仅有半程距离的周六冲刺赛（Sprint）战线上，马奎斯横扫惊人的 10 场冲刺胜利，而贝泽基全年仅赢下 2 场，单在周六就净负高达 60 分——在 2027 年还将新增周五独立“冲刺排位赛”的背景下，如何补齐单圈排位与周六冲刺短板，已成为贝泽基与新队友巴尼亚亚明年的生死考题。"
+        ],
+        "quote": {
+          "speaker": "Peter McLaren（Crash.net 12 月 23 日《2026 争冠周日与周六数据深度拆解》）",
+          "en": "Marco Bezzecchi outscored Marc Marquez in Grand Prix races, but a 60-point Sprint deficit proved decisive in the combined championship standings... The Ducati rider won ten Sprints versus just two for Bezzecchi. However, Bezzecchi outscored Marquez by 20 points across the Grand Prix races.",
+          "zh": "马尔科·贝泽基在周日大奖赛正赛中的总得分实际上高于马克·马奎斯，但周六冲刺赛高达 60 分的巨大亏空在总积分榜上起到了决定性作用……这位杜卡迪车手赢下了 10 场冲刺赛，而贝泽基仅有 2 场。然而在周日正赛维度上，贝泽基比马奎斯多拿了 20 分。"
+        },
+        "video_hooks": [
+          {
+            "angle": "颠覆认知 / 数据拆解",
+            "title": "正赛明明比马奎斯多拿 20 分，贝泽基怎么还丢了总冠军？一张表看懂 2026 MotoGP 的“周六陷阱”！",
+            "note": "开篇甩出“周日+20 分、周六-60 分、总分-40 分”的戏剧算式，拆解马奎斯“周六收割+周日稳守”的现代冲刺赛时代冠军方程式。"
+          },
+          {
+            "angle": "2027 争冠预警",
+            "title": "2027 周五还要单设冲刺排位赛！阿普利亚如果不改掉“周六软脚虾”毛病，佩科和贝泽基联手也难赢？",
+            "note": "把 2026 周六 60 分鸿沟与 2027 周五增设 Sprint Qualifying 结合，指出诺阿莱双王牌明年必须从排位赛与冲刺起步抓起。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (周日vs周六积分拆解)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBdef7Ng_PvadlJBnggOI-k11GECkc-MElIPDsoHoIhQJ5N2xGYDkROYQmntwbs2k0BQNX3yZTqOGprsQBJtFqOUQ7fnslcyl5cO9s1mJEaWH2rMQUD-bsYeGFXT5XZ6cYi59YjPMWwupgMsGFERh6liK3satVictebYX2KkKzpQjYopiMCX_oyA3WthHeACa869hA5nUqM27aJF0rs8AomqV61SfQiorumYwm"
+          },
+          {
+            "name": "Corsedimoto (数据复盘延伸)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHueCLRJfeeetLzIB8LMf-LcHQ26TJpGzmfQmuGyRIdmaxUxH_oCwTZR4k0G_tdc0A_jUwxAD5dX_e40-RK1PPFRUV7HuAXJdLo5d6FIeEYjSuv5mzeX8kXsRQYrXSLBo8jYUQ9MngZ8g0OMI3idRzQC21mJP-WRm5Q1cg31vhN78KNpZD-rMe9fqjy9Cjta6ZN-mbO9zOqhMLKa3D2u6fdbuugNFvLpYDBiQ=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-24-3",
+        "rank": 3,
+        "title": "本田曾狂追豪尔赫·马丁！经纪人瓦莱拉首次揭秘转会内幕：我确实谈了普伊格，但雅马哈出手更快更坚决",
+        "tags": ["权威媒体", "转会秘辛", "雅马哈 / 本田"],
+        "team_focus": "雅马哈 / 本田 HRC / 豪尔赫·马丁",
+        "summary": [
+          "尽管法比奥·夸塔拉罗在 2027 年选择离开雅马哈南下本田，但雅马哈成功从阿普利亚挖来 2024 世界冠军豪尔赫·马丁（Jorge Martín）接棒同样震撼围场。马丁的资深经纪人阿尔伯特·瓦莱拉（Albert Valera）近日接受 GPOne 与《世界体育报》等媒体专访，首度公开了这场日系双雄抢人大战的幕后拉锯。",
+          "瓦莱拉明确证实，本田 HRC 此前同样极度渴望签下马丁：“本田确实想要他，事实上我也和阿尔贝托·普伊格谈过，他明确表达了想把豪尔赫带进 HRC 的浓厚兴趣。”但在最终竞价与项目游说阶段，雅马哈展现出的决断力彻底扭转了局势。",
+          "瓦莱拉透露，雅马哈高层的动作“更快也更有说服力”，释放出“非他不可”的强烈诚意信号；面对瓦伦西亚首测雅马哈 850cc 新车仍存差距的现实，瓦莱拉也借此前在阿普利亚的经历呼吁保持耐心，坦言这是一场需要共同熬过研发爬坡期的长期赌注。"
+        ],
+        "quote": {
+          "speaker": "Albert Valera（豪尔赫·马丁经纪人，接受 GPOne / 世界体育报专访披露雅马哈与本田抢人细节）",
+          "en": "Honda wanted him. In fact, I spoke with Puig, who had shown interest in incorporating him into HRC. But Yamaha was faster and more convincing, and that made the difference. I think it was an important signal for Jorge Martín of just how much Yamaha wanted to count on him.",
+          "zh": "本田当时确实想要他。事实上我和普伊格谈过，他对把豪尔赫招入 HRC 表现出了浓厚兴趣。但雅马哈的行动更迅速、也更有说服力，正是这一点起到了决定性作用。我认为这向豪尔赫·马丁传递了一个极其重要的信号：雅马哈到底有多渴望依靠他。"
+        },
+        "video_hooks": [
+          {
+            "angle": "转会幕后 / 豪门博弈",
+            "title": "原来本田也想抢豪尔赫·马丁！为什么最后他去了雅马哈、而夸塔拉罗去了本田？经纪人亲口揭秘选队真相",
+            "note": "对比两位世界冠军的互换轨迹，拆解本田“追马丁未果后重金拿下夸塔拉罗”与雅马哈“极速拍板诚意留心”的围场谈判哲学。"
+          },
+          {
+            "angle": "研发耐心考题",
+            "title": "当年阿普利亚也是从垫底磨出来的！马丁去雅马哈是重演逆袭剧本，还是又一次漫长煎熬？",
+            "note": "结合之前大 E“雅马哈研发文化”警告与今天瓦莱拉“需要如阿普利亚般的耐心”，深度剖析 2027 雅马哈复兴周期。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Motorsport.com (瓦莱拉专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh1X0Qk-tJwjWoUY9BJqgQTb1DDKtsgz_GLyKb9MywyXePTHP3tkSDddeD6HC8cWkZO7Yku_eQL7vKltZi1qpx4CXV2I2b0DhWZyt9AHHzfaHme0VsTcrCvQSJn5O4CSU6tEZ4md0botSoJ98dwGjR3EiqnkBkTswXFZfUuloXoCk1b79QNY9RPcs4jH7Fo1nJDBZTf3gp7vxXz6p7ylQtOKM="
+          },
+          {
+            "name": "Mundo Deportivo (普伊格追逐细节)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdsgFI6wniRynVBWCD2WoUkBDrj2zJo6MC6_WC5wrMMXDRkW-7FL1-7WKOtoYialHdiEzKivRbIKaCK1JRnVk8f8ltslUQBsOtn-fY8IA61BBxSmGBW5pXrMx8_kdGM6sy8gZtP_G5biPHB8vnjhRISIOG5-edJrTHKw4LLEzuAe3s95cMVC_6ddhjCK2i1Qm2k9T6Maek7Ox-rmnjJb0Mp9Q012LlaW3lLPMjQ21BrZ38yjq3d3_HMA8xy5VFwtPXu92UePtpgFvFVEhRz_2wm_KJ69C5LY-DJmyGK1ChrjEqU_j6xmrqGBagUwJKunMI9EuCZBV7G8U7wk_ewKfJ7f9i6nvQZDw6zbsBBKBp1ao8zmlPProKO0Cx2XhJGxN4d1dhtPVu32dTJAgHrOyGjbq1chHSzXH4mVoLG9eac3GvxDhWLcYNWqA_G1KV"
+          },
+          {
+            "name": "Motorcycles.news (850cc 长期主义分析)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsqAEmafX9xsdDzBUoh3iWYhLc9gTUEUiqI3ylB5vR-tlIuUwLfIDVlsZFLszHn1elWcgxHbpjYVYX0163P1h6kZZ7fomvhKJrPe61EpS2kME3UqcU4Q2OW8cuCa_MQjbzCzXBU8JwSVsXso5V4AJjVg40GxUUbmz6UPKqSH931HfI"
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "厂队剖析 · 红牛 KTM",
+        "title": "Speedweek 深度解析阿莱克斯·马奎斯加盟红牛 KTM：十二年轮回重逢，会是 850cc 时代的“绝配”吗？",
+        "detail": "Speedweek 记者 Thomas Kuttruf 12 月 23 日刊发专题，聚焦 2025 世界亚军阿莱克斯·马奎斯告别杜卡迪转投红牛 KTM 厂队（搭档迪吉安南托尼奥）迎战 2027 新规的战略前景。文章回溯小马奎斯早在 2013 年 Moto3 时期便正是在 KTM 拿下生涯首个分站领奖台与胜利，如今携更成熟的车速与比赛智慧重返奥地利橙军，但同时需克服 2026 末段遗留的颈部与呼吸旧伤并考验 RC16 新战车竞争力。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7ESD3DiXSRHSOxVPZfXo0D28l1-YQHQ8L2Jf_3DZf8Rw4Oxxh-yuhTfhLK1-_ebu-kv1HtfrvNn7DjeGy21uUo4nC_WYSVrR7CXHnWeayl2hoG7O-Suhb9Da0JJ1zK6Jtr4VxIkTQ4esyk_ZbHF9RvLn-CUrcwzNqnhf-dSyADaxM4s8hqYrfF3bMz9xqsGZVGfM4FMpMQhTiFKIjGlAOWQ=="
+      },
+      {
+        "category": "传奇情怀 · 围场热点",
+        "title": "保罗·西蒙切利金句刷屏：马克·马奎斯与亡子马可“骨子里是同一块料”，呼吁放下 2015 旧怨",
+        "detail": "马可·西蒙切利之父保罗·西蒙切利近日作客《A Tutto Gas》播客及接受《阿斯报》专访的言论获 Crash.net 与意媒广泛转发：他直言一直遗憾未能亲眼看到马奎斯与亡子在赛道同场肉搏，“他俩骨子里是同一块料（cut from the same cloth），从不畏惧也永不退缩”；同时他点名阿科斯塔身上有西蒙切利的影子、代表 MotoGP 未来，并劝诫车迷放下 2015 年陈年恩怨，纯粹致敬十冠王的运动成就。",
+        "source_name": "Crash.net / Moto.it",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYv512o_dBPXoehiPts-FVF03I9_Jt4vAyMvgMog_Wcq_jNUTJ0mX4yUrO6LLWiCbCirhfN6_TWngppvA_k9ZI-pKwu4PKI0OYRkeSNi2mTwNf6Er-GQxfsqBxunrozL6Vlii--1jnhiRJMeCI7nI_flnI5BBEPDyj-oXm9Poz_Xb3pEUprFMZzH7oL726"
+      },
+      {
+        "category": "赛历安全 · 后续进展",
+        "title": "阿德莱德赛道工地后续：南澳政府与总包商确认重型施工及砍树作业圣诞期全面冻结，节后再定复工时间",
+        "detail": "针对 12 月 22 日 East Terrace 工地致命事故，南澳交通部长乔·萨卡克斯（Joe Szakacs）及总承包商 McConnell Dowell 12 月 23 日进一步确认，整个圣诞假期期间所有重型工程与公园区砍树改造作业保持全面停摆，待 SafeWork SA 现场安全调查推进后，政府将于圣诞节后决定何时以及如何恢复施工。",
+        "source_name": "InDaily SA / Grande Prêmio",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyVpqjmJhWbHpyJlgogZPjLiVP90lzsDbzLjSlWzmVQHoEftg3rvRtx7if99tu52IfuPvgySr9kVSq1fOIgRM5zzx9wYuooPmkjuB8LhgyAemEr_QtIorVlJN1zf7aHeCq-l1MY4f3LVLbgjEwDg5W1cgBVQsfmYmJ5WPX51gu6dIq-HbvWB-WQo2nZGvPOktQMqrc7v9dbUeb1RlmNQg=="
+      },
+      {
+        "category": "装备周边 · 阿普利亚",
+        "title": "AGV 正式发布贝泽基 72 号“Signature Helmet”签名版顶级头盔，MotoGP 官网上线冬歇最佳对决特辑",
+        "detail": "意大利头盔大厂 AGV 于 12 月 23 日正式推出马尔科·贝泽基“Signature Helmet”签名版 Pista GP RR 顶级复刻头盔，融合其标志性 72 号与蝎子图腾，零售定价约 1500 欧元；同日 MotoGP 官网上线《Best of MotoGP's action: 2026 winter break edition》，集锦马奎斯、贝泽基与马丁下半季多场巅峰贴身厮杀。",
+        "source_name": "Speedweek / MotoGP.com",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3idHNv8Q4A_K4rLeQp_oUQc7fdPbY89DKjsKyaMFacqhCCmXZR7ejcrbHPhZkaUPepW5PAN_-YIdYSoiRWYezXEM-HCtm2m1eO-gGqgUwIzbCSo0yFSePd1bnqGylcI7zkSem-195mHyN7HsIMbkZoYL2HrPZrBTgWqKd"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "冈萨雷斯压哨拿下 Trackhouse 18 号席位：r/motogp 盘点 2027 终极 22 人发车格",
+        "heat": "爆",
+        "summary": "随着最后一个席位官宣落定，Reddit 车迷热议冈萨雷斯“先在部分转会传闻中被跳过、最终凭 Moto2 世界冠军硬实力抢下优质阿普利亚席位”的逆袭路线，并同步关注 Intact GP 空出的 Moto2 争冠车席花落谁家。"
+      },
+      {
+        "topic": "周日赢 20 分却在周六输 60 分：冲刺赛是否正在绑架 MotoGP 总冠军归属？",
+        "heat": "热",
+        "summary": "Crash.net 对比贝泽基与马奎斯的周六/周日分数割裂后，海外社区再次激辩冲刺赛权重——不少车迷指出 2027 年再加码周五独立“冲刺排位赛”后，周六发车爆发力将比传统长距离节奏更决定冠军归属。"
+      },
+      {
+        "topic": "保罗·西蒙切利“同一块料”专访引爆情怀：车迷追忆 58 号并呼吁平息 2015 陈年争议",
+        "heat": "热",
+        "summary": "老西蒙切利称马奎斯与亡子马可性格神似并呼吁尊重十冠王成就的发言在欧美车迷圈引发广泛共鸣，评论区涌现大量“如果当年没有 2011 悲剧，58 vs 93 的正面对决该有多燃”的动容讨论。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "weekday": "周三",
     "heat_level": "高热",
