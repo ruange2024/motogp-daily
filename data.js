@@ -3,6 +3,190 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-25",
+    "weekday": "周五",
+    "heat_level": "中热",
+    "overview": "圣诞节当日围场进入冬歇深度专访与时代复盘窗口：Crash.net 重点刊出 KTM 传奇试车手丹尼·佩德罗萨做客《Fast and Curious》播客的重磅剖析，揭秘前本田队友马克·马奎斯“周末起步直接飙至 100% 以上、摔坏 5 台车仍能周日夺冠”的极端反向打法，与自己“90% 稳步试探”的避伤哲学形成强烈对照；雅马哈新星端，Speedweek 于 12 月 24 日推出小椋蓝年终专访，这位阿森首胜终结日本 22 年顶级组冠军荒、年终高居第 5 的二年级生给 2026 赛季打出“接近满分 10 分”，正带着厂队野心奔赴岩田搭档豪尔赫·马丁；技术更迭层面，围绕 1000cc 时代谢幕与 2027 850cc 新纪元启幕，马丁在 Autosport 与意媒访谈中直言怀念穆杰罗极速高达 368.6 km/h 的“火箭时代”，而已在杜卡迪 850cc 原型车积累重度里程的新科 WSBK 冠军布莱加则在 Speedweek 12 月 24 日特稿中盛赞取消高度调节装置的新车“更直观、回归纯粹控车”。此外，Crash.net 评选 1000cc 时代最佳战车与胜场榜、2027 周末发车时刻表延后一小时并取消周日早间热身赛、17/22 席史上最狂换队潮复盘，以及马奎斯追忆“马克也这么干”顿悟榜样责任的圣诞特稿同样看点十足。",
+    "top3": [
+      {
+        "id": "2026-12-25-1",
+        "rank": 1,
+        "title": "佩德罗萨揭秘马奎斯“反逻辑”封神打法：周末起步直接飙 100%+ 摔坏 5 台车照样夺冠，与自己完全相反！",
+        "tags": ["权威媒体", "人物深度", "杜卡迪 / KTM"],
+        "team_focus": "马奎斯 / 丹尼·佩德罗萨 / 本田 & 杜卡迪",
+        "summary": [
+          "圣诞档期之际，Crash.net 重点聚焦前雷普索尔本田队友、现任 KTM 传奇试车手丹尼·佩德罗萨（Dani Pedrosa）做客《Fast and Curious》播客的深度访谈，从昔日并肩作战的近距离视角，拆解十冠王马克·马奎斯（Marc Márquez）之所以难以被任何人复制的赛道方法论。",
+          "佩德罗萨坦言，常规车手在分站周末都会遵循“从低到高、循序渐进”的安全法则：他自己习惯从 90% 节奏起步，先看清赛道位置再决定是否切入 100% 极限区，“因为我每次摔车几乎都会受伤，根本承受不起一个周末摔五次还能站上领奖台。”",
+          "然而马奎斯的周末哲学却完全“反向运转（opposite）”：他从第一节练习赛开始就直接推到 100% 甚至超限，哪怕连续毁掉五台赛车也要先把物理天花板砸出来，随后再一点点往回收、精准停在最理想的速度甜点区，并照样在周日正赛赢下冠军或登上领奖台——这种极高容错消耗的“试错天才”放眼围场独一无二。"
+        ],
+        "quote": {
+          "speaker": "Dani Pedrosa（前本田队友 / KTM 试车手，作客《Fast and Curious》播客对比马奎斯周末打法）",
+          "en": "Marc started from 100 per cent and, when he overdid it, he would take something away little-by-little until he reached the ideal point... Marc, on the other hand, did it: he destroyed five bikes and then on Sunday won the race or finished second or third. I did the opposite: I started from 90 per cent... because every time I crashed I got hurt.",
+          "zh": "马克从 100% 起步，一旦推过了头，他就一点一点往回收，直到精准退回最理想的极限点……他真能一个周末摔坏五台车，然后周日照样夺冠或拿下亚军季军。我正好相反：我从 90% 起步……因为我每次摔车都会受伤。"
+        },
+        "video_hooks": [
+          {
+            "angle": "天才对比 / 技术心理学",
+            "title": "为什么别人学不来马奎斯？佩德罗萨亲口揭秘：普通车手从 90% 往上加，他从 100%+ 摔完往回减！",
+            "note": "用“90% 递增 vs 100%+ 递减”的视觉坐标轴讲透两种顶级车手哲学，解释为什么强如佩德罗萨都直言“想都不敢想”。"
+          },
+          {
+            "angle": "时代对照 / 2026 摔车榜",
+            "title": "一个周末摔 5 台车周日照样赢？把佩德罗萨金句套进 2026 摔车榜，看懂后马奎斯时代谁敢这么拼！",
+            "note": "可顺势衔接本周早些时候的 2026 摔车统计（小马奎斯 24 摔、阿科斯塔 20 摔），探讨年轻一代谁最接近这种极限探底风格。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (佩德罗萨播客专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY57wH8-Msd3pyRSv1M99nh5IkznoQJStKM6l3IuHJjYy7dNy5jR_aA-Pop6IzPdaifmzNiTyrekOHap9ZTrxzIbTEqQvUGNqkENSDv2BRT9HIx7ncW12dEepVA6pmpkiRE87r2PLwFor-qE3WYiHWusgrYnN_nVW8E6V2rscmxxTPqfkKv8Pvz06iwYjP3-k15eTmZ7waQPU2"
+          },
+          {
+            "name": "Crash.net (马奎斯极限打法分析)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEPX93wD6tcWSYqiwA3tHWKb8xZzOvoAaVL-9UzWV22PUuGWPMtzIr0fhf2CiynSiTPyTf_cmTivB-fWmyOAyWklpkGD1lghgvPa7hcu7Np_Idh1zZXfAApiS_0A_k7vwp4cxo2qfO2h1gB_erZY1iPDnafcKZxv6mI9mtYSqvNkGbauCqE_3xTAWjIGJaNgWL6nwW1vYQHkQz"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-25-2",
+        "rank": 2,
+        "title": "小椋蓝给 2026 生涯打“接近满分 10 分”！阿森终结日本 22 年顶级组冠军荒后，携厂队光环奔赴雅马哈搭档马丁",
+        "tags": ["权威媒体", "车手专访", "雅马哈"],
+        "team_focus": "雅马哈厂队 / 小椋蓝 / 豪尔赫·马丁",
+        "summary": [
+          "Speedweek 于 12 月 24 日刊发日本天才小椋蓝（Ai Ogura）2026 赛季年终回顾专题。这位效力 Trackhouse 阿普利亚的二年级车手原定季前目标仅是“年终前八”，最终却狂揽多次领奖台与杆位，并克服赛季末期越野训练拇指伤病困扰，以年度第 5 的耀眼战绩收官，本人直言若打分“几乎可以给到 10 分满分”。",
+          "小椋蓝 2026 年最载入史册的高光出现在荷兰阿森站——他在顶级组正面厮杀中夺下个人 MotoGP 首胜（尽管比赛中曾误触后部高度调节装置按钮险些酿成惊魂），一举终结自 2004 年以来日本车手长达 22 年的顶级组大奖赛冠军荒；连同队友劳尔·费尔南德斯都曾公开提醒围场“小心小椋蓝与众不同的骑行方式”。",
+          "如今小椋蓝已正式跨入职业生涯新篇章：12 月瓦伦西亚测试完成雅马哈 850cc 战车首秀后，2027 年他将肩负“日本车手代表日本厂商厂队出战”的使命，与新科盟友豪尔赫·马丁联手肩负起带领岩田军团重返争冠行列的重任。"
+        ],
+        "quote": {
+          "speaker": "Ai Ogura（2027 雅马哈厂队新援，Speedweek 12 月 24 日报道其回顾 2026 突破赛季）",
+          "en": "If I had to rate the season, it would be almost a 10... My target this season was to finish top eight in the standings, and I finished fifth with a few podiums and victory and pole positions. So, I mean, nothing more. I'm happy, and on to the next season.",
+          "zh": "如果要给这个赛季打分，几乎是 10 分了……我本赛季原定目标是进入总积分榜前八，结果我拿到了第五名，还收获了几次领奖台、分站冠军以及杆位。真的别无所求了，我很满意，现在全力迈向下一个赛季。"
+        },
+        "video_hooks": [
+          {
+            "angle": "亚洲之光 / 逆袭叙事",
+            "title": "打破日本车手 22 年顶级组冠军荒！小椋蓝凭什么从“保八目标”一路杀到年度第五、空降雅马哈厂队？",
+            "note": "回溯阿森首胜+惊魂误触高度装置的细节，梳理这位低调日本天才两年内从卫星队新秀跃升厂队主力的崛起路线。"
+          },
+          {
+            "angle": "雅马哈双子星看点",
+            "title": "马丁+小椋蓝联手！2027 雅马哈 850cc 复兴大考，日本本土王牌能在岩田兑现冠军潜力吗？",
+            "note": "结合小椋蓝此前坦言“作为日本车手效力日本厂队意义重大”，对比豪尔赫·马丁的明星压阵，分析两人风格互补潜力。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek (小椋蓝 12 月 24 日回顾)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOOIdu-eEdLTh8Xc6XWkQynlqHUTSOaacrGNTfeM4N71pKa8XiYEbz5nkDQ0ujPDjIJsprSJpUaseqcam7A6ayLZ3xoiNk24Wn51A31DPhzAFOE2RezELnnWBFNSM67zQNf67nMG7OmJwBaO3BLS6VaNUyFLxr2jo-P0a_Ajc="
+          },
+          {
+            "name": "Crash.net (赛季突破与阿森首胜)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKMWrHlLXDtPkmCg3yfTWvQSAusiqtbDP5UweF5HQHPq1vjjsa_VstKu0zg76YVHM2w0KVXsNS4ieH8eNUJI5HvEKIsGmFw4SCbxns5AnWKmbrk7n1DCOzV59PkvrOZQiGh34QdStH0vupr5shzAvfCr6Skx5_RusxazKGvOSDdSWqhyiUfEhw6yWp4MeqtJM="
+          },
+          {
+            "name": "Crash.net (加盟雅马哈厂队原声)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4XgyrdweTHJan7C8uLk6slbph_qc0WL7235mkAmr0uR_TGL9KEgAU7TRrRaIrMaVoAu5ttMT3Jw35Nn69VOQ7dV7r3Ne2hgnAthmqEwe2Yu43eeSVDj32m4HR13-0x3r_7WgUwIHkMEXKyDrsc7qe-lUnJHqZe4OpTHalVr0oxOPJE4-juo-YwR6KEw019OAq_-_9mjae4v2K82rNeTx0in9RdGMmpQ=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-25-3",
+        "rank": 3,
+        "title": "1000cc 时代落幕告别！马丁坦言怀念 368.6 km/h“火箭时代”，新秀布莱加盛赞 850cc“更直观且回归纯粹控车”",
+        "tags": ["技术前瞻", "2027 新规", "阿普利亚 / 杜卡迪"],
+        "team_focus": "全围场 / 豪尔赫·马丁 / 尼科洛·布莱加 / 850cc 新规",
+        "summary": [
+          "随着跨越 2012 至 2026 年、长达十五载的 1000cc 引擎规则在瓦伦西亚正式落幕，Autosport、Crash.net 与 Speedweek 在圣诞周密集推出时代告别专题，盘点现役与新晋车手对于 2027 年缩缸至 850cc、禁用高度调节装置并削减空力的截然不同感受。",
+          "在 Autosport 与意媒整理的告别心声中，2024 世界冠军豪尔赫·马丁对即将封存的 1000cc“陆地火箭”流露明显不舍——从卡塔尔首战到穆杰罗创下 368.6 km/h 惊人极速纪录，马丁坦言未来换乘动力下调的 850cc 战车在纯粹暴力美学上难免让人有种“某种程度开倒车（going backwards）”的落差感。",
+          "然而，在 Speedweek 12 月 24 日刊发的新科 WSBK 冠军尼科洛·布莱加（Nicolò Bulega）深度评测中却给出了截然相反的乐观视角：作为 2026 年同时骑过 1000cc 替补战车与 850cc 杜卡迪原型车的少有车手，布莱加称赞剔除复杂车身高度调节系统后，850cc 新车“更传统、更符合骑行直觉（intuitive）”，能让车手真正把注意力放回纯粹控制摩托本身。"
+        ],
+        "quote": {
+          "speaker": "Nicolò Bulega & Jorge Martín（Speedweek 12 月 24 日与 Autosport 年终专题对比 850cc 与 1000cc 时代体验）",
+          "en": "The 850cc machines feel more conventional and intuitive to ride, allowing riders to focus on controlling the motorcycle without ride-height devices. (Bulega) / Dropping to less powerful machines feels like going backwards, I will deeply miss those 1000cc rockets. (Martín)",
+          "zh": "850cc 赛车骑起来更传统、也更符合直觉，拿掉车身高度调节装置后能让车手专注于控制赛车本身。（布莱加） / 降到马力更小的赛车总感觉像是在开倒车，我会非常怀念那代 1000cc 陆地火箭。（马丁）"
+        },
+        "video_hooks": [
+          {
+            "angle": "技术科普 / 时代告别",
+            "title": "再见了 368.6 km/h 的暴力怪兽！1000cc 时代落幕，车手们最想念的和最想扔掉的分别是什么？",
+            "note": "用“马丁的极速情怀 vs 布莱加的纯粹控车派”切入，直观对比 2012-2026 1000cc 巅峰速度与 2027 850cc 减负降噪设计。"
+          },
+          {
+            "angle": "新老代沟 / 适应红利",
+            "title": "为什么老冠军嫌 850cc 像倒车，WSBK 冠军布莱加却夸“直觉极佳”？揭秘 2027 规则隐藏受益者",
+            "note": "分析高度依赖空气动力学与起降装置的现役老将 vs 习惯自然机械抓地力的 WSBK/Moto2 升组新人明年谁适应更快。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek (布莱加 12 月 24 日 850cc 对比)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETRN7V3zdbHXkCxtwjoPhrdxZOqwailFUJGghEAA9LvyWnD1V2KweAKokcISfE3eO1ID00obgKT5KxYqStWJM8FDj7N2j98mTlIY9ieAdqNuGbxgeiT6IS16OBOAT9rb2pYhAbUoTZGJHup4Sl7OjlWZ5GDv4ZNaJ5"
+          },
+          {
+            "name": "Grande Prêmio (850cc 回归直觉控车)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0UN7gFzBjLuXOE0woSJJP_bsu_HfedMU9j4mgsA-Mz5UQaMzJTF75X0ZHG57O_fTtpZXKdo20gzG9NQMWQvn-7U8NGCPHg2awc6zqvmwbcpBOYhXxnOWdjGi4cjxNcdPipmBg5gzCGR4sluuZc79xE1oLp4IZKpdXMUXMC66f7uxnVVV-Z0FRuuR-bP3ju4fjc_K9MZ1zLNWlWMoFH4n-No3fUrpbpxk-YOE="
+          },
+          {
+            "name": "Autosport (告别 1000cc 火箭专题)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOK9QhLrEO_lLbKkUX7aJNcLoooMjfhpKwIOBXxWUYjnNayDXEAmA7Mh7mTXgFPlvr3SRcpMp7uqh3HTwODpFACgtHVqpa_IZ_fK3Mv5rSlH402LKrPNADmhxigFRaICjXjB0bxJanC5PJBgbkUaqKLf4AiH9vjBBPNsQLTeEqrBLnUAjgibKpK1HGYnqXFsGrXJR1hIuqaFaFRnPU6WSzploGW1o="
+          },
+          {
+            "name": "Corsedimoto (马丁谈 368.6 km/h 极速)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1ea58h8ZQFLwmHm5kN-QMvMTeCU20GeEOyZINIOAeYYuyOp3ReLaoo6i3ObIH2h6Vcqrc9BCycvFBBWNKM9pH-8IlK6T1wfKjpimVgv2ZwKFKCrhuAEClbMn0cm11UoA_wA4EfxXU532AS6P8uZhrx86BfAublhXUnLr6oqLQR5OwGBjr4ZpHQTYNwHeSXNrvMLGsffPOEfdb4YPn1OTlOEkaGsgZbA=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "时代榜单 · Crash.net / Autosport",
+        "title": "外媒评 1000cc 时代“最佳战车与胜场榜”：杜卡迪 Desmosedici 铸就统治巅峰，马奎斯 80 胜断档领跑",
+        "detail": "随着 2012-2026 千毫升纪元落幕，Crash.net 与 Autosport 同步推出时代大盘点：赛车方面，吉吉·达里尼亚主导空气动力学与高度调节革命的杜卡迪 Desmosedici GP 获评最具统治力战车（曾创泰国站包揽前八神迹），本田 RC213V 凭借前半程称霸紧随其后；车手 1000cc 时代大奖赛胜场榜方面，马克·马奎斯以 80 胜遥遥领先，巴尼亚亚（31 胜）、洛伦佐（30 胜）、夸塔拉罗（11 胜）与罗西/维尼亚莱斯（各 10 胜）位居前列。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9GMl8MqNOhMXoGhAwa0Rr_NDxObDWyLGfG0DfLNYbmhIOfkgCPJJYqByKNBYcvysBNyBJKPH-95NjroYa-wiHgQEQ9Sz0zKhzYxNH9Edkvgl3CM-_1swR91uItBzYHufl2lHJSz4zjqdKCYYvfXYTi5cRI-mm_m-zRaWO1H50WQfjaRhqK2_1ZnTrLp1fYA=="
+      },
+      {
+        "category": "赛制改革 · 2027 时刻表",
+        "title": "2027 周末发车时刻表全线延后一小时：取消周日早间热身赛，冲刺赛改 16:00、正赛改 15:00",
+        "detail": "The Race 与 MotoGP.com 梳理 2027 赛季全面重构的比赛周末标准时刻表：除周五新增 16:00 独立冲刺排位赛外，周六常规排位赛延后至 12:00、天梭冲刺赛改为下午 16:00 开跑；周日正式取消传统早间热身赛（Warm-up），仅保留正赛前 10 分钟出场热身圈窗口，Moto3（12:00）、Moto2（13:20）与 MotoGP 大奖赛正赛（15:00）全线顺延约一小时。",
+        "source_name": "The Race / MotoGP.com",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeUEoLi-HJGdiv5mFIEF6cz6wFe0Sk8KvsIYQMCThkDlbf20-C3ZaSH3x3UP2TbewjnG7b7w_U8RnIN30fwySsKbdqd281wAlx8bF-q2p37wiD77B1Bv2iUWZmtAOo9U77fao8QqWjjG23fUFCl9_OfgQjTT6QXqttoPXHCronzyTbTs4P9teWuJaHqfgTVR8EAw=="
+      },
+      {
+        "category": "转会奇观 · 格局剧变",
+        "title": "17/22 席大挪移！The Race 复盘 2027 转会窗创现代 MotoGP 史上最狂换队潮，仅 5 人留守原队",
+        "detail": "随着冈萨雷斯压哨锁定 Trackhouse 阿普利亚最后一席，The Race 复盘 2027 赛季“史诗级傻瓜季”最终账单：在 850cc 新规与马奎斯闪电退役的连锁引爆下，全围场 22 名正式车手中多达 17 人更换车队或品牌，仅剩巴斯蒂亚尼尼、贝泽基、迪吉安南托尼奥等寥寥数人留守原车库，发车格完成罕见的彻底洗牌。",
+        "source_name": "The Race",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeviGb9rvB1a92zcOLtrxlwiIJM36Bzbgaidw7V_QLAFMWueb7L4IFkxMcouBXmRlXfVIiVDmW1OJYlTsRytzXcbYNRTImpJqkJx-lU2rRGCzcIn44Ianuvqi8YCKd9ba5uPDAe0kreYwMURBOwRuGwCl2JYFt6HNXnisyqfdCKg=="
+      },
+      {
+        "category": "圣诞温情 · Speedweek",
+        "title": "马奎斯圣诞专题追忆“不戴头盔挪车”往事：小车迷一句“马克也这么干”让他顿悟榜样责任",
+        "detail": "Speedweek 于 12 月 24 日刊发马克·马奎斯圣诞回顾特稿：这位十冠王在夺冠庆典间隙回忆生涯早期在当地训练场未戴头盔短距离移动摩托车的插曲——当时一名小男孩目睹后立刻效仿，被父亲责备时竟回嘴称“Marc did it too（马克也这么干）”。马奎斯表示正是那句话让他彻底意识到偶像肩上的社会与安全表率分量。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsBQ8R1mHMpMMX1gqnH8q5a-YTXq6U3kBJo6KGv_QMY83VcFXwtGfdbSHMhV_5YOxxOE2MhvgGS1X8vPqQfv2Iwme3hDI94wkRdcAetvxQMnz0TvrYZTbXHmxm5nODxxZ8j6db8sXY4O29R9aZBFBQrKVB6x5jiQ=="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "佩德罗萨拆解马奎斯“摔 5 台车仍夺冠”打法引爆 r/motogp：天赋绝唱还是时代已变？",
+        "heat": "爆",
+        "summary": "随着佩德罗萨做客播客的对比言论登上社区热帖，车迷普遍感叹“周五试错摔烂 5 台车、周日照样夺冠”是只属于马奎斯的孤品天赋；也有网友指出在 2027 周五加码冲刺排位与倍耐力新胎体系下，这种高损耗打法恐再难被新生代复制。"
+      },
+      {
+        "topic": "2027 取消周日早间热身赛并延后正赛至 15:00：欧美与亚太车迷围绕观赛节奏激辩",
+        "heat": "热",
+        "summary": "针对 2027 新发车时刻表，欧洲车迷大多欢迎下午黄金时段开跑，但技术派担心取消周日 Warm-up 后，刚换装 850cc 新车与倍耐力轮胎的车队一旦遇上雨晴交替或赛道抓地力剧变将失去最后调校窗口，亚洲车迷则关注欧洲站熬夜时间再度顺延一小时。"
+      },
+      {
+        "topic": "告别 368.6 km/h 1000cc“火箭” vs 拥抱 850cc 纯粹超车：社区发起千毫升时代情怀盘点",
+        "heat": "热",
+        "summary": "结合马丁“怀念极限马力”与布莱加“看好 850cc 更直观”的两派观点，r/motogp 掀起 2012-2026 千毫升时代怀旧潮，车迷一边重温本田黄金岁月与杜卡迪空气动力学霸权，一边期待禁高度调节装置把真正贴身肉搏还给赛道。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "weekday": "周四",
     "heat_level": "高热",
