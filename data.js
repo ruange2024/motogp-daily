@@ -3,6 +3,190 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-27",
+    "weekday": "周日",
+    "heat_level": "中热",
+    "overview": "圣诞节后首个周日，围场继续处于冬歇深度访谈与 2027 格局推演期，核心焦点锁定三大阵营的重建考题与转会制度反思：阿普利亚技术总监法比亚诺·斯特拉基尼在 Speedweek 与 Crash.net 专访中首次披露“拯救佩科”工程蓝图，回忆 2019 年布尔诺自己曾临时代理巴尼亚亚首席技师的旧缘，并豪言将复制此前成功激活贝泽基与小椋蓝的心理及技术双线策略，“让佩科重新成为我们都熟知的那个佩科”；雅马哈阵营方面，测试车手兼顾问安德烈亚·多维齐奥索做客《04 Bar Riserva》播客对新科升组明星 Toprak 拉兹加特利奥卢发出尖锐预警，直言在现代 MotoGP“仅靠天赋和即兴救车是不够的”，历经 2026 处子季仅拿 18 分的挫折后，2027 换装 850cc 与倍耐力新胎将成为土耳其天王正名之战；制度层面，Corsedimoto 主编保罗·戈齐于 12 月 26 日就“杜卡迪天价买断劳尔·费尔南德斯案”发表重磅专栏，与名宿鲁本·夏斯共同呼吁效仿足球推行“季中转会窗与规范转会费体系”。此外，吉吉·达里尼亚揭秘“102 分逆转”背后零容错高压、Crash.net 评出 2026 年度十佳车手、MotorsportWeek 汇总 2027 850cc 新车发布时间表，以及意媒犀利评析阿德莱德取代菲利普岛的商业豪赌同样看点十足。",
+    "top3": [
+      {
+        "id": "2026-12-27-1",
+        "rank": 1,
+        "title": "阿普利亚技术总监亮出“拯救巴尼亚亚”蓝图！曾临时担任其首席技师，誓言复制贝泽基模式帮佩科重回巅峰",
+        "tags": ["权威媒体", "人物专访", "阿普利亚"],
+        "team_focus": "阿普利亚 / 佩科·巴尼亚亚 / 法比亚诺·斯特拉基尼",
+        "summary": [
+          "告别效力多年的杜卡迪（2026 年终仅列第 9、积 173 分）后，两届 MotoGP 世界冠军佩科·巴尼亚亚将在 2027 赛季转投阿普利亚厂队搭档马尔科·贝泽基，组成全意大利豪华阵容。圣诞档期 Crash.net 重点刊发阿普利亚技术总监法比亚诺·斯特拉基尼（Fabiano Sterlacchini）接受 Speedweek 的专访，首度拆解诺阿莱如何重启陷入自信低谷的佩科。",
+          "斯特拉基尼透露两人早有合作渊源：2019 年自己仍在杜卡迪任职期间，因佩科现任首席技师克里斯蒂安·加巴里尼突发私事缺席布尔诺赛后测试，正是斯特拉基尼临时顶上担任巴尼亚亚的首席技师兼测试技术主管，对他细腻的技术反馈风格知根知底。",
+          "面对佩科近两季承受的巨大舆论与成绩压力，斯特拉基尼指出阿普利亚已有连续成功“唤醒”车手的履历——先在 2025 年帮助低谷中的贝泽基重拾信心、再于 2026 年助小椋蓝跻身前五——2027 年车队将用同样清晰坦诚的沟通与计划隔离消极杂念，实施“第三项重塑任务：让佩科变回我们都熟知的那个佩科”。"
+        ],
+        "quote": {
+          "speaker": "Fabiano Sterlacchini（阿普利亚技术总监，Crash.net / Speedweek 专访谈重建巴尼亚亚信心计划）",
+          "en": "We need to achieve with Bagnaia what we achieved with Bezzecchi and Ogura... When the pressure to perform mounts, a thousand thoughts race through your mind; internally, everything happens much faster. You have to ensure that the negative thoughts don't consume you. So now we have a third task: to make Pecco the Pecco we all know again.",
+          "zh": "我们需要在巴尼亚亚身上实现我们在贝泽基和小椋蓝身上做到的事……当争胜压力不断累积时，脑海里会瞬间涌现上千个念头，一切在内心深处运转得更快。你必须防止消极想法吞噬自己。因此我们现在有了第三项任务：让佩科重新成为我们都熟知的那个佩科。"
+        },
+        "video_hooks": [
+          {
+            "angle": "救赎剧本 / 技师渊源",
+            "title": "离开杜卡迪就能重生吗？阿普利亚技术总监自曝早年曾代班做过佩科技师，已备好“贝泽基同款”心理重启方案！",
+            "note": "先用 2026 年仅积 173 分、总榜第 9 的惨淡落差铺垫巴尼亚亚的低谷，再切入斯特拉基尼 2019 年布尔诺代班旧缘，讲透诺阿莱“心理减压+车架匹配”的组合拳。"
+          },
+          {
+            "angle": "2027 内战悬念",
+            "title": "贝泽基刚凭 RS-GP 拿到年度亚军，新队友却是想“重置自我”的佩科：明年阿普利亚全意双雄谁做一号车手？",
+            "note": "对比斯特拉基尼口中“已救活的贝泽基”与“待重启的巴尼亚亚”，分析 2027 850cc 新规下诺阿莱车库内部的化学反应与一哥之争。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (斯特拉基尼专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUNQQjrJnsj8Kox2dlrIe2jcc7d4pE3spz6CMZnnN27u5d3DoSDbwcNhwkiVSobwoL646dmDwEG_5crk-cpSy6G17EpqsU7pu8GR9A46rlOt14ZBtFRnWMP1mU7C5nB3kT5hBAmyw239Hdu1weaE9HxZ26vX9CgG_gh2WyVweZupM3flNMOkhXuGZrwDKI7fdUn03eMCj6mt7_ziZc6xVZ6WKL_R-NP2-8-_j-EQ=="
+          },
+          {
+            "name": "Crash.net (2019 布尔诺旧缘细节)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGypJVxlwV1hRebKD4IWb0SbimUXP8-hIIwgxgKmUEWsWN2ff_ysiksqk9nxBhV3E-Lm1b0s_49BGuFvqV2afGuIm25kSA0_JF1lnlNMqWok3et1UbIlHQuAxSwdPtY7Y15zFmuey2Wm5E_TpXIFbHlb68FFxinWuSlL0SZF5AsWlYT6sMNfzDql4Z7CAxoxQzhCSaYGxuRwW79m-NaquBOA50djkK2BDB5u7N1"
+          },
+          {
+            "name": "Speedweek (阿普利亚心理方案原文)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLuEHMFkeC7gHJgLUywueULf0SF2V8jp4rheRspnHHx1vhI5xPjE4iqxTV02wKlc00qnX0HSGD8umtyzbqhpdeKZRb3G9m8R_q9EZw5TWkZuVm2wn6gnW3MPTGEzHw_bCSgRXN9ii_FdKL4WtC14EKIRTC4yj7vl46yVUYJxwX0ZspquyVkG4="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-27-2",
+        "rank": 2,
+        "title": "多维齐奥索警告 Toprak：“在 MotoGP，光靠天赋和即兴救车不够！”直指 WSBK 跨界残酷工程壁垒",
+        "tags": ["权威媒体", "跨界焦点", "雅马哈"],
+        "team_focus": "Pramac 雅马哈 / Toprak 拉兹加特利奥卢 / 多维齐奥索",
+        "summary": [
+          "针对三届 WSBK 世界冠军 Toprak 拉兹加特利奥卢（Toprak Razgatlıoğlu）在 2026 赛季 MotoGP 处子年受困赛车竞争力及印尼站肩部重伤、全年仅收获 18 分的艰难局面，Corsedimoto 于 12 月 25 日刊发深度剖析，重点引述了雅马哈测试车手兼性能顾问安德烈亚·多维齐奥索的清醒警示。",
+          "在个人《04 Bar Riserva》播客节目中与雅马哈技术总监马西莫·巴托利尼同台对话时，多维齐奥索毫不讳言地指出两个围场的本质鸿沟：“Toprak 拥有极其惊人的天赋，在超级摩托车锦标赛里，他总能和车队靠临场即兴发挥找到突破口——但在今天的 MotoGP，仅靠这些是不够的。”",
+          "多维齐奥索与技术分析共同强调，现代 MotoGP 早已演变为毫米级数据精度、电控逻辑与特定轮胎工作窗的严密工程博弈，Toprak 标志性的重刹滑胎“即兴美学”在米其林体系下屡屡受挫；好消息是，随着 2027 赛季 MotoGP 正式切换至 Toprak 熟稔的倍耐力轮胎并启用 850cc 新规，明年将是他洗牌重来的终极试金石。"
+        ],
+        "quote": {
+          "speaker": "Andrea Dovizioso（雅马哈 MotoGP 测试车手兼性能顾问，在《04 Bar Riserva》播客评价 Toprak）",
+          "en": "Toprak has enormous talent and in Superbike he could always find solutions by improvising with his team, but in today's MotoGP, that is not enough.",
+          "zh": "Toprak 拥有极其惊人的天赋，在 WSBK 赛场他总能和车队一起靠临场即兴发挥找到解决办法，但在如今的 MotoGP，光靠这些是远远不够的。"
+        },
+        "video_hooks": [
+          {
+            "angle": "跨界残酷真相 / 技术解析",
+            "title": "WSBK 天神下凡为何在 MotoGP 全年只拿 18 分？多维齐奥索一针见血揭秘 Toprak 的跨界水土不服！",
+            "note": "对比 Toprak 在 WSBK 靠神级重刹和临场救车称王 vs MotoGP 苛刻的米其林前轮极限与高度精密化工程流程。"
+          },
+          {
+            "angle": "2027 翻身悬念",
+            "title": "最熟悉的倍耐力轮胎明年就到货了！多维齐奥索警告之后，2027 850cc 时代 Toprak 能真正撕掉水货标签吗？",
+            "note": "结合前几日 Toprak 开保时捷 GT3 RS 复健训练，梳理“2026 交学费+受伤、2027 迎倍耐力+850cc 黄金窗口”的两阶段叙事。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Corsedimoto (12 月 25 日专题)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoP7_790TBne1xnnmDeOsqe2QY4QrThrAFbIe8qHuZNCCo0kwLKiNssg6LTcaBs6gzFhUf39vm9ldqW_jHiBoSvEr3gR0Yv6wSFyMHIQ4QrTjdVIRxWOLiAs3Y4g5OsmNzzEizek0KxT-eL2IF9oqyalgepBu2cuZNfZsY10Q8ylhBxpySGQjAKlk0abol0edaLhuHG2Nd-k9bx0-EZPL8wl4CYI1NhajVClPaJQ=="
+          },
+          {
+            "name": "Corsedimoto (04 Bar Riserva 播客对话)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiYK08jatw5tBInoBtJiZb-6gceDlAE8KBOd3SHqdPAjh1jEkxms_f6BXgWx1YiLVLu9dG8Ub4x3xjimopY68XgkHiTCsCdQYE-qyhOJyjzrvfsARI7GGYm7fQsqRboxQb2TQFgCZ_CQEuGim9Obm-4Ub_Jhg0ppBuWoagJVwZVGRQpEPDX72mBn9IOiVbCd-nlmkNsUoOGdRL-Xkg4NNG9aLtz3mJefhrshj2kQ=="
+          },
+          {
+            "name": "Crash.net (Toprak 转型警示)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2BYyQBCE34wLn_nDAA5F1Rg3QgTIqi0SQNpKDWnIjLPR075U4EwyT_aedF581RgtUli5_-CLdM6-phISsHAKszXX9lnoogre6iFvjUFJoz0jLb96mgz_Gr1eQTcX9h56dRgpetiWcDr4ktCqZebln9Ge-ZlPPHo5GYIIYkk-EAD5Ll9nm1d8kFrfnnIXYAOhmRn4h9jinbAnFFHfvLJAskOr8oA=="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-27-3",
+        "rank": 3,
+        "title": "“费尔南德斯买断案”掀 MotoGP 转会制度改革热议！意媒与名宿呼吁效仿足球开放“季中转会窗”",
+        "tags": ["行业评论", "转会市场", "后续进展"],
+        "team_focus": "杜卡迪 / Trackhouse / 自由媒体商业改革",
+        "summary": [
+          "杜卡迪为填补十冠王马奎斯退役空缺、支付数百万欧元违约金强行从 Trackhouse 买断劳尔·费尔南德斯的年底震荡仍在持续发酵。12 月 26 日，Corsedimoto 主编保罗·戈齐（Paolo Gozzi）刊发重磅评论《费尔南德斯案：为什么车手转会市场应该在季中开放》，将这一事件视为 MotoGP 商业化转型的关键分水岭。",
+          "专栏指出，传统 MotoGP 习惯在赛季开跑几站便悄然敲定下一年合约，导致年中以后缺乏规则化的流动性；若自由媒体希望像足球与 NBA 一样提升独立车队商业估值，并在赛车未上赛道时也持续制造话题热度，引入带规范转会窗与解约金机制的“季中转会窗”已具备现实讨论价值。",
+          "前名将鲁本·夏斯（Rubén Xaus）亦在近期延伸评论中借此开炮，批评当前围场一方面出现数百万欧元的厂队买断大单，另一方面却让费尔明·阿尔德格尔、小马奎斯等卫星队实力派长期拿着悬殊低薪，呼吁用更透明活跃的市场流动机制重塑车手身价。"
+        ],
+        "quote": {
+          "speaker": "Paolo Gozzi（Corsedimoto 主编，12 月 26 日评论《费尔南德斯案》与 MotoGP 新商业模式）",
+          "en": "If the aim of the new MotoGP is to increase the value of teams and turn the championship into a spectacle that generates interest even when the bikes are off the track, the Fernández case could be much more than a dramatic transfer story. It could be a preview of a new business model.",
+          "zh": "如果新 MotoGP 的目标是提升车队商业价值，并把锦标赛打造成即使赛车不在赛道上飞驰时也能持续吸引关注的商业大秀，那么“费尔南德斯案”就远不止是一桩戏剧性的转会故事——它很可能是全新商业模式的提前预演。"
+        },
+        "video_hooks": [
+          {
+            "angle": "体制脑洞 / 深度商业评论",
+            "title": "几百万欧违约金直接挖角！外媒呼吁 MotoGP 学英超 NBA 开“季中转会窗”，如果车手赛季中途就能换队会怎样？",
+            "note": "从杜卡迪买断费尔南德斯切入，畅想若真出现季中转会窗对卫星队造血卖人、厂队止损和观众关注度的颠覆性影响。"
+          },
+          {
+            "angle": "围场贫富差距",
+            "title": "厂队几百万买断抢人，卫星队年轻主力却拿微薄底薪？鲁本·夏斯痛批 MotoGP 车手市场畸形现状",
+            "note": "结合前几天 17/22 席史上最狂洗牌与预算帽推进消息，剖析自由媒体接盘后车手薪资与违约金制度的进化方向。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Corsedimoto (12 月 26 日季中转会专栏)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFD7VVP38Wz7TlE6gq7_iw8RMrTS4ljRCPLyS6oD2RNE2WjNGe-Lq6kR7C1cexH6TS56sv0xSd_mJpFF43NhewqRLFmMaup384Xi62SQl0cUu1Gv9u4P1YoYOqeTUpv7yfgoyuIW_MG-q-pADLSBWwoscda29XE1ZSEJyDYoHbvGi5axY-HmcYPRikzz1L-F1i6TfhspW0RQIKvwA3y90cV5ae5hWwAM0JC-L-Pg=="
+          },
+          {
+            "name": "Corsedimoto (商业模式预演解析)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELbEc3hp7T-NtoGsDP4QTl8_h57dkdEA7GddjQIv8RVRtDWO_mVIvgWHixQ1b-WnRcY-J3Ifo8TJJKxt5EPHVkz08Z1GEst8gOnP5slYY6x7FI1hhljpKzWO0t7ivkhS8i_FmZtXqOaqPF-vNBoykOwq_QaqgGaVCVeejOxa5DlO3NT4xfMzwLF2U-orB-Y0dIT53gaeeRNvFCC6qP6TdviQVWtNEuWYAJTY8fBw=="
+          },
+          {
+            "name": "Corsedimoto (鲁本·夏斯薪资落差评论)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRIxSnBnrkHjg1E_cT4zyYjKvo4_dQqxcPj8CnbdTBAKz2di3ixmwZsSaQx6GaubyJxoXzvQlcsRQVc1N_Ud2rnVbUU4ePEVSQ7bCXgYjuDrc2RK2lSeDaVsGCmCRpEY1oYSMyhZ2FFA5iGDHNRWgvMqjtp03ZRPlNvmCFSLZ4YofwPfZSLCvd7QSnt1JRUcdbkLCjlvdkYSbbj6VuI86wdEzxpP4NUJq-kU9IRAy_-n5-6NySmHMqCAphsT-ZDKhvkIc="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "冠军复盘 · 杜卡迪",
+        "title": "达里尼亚年终盘点“102 分大逆转”与 125 胜里程碑：我们深知在后半程绝不能犯任何错误",
+        "detail": "Speedweek 12 月 26 日档期聚焦杜卡迪赛车部门掌门吉吉·达里尼亚的年终回顾：在品牌百年庆典之际，达里尼亚将穆杰罗站后追回的“102 分”选为全年最难忘数字，指出面对阿普利亚的强势逼宫，杜卡迪下半季被迫每站瞄准 37 分满分且“不能有任何失误”，最终才得以将队史顶级组胜场推至 125 场，并成就连续 6 年制造商冠军与 5 连车手总冠军伟业。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0jMCyiMCY5AwyPi1RGVz51hUJzKlQpqWsUJX-yhZtFUnz9FkxqyQITeBPagDsiortKFYS9H6_5hZS2eGPy4EUgHsmPAgd5d5Zn7fWVQIrnjqKLhD5_LlhH9cDxFFb-HXX62aBbNBXy0RH3gbtjMaIrmWL6Jtw61MnFI5qhwYbbseqFWgany-JTxjQjBlDLtU="
+      },
+      {
+        "category": "权威榜单 · Crash.net",
+        "title": "Crash.net 评选 2026 年度十佳车手：佩德罗·阿科斯塔力压贝泽基居第二，夸塔拉罗第 9、巴尼亚亚落选",
+        "detail": "Crash.net 于 12 月 26 日前后发布年终《2026 MotoGP 年度十佳车手：谁惊艳了赛道、谁掉队了？》终极榜单，重点考量车手相对赛车竞争力的真实发挥：冠军马奎斯毫无悬念蝉联第 1，驾驭 KTM 拿到积分榜第 4 的阿科斯塔获评综合第 2，力压亚军贝泽基（第 3）；仅排积分榜第 14 的夸塔拉罗因榨干雅马哈末代直列四缸极限入选第 9，伤缺 4 站的小马奎斯居第 10，而年终第 9 名的巴尼亚亚则遗憾落选。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7E5p8B7TaZala9aqHeGSAsY0W-tebdMixn0Ik9u74wJP8D8B7LKt_Tern4eoLYXdk6WnPpU8zDd7kCkq2lRuk-hgsjM8Orm4xEGf-NXbtKCLkcsL72bp1cFxwkfzSly4jmH8vs0CpT3qFyTdTtUD5NnVGzd-zZQnTH7x4oqigPfkSnPocKh8213kD_ssnmtvSbEmiKQ5XYKPkHw=="
+      },
+      {
+        "category": "2027 节点 · 发布日历",
+        "title": "2027 850cc 新车发布会日历汇总：格雷西尼 1 月 17 日打响头炮，里约海滩 2 月 21 日迎全围场大秀",
+        "detail": "MotorsportWeek 于 12 月 26 日系统整理 2027 新纪元首批官宣揭幕行程：格雷西尼杜卡迪将于 1 月 17 日在威尼斯 Ca' Vendramin Calergi 宫率先亮相（12:00 CET），杜卡迪 Lenovo 厂队 1 月 18 日紧随其后在麦当娜迪坎皮利奥发布，阿普利亚厂队定档 2 月 10 日诺阿莱主场；2 月 21 日全围场还将集体亮相巴西里约热内卢博塔弗戈海滩的官方 Season Launch 盛典，雅马哈、KTM 与本田具体日程待定。",
+        "source_name": "MotorsportWeek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8f4GBqib0Lr4Xw_8fhm1Ir6ePa20M4G2RT8Ay4xVWUp5GC2mZvccKX54jpG6y5k1bVCiMLMwaEJ_3o_TJF0n3uG5LX9LyXyp625nIkZg8Bumzl7ZDD7JxAJPi7rvQ8MTlMOijwoBpwF0IzJ10Mn7K7LvwrBfvnPR_wp9YiaVoKuD786c6fVqryUTOVatzRJ7b3BC6Qe3sfA=="
+      },
+      {
+        "category": "赛历观察 · 意媒锐评",
+        "title": "Corsedimoto 锐评阿德莱德取代菲利普岛：“人们去菲利普岛只为看摩托，去阿德莱德还能干别的”",
+        "detail": "针对 2027 澳大利亚站放弃传奇赛道菲利普岛移师阿德莱德市区，意媒主编保罗·戈齐 12 月 25 日撰文《未来的代价》一针见血指出：“人们去菲利普岛就是为了看摩托车赛；而在阿德莱德，他们去那里还能做许多其他事情——这句看似微小的差异，恰恰道出了自由媒体试图把 MotoGP 引向 F1 式城市嘉年华的豪赌尺度。”",
+        "source_name": "Corsedimoto",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxP1orncH3xBkGT3wKtGvslsu9Ncr29cgEXrpCyceh6xa4TfvAVBBJPUAHcHK_vQxtVJx7tiniuHEM-xs0uOGMCSDJEmpp5ORuFBORA76dzEzFVymy4TgcVbehPIHnTi_UE878cvSXsyJfWBR3lyE52Q07waOfhxA62R71MERZAgRPIIj8nQLZKeeY0oX7DC3RxUOAhsWWaYEuzQ=="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "阿普利亚能否帮巴尼亚亚完成“贝泽基式重启”？2027 全意双雄车库化学反应引热议",
+        "heat": "爆",
+        "summary": "针对斯特拉基尼“让佩科变回我们熟知的佩科”专访，海外车迷在点赞诺阿莱工程氛围温和包容的同时，也对 2026 年仅拿 173 分、总榜跌至第 9 的佩科能否快速适应 RS-GP27 并与状态正盛的贝泽基和平共处展开热烈探讨。"
+      },
+      {
+        "topic": "多维齐奥索直言“光靠天赋在 MotoGP 不够”：车迷激辩 Toprak 2027 换用倍耐力能否翻盘",
+        "heat": "热",
+        "summary": "围绕多维齐奥索对 Toprak 处子季 18 分的冷静诊断，社区共识认为 2026 款雅马哈 M1 拖累与伤病固然是客观原因，但 WSBK 与 MotoGP 的工作方法论鸿沟同样真实存在；2027 换用倍耐力轮胎被普遍视为 Toprak 的最后也是最佳翻身窗口。"
+      },
+      {
+        "topic": "Crash.net 十大车手把阿科斯塔排在贝泽基之前 +“季中转会窗”脑洞引发两极争论",
+        "heat": "热",
+        "summary": "不少车迷支持把用非顶尖赛车拿第 4 的阿科斯塔评在贝泽基之前，认为他明年搭档费尔南德斯加盟杜卡迪极具统治相；同时对于意媒借费尔南德斯买断案提出的“足球式季中转会窗”，多数老车迷担忧半年一换队会破坏技师组磨合与车队忠诚度。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "weekday": "周五",
     "heat_level": "中热",
