@@ -3,6 +3,194 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-28",
+    "weekday": "周一",
+    "heat_level": "高热",
+    "overview": "2026 年最后一周开启，围场突发场外风波与赛制变革双线升温：本田 2027 新晋厂队车手迪奥戈·莫雷拉（Diogo Moreira）被西班牙加泰罗尼亚媒体披露平安夜在莱里达涉酒后驾车连撞约六辆停放汽车，呼吸测试酒精浓度超标（0.25-0.40 mg/l）被罚款 500 欧元并扣 4 分；莫雷拉已在社媒公开致歉称“没有任何借口”，本田 HRC 正介入核查事件细节，r/motogp 迅速将其与 2022 年巴尼亚亚伊维萨事件作比。赛道赛制层面，以 24 摔登顶本季摔车榜、明年转投红牛 KTM 厂队的阿莱克斯·马奎斯发声呼吁将冲刺赛“至少砍半，最好仿效 F1 缩减至每年约 6 场”，呼应高强度赛历下的车手保护诉求；退役十冠王马克·马奎斯则在 Speedweek 专访中坦言一月起仍将“像没退役一样”照常参加冬训，只为在休赛期陪练弟弟阿莱克斯与新秀基莱斯，并明确表示未来虽可能考虑担任车队老板但“绝不当 MotoGP 总裁”。此外，MotoGP 副 CEO 埃斯佩莱塔证实全部车队原则同意最快 2028 合约周期推行足球式转会窗、杜卡迪数据部门称 2027 阿德莱德零实测仿真为“噩梦”、雅马哈深挖马丁与小椋蓝的阿普利亚数据经验，以及 Toprak 肩伤术后冬季复健动态同样值得追踪。",
+    "top3": [
+      {
+        "id": "2026-12-28-1",
+        "rank": 1,
+        "title": "本田厂队新星莫雷拉平安夜涉酒驾连撞多车！公开致歉“没有任何借口”，HRC 已介入核查纪律",
+        "tags": ["突发事件", "本田", "社区热议"],
+        "team_focus": "本田 HRC / 迪奥戈·莫雷拉",
+        "summary": [
+          "据加泰罗尼亚当地媒体《Segre》率先披露并获 Crash.net、The Race 与 Motorsport.com 等主流媒体跟进证实，刚夺得 2026 MotoGP 年度最佳新秀、并获提拔将在 2027 赛季搭档法比奥·夸塔拉罗出战本田 HRC 厂队的 22 岁巴西车手迪奥戈·莫雷拉（Diogo Moreira），于 12 月 24 日平安夜约 21:00 在西班牙莱里达（Lleida）Rambla d'Aragó 路段驾驶汽车失控，接连撞上约六辆停放路边的车辆。",
+          "当地市政警察（Guàrdia Urbana）与消防救援到场后确认无人受伤，但多台车辆受损；莫雷拉现场接受呼气酒精检测结果介于 0.25 mg/l 至 0.40 mg/l 之间——按西班牙交通法归属行政违法而非刑事重罪，被处以 500 欧元罚款并扣除驾照 4 分。",
+          "莫雷拉随后通过 Instagram Story 发布长文声明致歉，坦言当天与朋友聚餐后驾车前往父母住所途中酿祸，强调“没有任何借口或开脱”；鉴于日本厂商对酒驾行为向来持零容忍企业态度，本田 HRC 已表态正全面收集核实事实细节，再评估是否采取内部纪律处分。"
+        ],
+        "quote": {
+          "speaker": "Diogo Moreira（2027 本田 HRC 厂队车手，就平安夜莱里达撞车事件发布公开致歉声明）",
+          "en": "I am fully aware of what happened, the mistake I made and the responsibility that comes with it. There are no excuses or justifications. I have learned from this situation and, above all, I realise that things could have had much worse consequences... I take full responsibility for my actions, and I am determined to make sure something like this never happens again.",
+          "zh": "我完全清楚发生了什么、自己犯下的错误以及随之而来的责任。这没有任何借口或辩解的余地。我已从这次教训中深刻反省，更重要的是，我意识到这件事本可能造成远比现在严重得多的后果……我愿为自己的行为承担全部责任，并下定决心绝不再让类似事情重演。"
+        },
+        "video_hooks": [
+          {
+            "angle": "突发热点 / 危机公关",
+            "title": "刚升进本田厂队就闯大祸！最佳新秀莫雷拉平安夜酒精超标连撞 6 台车，日本厂队会零容忍重罚吗？",
+            "note": "梳理 12 月 24 日莱里达事故时间线与西班牙行政处罚标准（0.25-0.40 mg/l、500 欧+扣 4 分），分析他刚拿到 HRC 厂队席位却踩中红线的公关风险。"
+          },
+          {
+            "angle": "历史对照 / 社区视角",
+            "title": "从 2022 巴尼亚亚伊维萨酒驾撞沟到 2026 莫雷拉撞 6 车：回顾 MotoGP 顶级车手场外酒驾风波如何收场！",
+            "note": "顺应 r/motogp 热议焦点，对比当年杜卡迪冷处理佩科事件与当下本田 HRC 的企业文化差异，探讨年轻车手的职业自律。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (莫雷拉撞车与致歉)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGupsoPVoC_hRqPSIFwbbp0hb0-npdjec4O6Eo0ojBcvtPK2i0aO2rkL0y2ESDPqk-Dr8zbQ4PZk28Kug0CSSCdLSB5mBlR5I7qEk6jTC9dwQCgvkBbsH0Ntzno2agOasy8QqGq-W6bpjW8Wt1G23v2QVipULlTXHPF71c30BvsV5ZaoQbZOLZ-1pIq4YCzjRdQyFFf-3pN2gyMYx2Fzf-JwH0="
+          },
+          {
+            "name": "The Race (本田内部评估追踪)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGQrVXimb_R_bBGF5iNwvBwRx_WeL2hNhUxcyDLdofzauYYNzj2TNAGLy0l1Ix2ZpS8BLb5ZowpPhA4DkhtxaQid0G9br9TqKiPmKEq37I5olhyf1TXdFiQD2iDHbEPV9Owxk3aDjm5UYyLgvFF0_M9SethadLmeJ5gaK-rFRrHW7qgJz40l0lgDMnz8u-uLY="
+          },
+          {
+            "name": "Motorsport.com (声明全文详情)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2ik1a-zqqvVV2347UP36OjG-FVkonVwKGzVILHEty0fFG69qmHRyY_rB5BYH_cLLTjEpKvCp5689Y9604mSYkj17MkkFjcKu9TW_w-lb5OPz4lUHYxgyatnqUKwKB0T3NuU28lQQuCvKo2_V0L8XuvR4yduZ7OxjBnyicK1Gh8inZDjuPbG25-X70bGL8Q_AvjPyvWoeFklAE2iuR4FPrHQ=="
+          },
+          {
+            "name": "Speedweek (莱里达事故报道)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZHPiqestiQ2SUoKHHOv6bIsc1rM1S-l9H66AlyzfIUEwfO0ah_o5bWvIHFYE7j3HfUSdWslASy3QJiF16IjTkStX6aqW_SCzmuhOvzE0kioBlud2HG7P3-3lkPfkWzGiaZwBZ3zdiUrCME1Kt2BEVKFFQ41dkBoPCaFwjVnZN_qUG"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-2",
+        "rank": 2,
+        "title": "阿莱克斯·马奎斯炮轰冲刺赛负荷过大：呼吁“至少砍半”，最好仿效 F1 缩减至每季约 6 场！",
+        "tags": ["权威媒体", "赛制争议", "后续进展"],
+        "team_focus": "红牛 KTM / 阿莱克斯·马奎斯",
+        "summary": [
+          "在兄长马克·马奎斯临别发出“必须爱惜车手”、2027 新科杜卡迪厂队队友劳尔·费尔南德斯抱怨“11 周跑 9 站令人极度疲惫”之后，2026 赛季即便伤缺 4 站仍以 24 次摔车位列全围场榜首、即将转战红牛 KTM 厂队的阿莱克斯·马奎斯（Álex Márquez），也在年底专访中将矛头直指周六冲刺赛的高危常态化。",
+          "阿莱克斯指出，在 22 站密集赛历下每周末双赛拉满极限，正对现役车手尤其是佩德罗·阿科斯塔等年轻明星造成剧烈的身心透支与伤病飙升风险，呼吁赛事管理层必须尽快给周末赛程降压。",
+          "对比 F1 仅在部分精选分站举办冲刺赛的做法，阿莱克斯明确提出改革标尺：将目前每站必跑的 MotoGP 冲刺赛数量“至少砍半”，理想状态是压缩到“全年大约 6 场，大致和 F1 一样”——这一直白诉求与 2027 周五还要新增 15 分钟独立“冲刺排位赛”的官方新规形成尖锐对撞。"
+        ],
+        "quote": {
+          "speaker": "Álex Márquez（2027 红牛 KTM 厂队车手，Speedweek 12 月专访谈 MotoGP 冲刺赛改革）",
+          "en": "Cut it in half, at the very least. Ideally, there'd be about six, roughly like in Formula 1.",
+          "zh": "至少把冲刺赛数量砍掉一半。最理想的情况是全年保留大约六场，大致像 F1 那样。"
+        },
+        "video_hooks": [
+          {
+            "angle": "赛制激辩 / 车手维权",
+            "title": "自己一年摔 24 次后实在受不了了！小马奎斯喊话 MotoGP 学 F1：冲刺赛至少砍半，一年跑 6 场就够！",
+            "note": "结合他 2026 缺阵 4 站仍居摔车榜第一的惨烈数据，对比 MotoGP 全年 22 场冲刺 vs F1 精选 6 场冲刺的商业与健康博弈。"
+          },
+          {
+            "angle": "2027 反向加码矛盾",
+            "title": "车手在喊把冲刺赛砍半，自由媒体却在 2027 周五再加一场“冲刺排位赛”！谁能赢下这场赛程拉锯战？",
+            "note": "把马奎斯兄弟、费尔南德斯的集体吐槽与 2027 周五 16:00 Sprint Qualifying 新规摆在一起，讲透资本商业化与车手寿命的结构性冲突。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek (阿莱克斯·马奎斯呼吁缩减冲刺赛)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqR1nVvciSQI-hO-P6-kSzvW1K3Hb_djmSHNLXMCpO8VdITvJD05yQzWm1B_rW8XYbkusmb1aEcTpADpGDNiqC7nlSF-oIpCT1G8A_WJktW2FN77lmJ2OXyOwr73ZUWDEjaDfWz80Yhzw0J666K0RVn0S6zWSnqy70mbLPaBvfYLbwLTHwySwfsqzdK8xpo0noYX_XYQ=="
+          },
+          {
+            "name": "Crash.net (赛历压力与车手消耗)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK70MmwzwWmKQAaS0Dy2WtGO7t2ws52OylHY53WKNwwiqYAQ6KS4C3wSkwHe9iI7Efn27INpCI8FItGNYbGpBLNeaDeqCssE0bqaTy42oMbwfXKManSJI08KidGwLJuFFPRT7kZYLfCCRbyJvHZOWrdkdKYeBFrX5TAg6hCOakYbSWLckUeRB6HS2TCDrJNl5JQ_869oVd"
+          },
+          {
+            "name": "Sportrik (F1 6 场冲刺模式对比)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUX9EkM5_mfeCEQyoaEut0BwcApLeH9Be16pTxvojWsSZZngL3yAQpaIRhNerfiGZ-i0UNCI2etwBv7kmNv5wyFOl98FP6XMNN9qAXFsu9aY2Kyd1c9YtzTb5o6YIQ2Pepasyc-UWYcLtanvWhQn0NO5eSULoLrcCkjDLUwwW1YGL4aNasw-NH40-T_Lg="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-3",
+        "rank": 3,
+        "title": "马奎斯自曝“一月按未退役节奏照常冬训”只为陪练弟弟！谈未来围场角色：可能当车队老板，“绝不当 MotoGP 总裁”",
+        "tags": ["权威媒体", "人物深度", "车手生态"],
+        "team_focus": "马克·马奎斯 / 阿莱克斯·马奎斯 / Vertical",
+        "summary": [
+          "在 2026 年瓦伦西亚收官战加冕八冠（十个总冠军）并正式挥别赛场后，马克·马奎斯（Marc Márquez）近日接受 Speedweek 与 GPBlog 等媒体年末深度专访，揭秘了自己退役后的首个一月备战计划与未来围场去向。",
+          "马奎斯表示，虽然个人身体已需要退出顶级组的极限搏命，但因弟弟阿莱克斯·马奎斯仍留在围场并将于 2027 年代表红牛 KTM 厂队出战，自己一月仍会“像自己还要参加比赛一样”保持常规季前体能、骑行车与健身房训练；在赛道骑行上他会刻意放慢 1 至 1.5 秒、以爱好者心态担任阿莱克斯以及旗下年轻门徒马克西莫·基莱斯（Máximo Quiles）的专属陪练搭档。",
+          "被问及未来是否会以车队老板、MotoGP 董事总经理、车手协会主席或赛事干事主管身份重返围场时，马奎斯先幽默打趣称要选“赚钱最多的那个”，随后严肃坦言“车队老板”是唯一日后最有可能考虑的角色（但绝非近期目标），并对 MotoGP 董事总经理一职干脆回绝：“永远不会（Never）。”"
+        ],
+        "quote": {
+          "speaker": "Marc Márquez（十冠王，Speedweek / GPBlog 专访谈退役后一月冬训安排）",
+          "en": "In January, if my brother allows me, I'd like to follow a normal pre-season training routine as if I were going to compete, even though I'm not. We've always done it this way, together with Alex...",
+          "zh": "一月份只要我弟弟不嫌弃，我还是想按照正常的季前备战节奏去训练，就像我自己也要上场参赛一样——尽管我已经退了。我们一直都是这样过来的，和阿莱克斯一起……"
+        },
+        "video_hooks": [
+          {
+            "angle": "兄弟情深 / 退役日常",
+            "title": "退役了但一月还要跟现役一样练？马奎斯只为给弟弟和门徒当陪练，慢 1.5 秒骑车也是顶级陪跑天花板！",
+            "note": "围绕“慢 1-1.5 秒的业余陪练”和 Vertical 经纪团队布局，展示 93 号从车手退居幕后护航弟弟冲冠与培育基莱斯的全新身份。"
+          },
+          {
+            "angle": "围场畅想 / 93 号车队",
+            "title": "直言“绝不当 MotoGP 总裁”！马奎斯亲口松口未来最可能当车队老板，93 号厂队/卫星队何时会诞生？",
+            "note": "结合之前 VR46 车队模式与小西蒙切利出售车队形成对照，畅想若未来围场真出现“MM93 Racing”车队会掀起怎样的商业风暴。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek (马奎斯一月冬训与门徒陪练)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnBqtcqJZ_p-te5E0GsPzbLIvt598oYk9DDygHF9V5L-2NHGvKurCCXOrYtx2OBul5xe-yYvaDCKwYi6p1aFzQJesj-yJ6JskTcGercQ9q3Qhlkq_1q0GpiNeYX5L-kpkI9qK_n_6yvk_lMkUCKAe8DTcG_QUtdqAKCPeOR8rLQbjtde7L6VCKGg=="
+          },
+          {
+            "name": "Speedweek (车队老板与总裁角色问答)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3ipOKJ4d09bO1S2VpfcKOpYbtLihRqy_d-tok7Tb8LvFD3c1yC8Xp5StPI-99djxA7NWK-0WXO9ifVJBhozXipI_XLt1Dh9gslO0WWtxoMFOxwTy0zhbFH7QRHeLhq-6yvcZYCBtOp6mEc8Lp9w13FOVPnhrfJibkqvdo8EehiPodnw=="
+          },
+          {
+            "name": "GPBlog (全力支持阿莱克斯冲战 KTM)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqPES6xUXPEDNLRSSNRbU-pQd7QaL2xA_HB3un3r3cZx-GNbABJRAtf87q2e-eYGAojlALByT8DvZE9GopKdSfxhUQETYkQHzymBHAv_uFBAudl-4NW5F25nHIQ2XqqZoL_sa96IgL1AGIyapVKLX-hwKaQy7NXGbjphgmiswKWEAyNQ2B-h5nqw=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "制度变革 · 后续进展",
+        "title": "MotoGP 副 CEO 埃斯佩莱塔证实：全体车队已原则同意最快于 2028 合约周期推行“足球式转会窗”",
+        "detail": "紧随昨日意媒就费尔南德斯买断案呼吁引入转会窗后，GPBlog 与 Motorcycles.news 最新披露 MotoGP 副 CEO 卡洛斯·埃斯佩莱塔表态：面对 2027 赛季前创纪录的 18 笔席位变动（全围场仅 4 人留在原队），全体车队已原则上同意最早自 2028 合约周期起设立类似足球的规范转会窗口，以遏制赛季刚起步便漫天飞舞的挖角传闻，目前法务与处罚细则仍在推进。",
+        "source_name": "GPBlog / Motorcycles.news",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQBTajTa9buhezaRpFge6eMNQwPYMHx9t-4638ps3YgUHuzD7adyDOt8GN3tSfbPn5q20qId8gq75oYy_3xUqoLTwmoq0ScMV5oFZiBuhRhxXVqFaHtWVXurKlkosJbxMyAxX18Bwn0psR7JlZGngZHtoTKY7IoN0q1m1ihH4ldRayA7yhrSa7klGJDw=="
+      },
+      {
+        "category": "技术仿真 · 杜卡迪",
+        "title": "2027 阿德莱德街道赛成杜卡迪仿真部门“噩梦”！900 米直道极速模拟达 343 km/h、单圈约 1 分 26 秒",
+        "detail": "Grande Prêmio 与 Motorcycles.news 披露杜卡迪 Corse 数据分析部门正提前为 2027 年新增的阿德莱德街道赛（4.13 公里、15 个弯角）及回归的布宜诺斯艾利斯站建立仿真模型。计算机初步测算 850cc 原型车在 Dequetteville Terrace 约 900 米直道极速仍可达约 343 km/h、单圈约 1:26；但由于同期叠加 850cc、新空力与倍耐力轮胎且无任何一圈真实路面数据，工程师直呼推演变速箱齿比与颠簸抓地力堪称“噩梦”。",
+        "source_name": "Grande Prêmio / Motorcycles.news",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8LXl5Jv9bpNIrSpGqGhUbAQx2N17GUeNPqwQtg5agUiIYCLib9Av5I5U-UPr2_hfL0GiMoeyavvnoiQlWDyvWgT0RlbSAmPW7LfuGXiCqqonHpYAJf0Ck3o436Jjg-7t1SSVRNnrfItdJ9nCzX1-noE4FqdUdO5nUliMIA4qkAF8QabOhKSoPKPHs9evORleRIdTgttG0nO7Dpv7Y2IXYf3KjCYS5FfqnwCpnTA=="
+      },
+      {
+        "category": "研发动态 · 雅马哈",
+        "title": "MCNews 解析雅马哈 2027 850cc 重建路径：正深度整合马丁与小椋蓝的阿普利亚操控数据",
+        "detail": "随着豪尔赫·马丁与小椋蓝双双离开阿普利亚体系并在 12 月瓦伦西亚首测完成雅马哈 YZR-M1 850cc 初体验，澳媒 MCNews 发布年末技术观察指出，岩田工程团队正重点消化两位新援从诺阿莱带来的车架反馈与弯中操控方法论对比，力图在失去夸塔拉罗后借助“双前阿普利亚大脑”缩短 850cc 新车磨合周期。",
+        "source_name": "MCNews.com.au",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF6o59RGrB-OahywE0le1M5Uxb0mzkZnSh-hKKuZUkwxm0u4Ijk59IB3_KzlKinRIPVYGBoY58AfpukB6IGvxOv68PZsWt2YZHdBGA92uZdrr6BrrDbkQc43t3ltGwDbp3bg694xOkLtphp-a8Q2naaybb_g=="
+      },
+      {
+        "category": "厂队交接 · KTM / Toprak 复健",
+        "title": "红牛 KTM 告别阿科斯塔迎接双杜卡迪新援，Toprak 利用冬歇全力推进右肩术后复健",
+        "detail": "冬歇节点各队康复与交接同步推进：为 KTM 拿下奥地利主场首胜及瓦伦西亚收官领奖台的佩德罗·阿科斯塔正式奔赴杜卡迪厂队，红牛 KTM 2027 年将由阿莱克斯·马奎斯与迪吉安南托尼奥全面重组出击；另一端，2026 印尼曼达利卡站遭遇高抛重摔并接受右肩手术的 Pramac 雅马哈明星 Toprak 拉兹加特利奥卢正全力投入冬歇复健，瞄准 2027 850cc 与倍耐力新胎全面重启。",
+        "source_name": "MotoGP.com / Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIspqtZkApDceZTyTMxxxfrWY9ET9hnUsyBvSV-hr-pmRBJ5K7RQ0r2emjy_L4In7pzIh4dy3DyaOrN7DdcKSs1Ifmr2ruWQ_UxPb_FNLXlOOQyb5eExoun4NQb3OLgjq3e0Le5kAcox9OgLVxg71T3GOqXAsUIwrJzF_On5ZdN_w4mLp1e7_N44aJog6atprfLgIwOv2UUQ=="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "莫雷拉平安夜酒精超标撞毁多车：r/motogp 翻出“2022 巴尼亚亚伊维萨案”对比本田家法",
+        "heat": "爆",
+        "summary": "随着莫雷拉发表“没有任何借口”的致歉声明，Reddit 车迷在庆幸未造成人员伤亡的同时严厉批评酒后驾车行为；社区热议焦点迅速转向 2022 年巴尼亚亚伊维萨撞沟后杜卡迪选择冷处理、而此番日系豪门本田 HRC 是否会对刚提拔的巴西新星祭出内部禁赛或公开处分。"
+      },
+      {
+        "topic": "阿莱克斯·马奎斯建议将冲刺赛砍半至 6 场：车迷点赞“终于有人说真话” vs 质疑票房逻辑",
+        "heat": "热",
+        "summary": "围绕小马奎斯主张效仿 F1 每年只跑约 6 场冲刺赛的发声，海外车迷普遍认可 22 站双赛制结合 2027 周五新增冲刺排位已将车手推向伤病边缘；但也有商业观察派指出周六门票与转播增量正是自由媒体坚持每站办冲刺的核心利益所在，短期恐难缩水。"
+      },
+      {
+        "topic": "埃斯佩莱塔点头“足球式转会窗”+ 马奎斯松口未来或当车队老板引爆 2028 脑洞",
+        "heat": "热",
+        "summary": "针对全体车队原则同意最快 2028 试行转会窗与马奎斯表态“绝不当总裁、未来不排除当车队老板”，车迷热议 2028 年一旦转会窗冻结冬窗外签约，围场是否会像英超压哨日一样戏剧拉满，并期待十冠王未来携 Vertical 班底打造“MM93”车队。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "weekday": "周日",
     "heat_level": "中热",
