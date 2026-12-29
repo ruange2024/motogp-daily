@@ -3,6 +3,190 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-29",
+    "weekday": "周二",
+    "heat_level": "中热",
+    "overview": "2026 年倒数第三天，围场在冬歇盘点与 2027 新纪元交接中迎来多条重磅官宣与大佬直白发声：本田 HRC 正式发布《Arigato Honda RC213V》纪念特辑，宣布服役 15 载、征战 280 场大奖赛并狂揽 86 胜与 19 座世界冠军的 1000cc 传奇战车正式退役封存日本博物馆，全面交棒 2027 年 850cc 新一代 RC214V；管理与商业博弈端，KTM 赛车部门总监皮特·拜勒在 Speedweek 独家专访中首揭 11 月 30 日瓦伦西亚自由媒体管理层闭门峰会，高调力挺新团队的同时也发出硬核警告——“绝不能把假包装塞进高端赛事”，呼吁靠真实竞技本身破圈而非F1式过度包装；人物后续层面，正因平安夜酒驾撞六车风波遭 HRC 审视的本田厂队新星迪奥戈·莫雷拉，在 Crash.net 12 月 28 日刊发的瓦伦西亚首测专访中吐露技术心声，盛赞 850cc RC214V“骑起来有趣得多、更能体现车手差异”，并与前 KTM 资深首席技师安德烈斯·马德里磨合顺畅、仅慢队友夸塔拉罗半秒内。此外，豪尔赫·马丁明年冲刺赛历史纪录倒计时、阿普利亚 RS-GP26“后摇臂质量阻尼器”技术揭秘、倍耐力拒绝刻意做慢轮胎并预言 1-2 年追平千毫升圈速，以及 LCR 新秀大卫·阿隆索坦言“冬歇必须增肌抗衡顶级组空力”同样看点十足。",
+    "top3": [
+      {
+        "id": "2026-12-29-1",
+        "rank": 1,
+        "title": "本田官宣正式退役传奇战车 RC213V！15 载 280 战狂揽 86 胜 19 冠封存博物馆，全面交棒 2027 RC214V",
+        "tags": ["官方公告", "本田", "时代告别"],
+        "team_focus": "本田 HRC / RC213V / 马克·马奎斯",
+        "summary": [
+          "随着 2026 赛季收官并告别千毫升时代，本田赛车公司（HRC）近日正式发布《Arigato Honda RC213V》官方告别致敬特辑，宣布自 2012 年卡塔尔揭幕战首秀起连续征战 15 个赛季的传奇原型车 RC213V 正式退役，并将战车正式封存入藏日本本田博物馆。",
+          "官方战绩统计与 Speedweek 梳理显示，RC213V 在顶级组共计出战 280 场大奖赛，疯狂收割 86 场分站胜利（胜率高达 30.7%）、87 个杆位与 194 次领奖台，累计斩获 19 座世界冠军头衔（含 6 座车手总冠军、7 座制造商总冠军与 6 座车队总冠军）。",
+          "在驾驭过该车型的 29 位车手中，共有 7 人成功站上最高领奖台——马克·马奎斯一人便贡献了其中的 59 场胜利，其余胜场由斯通纳、佩德罗萨、克拉奇洛、米勒、林斯与扎尔科共同铸就。伴随十冠王退役与千毫升落幕，HRC 将全部希望正式移交给夸塔拉罗与莫雷拉明年驾驶的全新 850cc 战车 RC214V。"
+        ],
+        "quote": {
+          "speaker": "Honda Racing Corporation（HRC 官方《Arigato Honda RC213V》退役致敬声明）",
+          "en": "To every rider, engineer, mechanic, team member, partner and fan who played a part in the RC213V’s 15 seasons: arigato.",
+          "zh": "谨向在 RC213V 十五载征程中倾注心血的每一位车手、工程师、技师、车队成员、合作伙伴以及车迷朋友致敬：阿里嘎多（谢谢）。"
+        },
+        "video_hooks": [
+          {
+            "angle": "数据封神 / 时代挽歌",
+            "title": "280 战 86 胜、30.7% 胜率、19 座世界冠军！本田正式把 RC213V 送进博物馆，一代神车谢幕！",
+            "note": "开篇用“86 胜里马奎斯占 59 场、其余 6 人分担 27 胜”的硬核数据切入，串联斯通纳首年、马奎斯王朝与扎尔科法国主场传奇破荒，情怀拉满。"
+          },
+          {
+            "angle": "交棒悬念 / 2027 展望",
+            "title": "RC213V 功成身退，RC214V 接棒启航！夸塔拉罗+莫雷拉明年能把本田重新带回统治中心吗？",
+            "note": "对比 RC213V 末期的挣扎与 12 月瓦伦西亚测试夸塔拉罗骑 850cc RC214V 跑出全场最快的惊艳信号，探讨本田新周期的复兴概率。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Honda.racing (HRC 官方致敬全文)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt1-qfzbWYfU3FK8ECBIAFzLqc5I8of4XJ7jYzkAAq04d6hDIqNjhhHz2QxhDoI4hnX2vCd9skQCNo7nO0IHhJXRSVgVlRT6ZIrdiLoQfjS6i3IrULzLyGBqMs-_EU5m7m3e8pleZsrqJkQDmBdMo_v_WNzZcmryXhm20IKdqeq1leZHZOFFWJUQlq9qtpiCjKfA=="
+          },
+          {
+            "name": "Honda.racing (Arigato 致谢语录)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd1qUV5kcyRmjbTRwfvV9Mjhn1HfPmGANw9Q2T7WEqiBdj7Z4G5pn11aV1jWKNgBkMZZDyANfN94-hxuzw4_pfVhfW5ri_xowDVf4L4F5Fgw7GEjed5esmWXEPO5nllh8ctnkRAol4OunEFEEUJmGusyC5X8m5Lti_UfSaztqN9zgfM3hzVi-lYLcdqsmDA8PLn7g="
+          },
+          {
+            "name": "Speedweek (280 战 86 胜统计)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWvvcRFrn2KNyOAABNB4e_8bBJq8hrSYy57-WUTd5gBx6G9wy37vNmBhFwlT6-z1l36XkLTkr2eh36nbARHsGCJQTHo1JYQSUQyy8OqeBZH-lYcze2EOzphg-7SnIHmI3MGzjZY7A-crGBTwsT2XEtS0H7OkhOgBJuzn1NRX-dcWLGuO8="
+          },
+          {
+            "name": "PaddockNews24 (15 载历程回顾)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2Tj9nFSFeH3QBgZLeUkb1bAOKk30y0EKndd8ByH3AchZMLxqTA0C9FUUSELjZ8A506K-ZK4iwmfWm0UfVyd_vGPslz2a4ADNBsfcI9o_BEt_5zP-TriA90uAlNDU1lFx0AytpawcMuK1w3jo4vu_LmXhSB5Cu6d6-tvNEEQ1sScC9OUgOhKsk94lnPdEBHpREk9oFyh6shSWGX0vDGM-TFBzX"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-29-2",
+        "rank": 2,
+        "title": "KTM 掌门拜勒硬刚商业化过度！首揭自由媒体瓦伦西亚闭门峰会：“MotoGP 本就完美，不需要造假包装”",
+        "tags": ["权威媒体", "商业博弈", "KTM"],
+        "team_focus": "红牛 KTM / 皮特·拜勒 / 自由媒体",
+        "summary": [
+          "针对新东家自由媒体（Liberty Media）接掌 MotoGP 后近期接连推动阿德莱德街道赛、2027 赛程延后、增设周五冲刺排位等大刀阔斧的“F1 化”变革，KTM 赛车部门总监皮特·拜勒（Pit Beirer）近日接受 Speedweek 独家专访，首度披露厂商巨头与新管理层的直接对话细节。",
+          "拜勒回忆 11 月 30 日在瓦伦西亚召开的各车队掌门人与自由媒体新团队联合峰会，称那是一场“极具启发性的一天”，新高层提出的不少传播构想令全员印象深刻；但他话锋一转，对当下围场盲目追逐娱乐秀场的风向划出明确底线。",
+          "拜勒掷地有声地强调，MotoGP 早已拥有全球最精彩的两轮竞技内核，新管理层的核心任务绝不是“把一套虚假的包装硬吹成高端赛事（turning a fake package into a premium event）”，而是保留纯正赛道产品本身，思考如何把这项本来就顶级的运动推广给更广泛的大众。"
+        ],
+        "quote": {
+          "speaker": "Pit Beirer（KTM 赛车部门总监，Speedweek 独家专访谈自由媒体接手 MotoGP 改革方向）",
+          "en": "We have the best two-wheeled motorsport in the world; the sport is perfect. We don’t need to change the product; it is the greatest asset we have. It is not about turning a fake package into a premium event. We already have this premium event and need to look at how we can inform even more people that this is the case.",
+          "zh": "我们拥有世界上最棒的两轮赛车运动，这项竞技本身就是完美的。我们不需要去篡改赛事产品本身，这正是我们手中最宝贵的资产。关键不在于把一套虚假的包装吹成高端赛事——我们本身就已经是顶级高端赛事了，需要思考的是如何让更多人知道这一点。"
+        },
+        "video_hooks": [
+          {
+            "angle": "理念交锋 / 圈内大实话",
+            "title": "自由媒体刚接手就狂改赛制+搬进阿德莱德街道？KTM 总裁实在忍不了了：别用假包装毁掉真比赛！",
+            "note": "将拜勒“不要改变赛事产品本身”的强硬喊话，与近期取消周日热身赛、阿德莱德取代菲利普岛、小马奎斯喊砍冲刺赛放在同一张矛盾桌面上解读。"
+          },
+          {
+            "angle": "商业观察 / F1 对比",
+            "title": "F1 靠《极速求生》和城市夜赛起飞，MotoGP 抄作业真能行吗？听听围场巨头怎么给自由媒体泼冷水",
+            "note": "分析摩托车贴身肉搏的天然刺激度 vs 过度娱乐化包装的风险，探讨 2027 商业破圈与纯正竞速之间的平衡点。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek (拜勒独家专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsum8iD_ijCx1HyQmh-9McZDLlKIOEhaM_Skkjvp5eFvxjyFOJq35wVRVzGDBx9-EXRaOZBrdJeA-TIF-pnrRShzL8z6WkuVzZNdH2e0xz50cJ5u6_3ZKKL_VoFHeeVj1enc5gcJF64yU2NJw9YODthrf83JKmackHN1gI523ZljSNcm8SGrRMlCP3rQ=="
+          },
+          {
+            "name": "Sportrik (瓦伦西亚峰会与金句实录)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj1mBTry6eqGJHhu3bMrcf8vzjQqdilfQM7dS5xrRXrj_ujCzZYtA4lEnNJ4ujYxnR-AT6XN0UhaKI4jX42c3lQP3GaixnipSsrVHouikcLDP7Cm70CPabBpFhdOuJD-eZi6XPhHwy56D0Bc84QYHjZOJB6OnMr2SQHYuStrnDJv6w4IpO3W3CGAduEe8="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-29-3",
+        "rank": 3,
+        "title": "场外涉酒驾风波未平，莫雷拉 850cc 首秀技术专访释出：盛赞本田 RC214V“有趣得多”，搭档前 KTM 名牌技师仅慢夸塔拉罗半秒",
+        "tags": ["权威媒体", "本田", "后续进展"],
+        "team_focus": "本田 HRC / 迪奥戈·莫雷拉 / 安德烈斯·马德里",
+        "summary": [
+          "就在 22 岁巴西新星迪奥戈·莫雷拉（Diogo Moreira）因平安夜莱里达酒精超标撞毁多车事件成为围场舆论风暴中心、本田 HRC 同步介入核查之际，Crash.net 于 12 月 28 日刊发其瓦伦西亚首测 2027 款本田 850cc 战车 RC214V 的详细技术采访，让外界看到这位新秀场内与场外的剧烈反差。",
+          "首次正式披上本田 HRC 嘉实多厂队战袍出战测试，莫雷拉即跑出第 10 名成绩，单圈距离测试头名、新队友法比奥·夸塔拉罗不到 0.5 秒；同时他首次与新任首席技师安德烈斯·马德里（Andres Madrid，此前曾于 KTM 长期辅佐宾德与巴斯蒂亚尼尼）展开合作，直言双方磨合开局极其顺利。",
+          "谈及全新 850cc 与倍耐力轮胎时代，莫雷拉丝毫不掩兴奋，直言更轻盈敏捷的 RC214V“骑起来有趣得多（much more fun）”，在减少辅助后“车手更能凭个人能力拉开差距”；但他也清醒表示冬歇期依然漫长，在当前场外危机阴影下，自己和日本总部工程师都必须保持专注全力冲刺。"
+        ],
+        "quote": {
+          "speaker": "Diogo Moreira（2027 本田 HRC 厂队车手，Crash.net 12 月 28 日刊发瓦伦西亚 850cc 首测感想）",
+          "en": "The relationship with the Honda HRC Castrol team and the Honda RC214V has started very well. Valencia is not the easiest circuit for me, but even like this we are within half a second of my teammate - the fastest rider of the test... Riding the 850cc is much more fun, you can make the difference.",
+          "zh": "我和本田 HRC 嘉实多车队以及 RC214V 的合作开局非常顺利。瓦伦西亚对我来说并不是最轻松的赛道，但即便如此，我们与测试全场最快的新队友也仅仅相差半秒以内……骑这台 850cc 赛车有趣得多，车手真的能靠自己创造出差距。"
+        },
+        "video_hooks": [
+          {
+            "angle": "冰火两重天 / 人物剖析",
+            "title": "赛道上仅慢夸塔拉罗半秒的超级天才，场外却撞毁六台车！莫雷拉亲手把一手好牌推上悬崖边？",
+            "note": "把 12 月 28 日刚披露的 850cc 首测实力（仅慢夸神 0.5 秒 + 挖来前 KTM 名牌技师 Andres Madrid）与平安夜酒驾事故并置，做一期高戏剧张力的“天才与自律”人物短评。"
+          },
+          {
+            "angle": "850cc 驾驶手感密码",
+            "title": "为什么莫雷拉说 850cc“更能靠车手分高下”？从本田 RC214V 瓦伦西亚首测看懂 2027 格斗时代",
+            "note": "结合之前布莱加与莫雷拉的相似赞美，拆解取消车身高度调节+减重减空力后，新生代“油门控车派”车手为何集体兴奋。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (12 月 28 日 RC214V 专访原文)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIBfR0ftRVHP3DaytsPGmGe9kPKkM1JKZFBYNnLDTeVqFhQ6mDODY797iREHj_qIgK4chQOBFZ2lCdGryAju0aDQ4-bp8f7fH4GZY-RCVWSzg0eGKm4Lw21WaYzKse7aL1_gkHQLxQ1-SlhVjdwx8pZczcm22ZRujKfeDyf4gHwTbz3q1tk4bLRvzNvnYvR2OnYnb6YpeXHQ=="
+          },
+          {
+            "name": "Crash.net (安德烈斯·马德里磨合细节)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnCTpBfPVRf1mGjFZgbHY5vbjcCDDG4ZSg0lMSSPpyhtbc6iE03YcbQbwB4DATINGMQiWcgawVi1WOifYv46ZVommkWl_GVQiZIYlwbNr3b-_fVg1ulZ04Pm7IMwgizQpkeo9ijh6NECe2bucLdmSfxa8k9vFSkXC-Ut6BVKgOJ6MGFbitzt__Fd0uAlYpjkHHhmaVqVdiWFo="
+          },
+          {
+            "name": "The Race (平安夜撞车后续评估)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1ghHLzygBI5muxQDozU_pRFaErV4XnCLAJu0uddYApyYaFCqx54-yBUvCv3qY6_CekDy5umLbdOPZKvwFtmGH2DgoONtXP5PHVKPZZOOLZi2ybW8vjCqXrkGlO4gAw1BLJMDDqWA3CHy7NQGs0ID6TY3bAy5qYeSCTasq6fv6XrqpE48GOSP1CxOUp4t0TQ=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "纪录前瞻 · 雅马哈 / 冲刺赛",
+        "title": "马奎斯退役定格 25 胜 43 台，转战雅马哈的豪尔赫·马丁距“冲刺赛历史第一人”仅差 6 胜 4 台",
+        "detail": "Grande Prêmio 于 12 月 28-29 日发布统计前瞻：十冠王马克·马奎斯退役前将 MotoGP 历史冲刺赛纪录定格在 25 胜、43 次登台；目前手握 20 胜与 40 次登台的豪尔赫·马丁只需再拿 4 次领奖台与 6 场胜利即可独享历史第一。若雅马哈 850cc 战车能在开季迅速具备竞争力，马丁最快在 2027 上半年欧洲分站（如赫雷斯）便有望加冕新任“冲刺之王”。",
+        "source_name": "Grande Prêmio",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo0KD8SE5EjggpnIh1q9nW6hT9mldKUq5Lze2OS2c5-qHKopEietHhIXJJS-2u3OnfAX-tW0CkvQInmF7BdJu_MMutyvbhb-fuC0VKeI4etwJeQ7YUIiMMLY1v8CUZnDHH31WKPKo49IWWO6LBjNF90IEQLzkQJxVivOM6rlidKcJjhzR1e3-D3u2bLHrBzqILv6XsfSc0GWWFDFaD5msuHsTndRHR584z"
+      },
+      {
+        "category": "技术拆解 · 阿普利亚",
+        "title": "名记 Mat Oxley 揭秘 RS-GP26 击败杜卡迪的秘密武器：后摇臂翼片暗藏“可调质量阻尼器”破解抖振",
+        "detail": "Motor Sport Magazine 刊出知名技术记者 Mat Oxley 对阿普利亚技术总监法比亚诺·斯特拉基尼的深度专访：除了穆杰罗飙出 368.6 km/h 极速纪录的 F-duct 与气动套件，诺阿莱工程团队还在后摇臂上方气动翼片内部巧妙集成可调质量阻尼器（mass damper），有效消除高频底盘共振与后轮抖振（chatter），让贝泽基与马丁获得远超杜卡迪的弯中倾角车速与后胎稳定性，一举摘下 13 杆位并终结杜卡迪 6 年制造商霸权。",
+        "source_name": "Motor Sport Magazine",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOPNGzA8U279mzCxWOertGhl8_yG26vI2DX0yphR_d6dOMyMYOoJs-3zyHBIk6Pbpy9F0U_llXqaIJ9acI8HHCVcigQ5QrKKBmuiHRsJHDV-k1GXG_6KGam1BzWRWf_SMeVT_4WAm-nJRhiTEitx-fF5ZyqjCld6t7QqQP7P3jIUxqTxWTIp1NkfyH3Y7R6O2fYN0HPHeX2SOglEsmbvpgfE2iMzoig28pBkKa0ZM6ewI="
+      },
+      {
+        "category": "轮胎博弈 · Speedweek",
+        "title": "倍耐力赛事总监巴比耶硬气发声：绝不靠“造慢胎”给 2027 降速，预言 850cc 只需 1-2 年追平千毫升圈速",
+        "detail": "倍耐力摩托车赛事总监乔治·巴比耶接受 Speedweek 专访时明确回绝了外界关于用更保守轮胎配合新规降速的设想：“我们从未接受过通过轮胎来实现降速，那必须靠技术规则去完成，我们绝不会为了拖慢赛车而停止轮胎研发。”巴比耶同时预测，随着各厂吃透新规与倍耐力配方，2027 850cc 原型车仅需一到两年就会重新跑回 1000cc 末期的极限圈速水平。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBzqs_jqF2mKJK34jU61MkEtGZCvUkwEelIxFWeWvrqLheXmOKLgSv1tuCBqwkAEGYSKwtj9RBdCT6EbOtn3kbKRYN3L7eaq4BxUOW8Qk8yyFprsXyGN-Zm-LoSAmyKNqgQi-f_Er0ZDEEEiYZsGryec0f8wOyXMHFP-cjpXdQcVUDdwOkD3wBvQ=="
+      },
+      {
+        "category": "新秀备战 · 本田 / 杜卡迪",
+        "title": "LCR 新秀大卫·阿隆索坦言“Moto2 没有空力，冬歇必须疯狂增肌”；阿尔德格尔摆脱骨折阴霾迎重启",
+        "detail": "Crash.net 追踪多位年轻车手冬训动态：在瓦伦西亚测试驾驶 LCR 本田首秀跑出第 15 名的哥伦比亚天才大卫·阿隆索坦承，顶级组骤增的进弯速度与气动下压力负荷远超 Moto2，自己整个冬天必须针对体能和力量强化苦练；而 2026 年饱受股骨与手部骨折困扰的格雷西尼车手费尔明·阿尔德格尔则在年底测试找回竞争力后，正趁冬歇全面康复蓄力 2027。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiVMcFgMPijINHoeEj0mdGU2-ypsQwe75LvRi4D4XmXd6Vh_GooekKINN495M0nWfANPCeVuOkj3bltYjxUIJJQ_vIpto8Ppgl0G3GZxuIvKON5TrAUdByjKB4oTJuDIRLjFwSWroGzsFjbX7R499VbDtMrQkBPAoap2cxkp1EBcc-HHTB8pqf3GuvtT0JFMbtJZPh0HjdJx8u7hQ="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "告别本田 RC213V 与 1000cc 王朝：r/motogp 集体致敬“280 战 86 胜”黄金岁月",
+        "heat": "爆",
+        "summary": "随着 HRC 官方发布《Arigato Honda RC213V》封存博物馆，海外车迷在社区掀起跨度十五年的回忆潮，高赞评论普遍聚焦“没有这台车就没有马奎斯 2013-2019 的统治神话”，同时也期待 850cc RC214V 能否帮夸塔拉罗复制复兴。"
+      },
+      {
+        "topic": "KTM 拜勒警告自由媒体“别搞假包装”引共鸣：核心车迷呼吁少点秀场、多保留纯粹赛道感",
+        "heat": "热",
+        "summary": "皮特·拜勒在 Speedweek 专访中呼吁“别把假包装塞进顶级赛事”的言论获得大量硬核车迷点赞，不少网友借此吐槽阿德莱德街道赛与取消周日热身赛的商业取向，担心 MotoGP 过度照搬 F1 剧本。"
+      },
+      {
+        "topic": "莫雷拉场内天才首秀 vs 场外酒驾风波：本田会如何在“惜才”与“纪律”间抉择？",
+        "heat": "热",
+        "summary": "Crash.net 放出莫雷拉盛赞 RC214V、首测仅慢夸塔拉罗半秒的采访后，社区对其“场上潜力极高却场外犯低级错误”更加唏嘘，焦点集中在 HRC 高层及赞助商嘉实多是否会在 1 月季前发布前给出明确态度。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "weekday": "周一",
     "heat_level": "高热",
