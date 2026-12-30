@@ -3,6 +3,182 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-30",
+    "weekday": "周三",
+    "heat_level": "中热",
+    "overview": "2026 年倒数第二天，围场在冬歇盘点中迎来关键的商业成绩单与巨头深度反思：Crash.net 与意媒 Corsedimoto（12 月 29 日）联合披露自由媒体完整掌舵首年的现场上座数据——全年 22 站共吸引 3,616,264 名现场观众（较 2025 年微降 1.2%），勒芒以 311,638 人蝉联榜首，但保罗·戈齐犀利指出“周日正赛日流失超 8.7 万名观众”，中欧市场承压引发“F1 化账本究竟算不算得过来”的商业激辩；人物深度层面，刚拿下十冠并告别赛场的马克·马奎斯在 TNT Sports 与西班牙赞助商年末访谈中双重剖白，坦言自己“并非每站最快，却学会了用更成熟的方式赢下 102 分大逆转”，同时自谦“绝不自称历史最佳”，其在 r/motogp 上关于愿助 MotoGP SEG 改善车手健康与赛历保护的发言再掀热议；新生代方面，名宿卡尔·克拉奇洛做客播客力挺前 LCR 队友、刚陷场外风波的本田新星迪奥戈·莫雷拉，直言在其极度自省与争胜饥饿感中“看到了马奎斯的影子”，断言其 2027 年在 850cc 战车上必成大器。此外，阿普利亚“轮毂离心涡轮”刹车散热专利曝光、The Race 长文解剖 1000cc 时代如何被空力与轮胎“毁掉”、多维齐奥索为雅马哈 2027 降噪，以及大 E 安道尔私人博物馆揭幕与 Intact GP 放行曼努·冈萨雷斯同样看点十足。",
+    "top3": [
+      {
+        "id": "2026-12-30-1",
+        "rank": 1,
+        "title": "自由媒体元年现场账本揭晓！2026 全年观众 361.6 万微降 1.2%，周日正赛暴跌逾 8.7 万人引商业质疑",
+        "tags": ["数据复盘", "商业博弈", "后续进展"],
+        "team_focus": "自由媒体 / 围场商业数据 / 2026 赛历",
+        "summary": [
+          "接续昨日 KTM 掌门拜勒警告自由媒体“别用假包装毁掉真比赛”的争议，Crash.net 与 Corsedimoto 于 12 月 29 日同步披露 2026 赛季完整 22 站官方现场观众统计，为美国资本全面入主后的首份“商业周年考卷”定下量化基准。",
+          "官方数据显示，2026 赛季全球 22 站大奖赛周末累计进场 3,616,264 人次，较 2025 年的 3,660,716 人次微降 1.2%。分站方面，法国勒芒以 311,638 名观众强势卫冕全年人气王（几乎追平去年 311,797 人的历史纪录），德国萨克森灵增长至 261,831 人稳居第二，瓦伦西亚则凭借马克·马奎斯十冠加冕暨退役谢幕战从去年第七跃升至第三，单站涌入 230,013 人。",
+          "然而，意媒名记保罗·戈齐（Paolo Gozzi）在专栏《周日流失 8.7 万观众：自由媒体的账算得过来吗？》中拆解结构发现隐患：若聚焦核心“周日正赛日”，2026 年较上季直接净流失逾 87,000 名观众（降幅超 5%，即便只统计两年同办的 21 条赛道仍下滑约 4.5%）；虽然意大利与日本站回暖，但中欧传统票仓明显疲软，引发外界对“冲刺赛分流正赛、过度娱乐化疏远铁杆”的深层审视。"
+        ],
+        "quote": {
+          "speaker": "Crash.net（12 月 29 日发布 2026 MotoGP 赛季全球 22 站官方观众统计报告）",
+          "en": "A total of 3,616,264 spectators were counted across all 22 race weekends, a 1.2% drop compared with 3,660,716 a year before... 2025's record weekend audience of 311,797 fans was all but matched by 311,638 in 2026... Valencia climbed from seventh to third with 230,013 fans.",
+          "zh": "2026 赛季全部 22 个比赛周末累计迎来了 3,616,264 名现场观众，较前一年（3,660,716 人）小幅下滑 1.2%……2025 年勒芒创下的 311,797 人单站纪录在今年被 311,638 人几乎追平……瓦伦西亚则以 230,013 名观众从第七跃居第三。"
+        },
+        "video_hooks": [
+          {
+            "angle": "商业拆解 / 资本考卷",
+            "title": "勒芒 31 万人爆满，为何周日正赛却凭空少了 8.7 万观众？自由媒体接管 MotoGP 第一年成绩单曝光！",
+            "note": "用“总人次 361.6 万仅微跌 1.2%”与“周日正赛净少 8.7 万”的反差制造悬念，拆解冲刺赛分流、票价上涨与中欧老车迷流失的商业逻辑。"
+          },
+          {
+            "angle": "数据对比 / 马奎斯谢幕效应",
+            "title": "马奎斯告别战把瓦伦西亚拉进前三！明年没有 93 号坐镇+搬去阿德莱德街道，MotoGP 票房还撑得住吗？",
+            "note": "对比 2026 瓦伦西亚 23 万人的谢幕红利与 2027 失去十冠王后的票房隐忧，呼应昨日拜勒对过度包装的警告。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (2026 全年观众数据明细)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnd-rgbtFRkkQtZliG_WVDDvG7omzx-KbeqJqNhYtvIiYL5LvSTaVnHAmJf5nZI7ObkIsKw3ceCBYSmpoib-r4QQozXvAFHGU9WyHa-w5GZ5bitazZvNxTuz5CAqdJyAZGxqBdYVJBOV1Cm9t29dVfBs5BTN77qMGWX-6_K55THncg2Vo27oPWvMrJAqpRbfFlBtbDmdWPgcshjvG73F2fx8Os2-WUbV0_Iiz0EGrrsTrW_tuy4LmI"
+          },
+          {
+            "name": "Corsedimoto (周日流失 8.7 万人深度专栏)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdamt6Ex7qnwsS3yw__JjhoTD9ZTGp2cjyY8zG7tD8YRyA9dTPtcVViGrrj-Qz9jsSbz76QquZ1eVLaLV7CcdRq4MwOSIYy3I_e3FaV6qv-WLb-La2kSvFQPJENE3JflEhUv89ntEHrHsUpUvzJ42XjB2k3MHLnTELI8O0vf7IBBQewVr8W-zyUKQq5PGArZJWvMDQljfqWQgTRwFJwcAnogCKN7LckCG8gphxjyg="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-30-2",
+        "rank": 2,
+        "title": "马奎斯 TNT 专访自剖“十冠封神密码”：坦言并非每站最快却逆转 102 分，“我发现了另一种赢法”，绝不自称 GOAT",
+        "tags": ["权威媒体", "人物深度", "后续进展"],
+        "team_focus": "马克·马奎斯 / 杜卡迪 / MotoGP SEG",
+        "summary": [
+          "继达里尼亚从车队视角复盘“102 分大逆转”之后，Crash.net 与 Corsedimoto 于 12 月 29 日分别刊发十冠王马克·马奎斯接受 TNT Sports 及赞助商 Estrella Galicia 的年终自白，还原这位传奇在谢幕季如何靠“心态进化”改写夺冠剧本。",
+          "马奎斯在 TNT Sports 访谈中坦承，过去大多数夺冠年份自己都是场上绝对速度最快的车手，但 2026 年他亲口承认“并非每站都是最快的那个人”；恰恰是在勒芒受伤以及顺应身体极限的过程中，他学会了控制局面、接受在艰难分站以第 5 或第 7 名稳稳拿分，从而发现了“一个全新的马克和另一种赢下总冠军的方式”。",
+          "面对西班牙媒体关于“是否已是历史最佳（GOAT）”的追问，马奎斯表现得极为谦逊：“我永远不会说自己是史上最佳，每个人都有自己的伤病、高光时刻与所处的时代。”与此同时，r/motogp 社区近日再次热议其退役前向 MotoGP 体育娱乐集团（SEG）发出的“愿主动协助改善车手健康与赛历安全保障”的表态。"
+        ],
+        "quote": {
+          "speaker": "Marc Márquez（十冠王，12 月 29 日 Crash.net 刊发其接受 TNT Sports 专访）",
+          "en": "I learnt, or I discovered, a new Marc. A different way to win a championship... For example, most of the championships I won, I was the fastest out there. And this year, I'm honest always, I was not the fastest out there every time. But I was able to manage the different situations.",
+          "zh": "我学到了、或者说发现了一个全新的马克，一种截然不同的夺冠方式……过去我拿下的大多数冠军，我都是场上速度最快的那一个；而今年说实话，我并不总是场上最快的人，但我学会了掌控各种复杂局面。"
+        },
+        "video_hooks": [
+          {
+            "angle": "王者进化论 / 冠军心理",
+            "title": "以前摔坏 5 台车也要抢第一，最后一年却学会接受第 5 第 7！马奎斯亲口揭秘“成熟版 93 号”如何完成 102 分神逆转！",
+            "note": "与前几日佩德罗萨曝出的“早年 100%+ 拼命打法”形成前后呼应，完整勾勒马奎斯从狂野天才到宗师级控场大师的终极蜕变。"
+          },
+          {
+            "angle": "GOAT 之争 / 格局拉满",
+            "title": "手握十冠却直言“绝不自称历史最佳”！马奎斯：每个时代都有自己的英雄——这番话甩了多少巨星几条街？",
+            "note": "结合他在 SEG 车手福利议题上的发声与退役陪练弟弟的担当，做一期极易引发评论区共鸣的人物格局特辑。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (TNT Sports 冠军心态专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUZ7MGi7JtqbFTkg59B7CGG_d0A6yrbLNpOwjBAsRml8yv067Qxz3bijzZEskuhCawAmgYkhC-Lt5JYYpHzOkahoy2wkI5RjpDdf6fbZFIjHs4Isu_tQA_o4ZLn8CoP_lll4ZAktdYx8qG6mQhvoQ0VAlLbzD0RYc4w5XNIWXOSikEiKD7Q9TIgHhZbm6Z2PbY1VIvHS-D_15wMRc7Gw=="
+          },
+          {
+            "name": "Corsedimoto (绝不自称历史最佳访谈)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWdoOKDIZ1-2hATPdUFCje24xh9Eir9rC4-dKduZaKTbCrSVMpQLTCLo3kyqiJKphAJXcC9RVF_YByPIzp2ZBLYEYJUdHskbnie8fPsMu1ZV8Z5iuRGET3bbaOLlnkdN2zjVM_w9bPxYTHyEjy2tnFXmTItIbtkDsE_sdR2ec1G3U8RxJ6ks0q30Kv-NtMRKPEJLLVGLrvBCo="
+          },
+          {
+            "name": "Reddit r/motogp (马奎斯助 SEG 改善车手福利热议)",
+            "url": "https://www.reddit.com/r/motogp/comments/uWxZcv57P3/marc_marquez_ready_to_help_motogp_seg_better_take/"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-30-3",
+        "rank": 3,
+        "title": "名宿克拉奇洛在莫雷拉身上“看到了年轻马奎斯的影子”！断言 850cc 时代必成大器，有望成为下一位超级巨星",
+        "tags": ["权威媒体", "本田", "后续进展"],
+        "team_focus": "本田 HRC / 迪奥戈·莫雷拉 / 卡尔·克拉奇洛",
+        "summary": [
+          "就在新晋本田厂队车手迪奥戈·莫雷拉（Diogo Moreira）因平安夜涉酒驾撞车风波备受质疑、同时其首测 850cc 战车仅慢夸塔拉罗半秒的采访引发讨论之际，曾作为代班队友与他在 LCR 本田共事的英国名宿卡尔·克拉奇洛（Cal Crutchlow）在年终播客中的重磅评价于 GPBlog 与 Reddit 社区持续发酵。",
+          "克拉奇洛在瓦伦西亚收官战录制、岁末播出的《Motorsport Republic》播客中毫不掩饰对这位 2026 年度最佳新秀的偏爱，称莫雷拉不仅拥有超凡天赋、性格也极具魅力，并打包票预言他在即将到来的 2027 年 850cc 时代“一定会非常强大”。",
+          "更令车迷震撼的是，克拉奇洛透露莫雷拉对自己极其严苛且对胜利拥有近乎偏执的渴望，直言“我在他身上看到了一点马克·马奎斯的影子”，尽管这种严苛心态在新秀年未必完全妥当，但他的天赋与性格特质确实具备成为 MotoGP 下一位超级巨星的潜质。"
+        ],
+        "quote": {
+          "speaker": "Cal Crutchlow（英国 MotoGP 名宿 / 前 LCR 队友，GPBlog 引述《Motorsport Republic》播客）",
+          "en": "I think he's an exceptional talent and a charming guy, and I'm not just saying that because I was his teammate. He's going to be strong on the 850cc, I assure you. He's very hard on himself; he just wants to win. I don't think that's the right mentality in his debut year, but I see a bit of that in him from Marc Marquez. He has the talent and the character. Could he be the next star? Potentially, yes.",
+          "zh": "我认为他是个天赋异禀又很有魅力的家伙，我这么说绝不是因为曾当过他队友。我向你保证，他在 850cc 时代一定会非常强。他对自己极度严苛，一心只想着赢。作为新秀第一年我未必觉得这是最健康的心态，但我确实在他身上看到了几分马克·马奎斯的影子。他兼具天赋与性格，会成为下一位超级巨星吗？完全有可能。"
+        },
+        "video_hooks": [
+          {
+            "angle": "前辈背书 / 接班悬念",
+            "title": "克拉奇洛敢说他在莫雷拉身上看到了马奎斯！刚升进本田 HRC 的巴西小子，真是 850cc 时代下一个天选之子吗？",
+            "note": "聚焦克拉奇洛作为前 LCR 队友的近距离观察，结合莫雷拉瓦伦西亚首测紧咬夸塔拉罗的圈速，深度评估巴西新星上限。"
+          },
+          {
+            "angle": "反差警钟 / 巨星考题",
+            "title": "场内被名宿拿来比肩马奎斯，场外却差点被酒驾毁前程！莫雷拉离“下一代超巨”只差管住自己？",
+            "note": "把“下一个马奎斯”的超高期望与平安夜撞六车事件做强烈碰撞，讨论顶级车手的心理抗压与职业管理。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "GPBlog (克拉奇洛评价莫雷拉原文)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgp7l6dA0-DaFO5i2j4N6lbfPDEIWTY6Nj5pPkygVXflmqX3VBDhk5JPMVw8q-buEWvMs6rssc-ZI2_BsxbadIGw1ZbVFTmVPBT0OkXekHdx7E0pVjehrYnNiAThOT13KSmJjkdzWFwZtTttmr1PSUL0egcPfP64wnob25F9eHjaC600RpD_8tDKJyhzHp9sw="
+          },
+          {
+            "name": "Reddit r/motogp (克拉奇洛播客与莫雷拉讨论)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLg6dqEsl41RxZ1Rf3a2m4XlomdUqN53Cl8UFBnMw_X9kZr-ObKrKfthJI8MnmQuIjbp_uEmEWMhWU1DSa2YH6DU3WMs5nXp2XY9RQzNbmInYgouAEFNp-CjArD9wjwPvRDKZgLVWlkMOjLKAlo3S67Vh0CNvNhONbLJzVlY0N_J5eZZwvHAg65-9wgS9BYd6WCTcRiNikOA=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "技术专利 · 阿普利亚",
+        "title": "阿普利亚曝光“轮毂离心涡轮”刹车散热专利！利用车轮自转强迫冷风直吹碳盘内侧",
+        "detail": "Corsedimoto 于 12 月 29 日深度披露比雅久/阿普利亚最新专利：针对赛车前刹车盘外侧散热充分、内侧靠近轮毂却极易过热造成温差失衡的痛点，诺阿莱工程师在轮毂组件中嵌入带弧形叶片的旋转离心叶轮，随车轮高速转动从碟盘中心孔抽吸气流并强制吹向内表面，既服务 MotoGP 碳陶/碳盘严苛热负荷，也有望下放未来旗舰跑车。",
+        "source_name": "Corsedimoto",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXlKX0C-hTCoOPu6MJ6lU_QvUseGqd5Toh4cBn6HWXdaS7JQsXsyN9cT-2fF6NgvDyNd9AQE3P5K5b2FmPR3hnXr2270r3QqQhTfbsgt7942MA8n9Vwx-ukYg0B8ETL2s2CjTgJEhY2en-vSSEgNzK1pgqwg9W25w32GqoGZVWhjLtF6fGbtNoBXihED3AKiw0s7yLk90QwtdPnDHbSG4qRPJXqLfXdQA="
+      },
+      {
+        "category": "时代反思 · The Race",
+        "title": "The Race 长文复盘《再见 1000cc》：MotoGP 史上最快的战车为何反把比赛“毁”成乏味巡游？",
+        "detail": "知名记者 Simon Patterson 在 The Race 年末深度特稿中剖析刚落幕的 1000cc 时代（2012-2026）：廉价 CFD 仿真引爆 F1 式空力军备竞赛与车身高度调节装置，彻底碾压了因即将离场而陷入“跛脚鸭”状态、研发停滞的米其林轮胎；前轮胎压敏感与热衰减迫使车手在正赛中刻意退后保胎，生生窒息了近身超车。",
+        "source_name": "The Race",
+        "source_url": "https://the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/"
+      },
+      {
+        "category": "研发降温 · 雅马哈",
+        "title": "告别夸塔拉罗与 V4 苦旅！多维齐奥索为雅马哈 2027 降噪：“即便迎马丁与小椋蓝，明年仍是艰苦研发年”",
+        "detail": "Corsedimoto 于 12 月 28 日刊文聚焦失去头号王牌夸塔拉罗的雅马哈阵营：经历 2026 年强推 V4 引擎 M1 的挣扎以及瓦伦西亚 850cc 首测波澜不惊后，测试车手兼性能顾问多维齐奥索公开呼吁全队保持脚踏实地，直言哪怕迎来豪尔赫·马丁与小椋蓝并切入倍耐力新胎，2027 年依然需要漫长扎实的研发爬坡，切忌幻想一步登天。",
+        "source_name": "Corsedimoto",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7s-QiU_eyBs7JaP9JTmJtru60F9qGLM9ibWQegXe6QKW36Lyjym51E24JU8Zu3SjWZ1kuseHapZuYztmTtEaCS6v3PAnoG5ozpppliv_8IakZqMf_p6OJjTE9pX9eWbI-Qe9d_q0uxi7E7gYjaJcKbQJ5tH6oCEozZzlNCye6muBsM0F_LA=="
+      },
+      {
+        "category": "围场动态 · 艾斯帕加罗 / 冈萨雷斯",
+        "title": "大 E 安道尔私人赛车博物馆揭幕珍藏宿敌头盔；Intact GP 领队赞曼努·冈萨雷斯“100% 配得上顶级组”",
+        "detail": "本田试车手阿莱克斯·艾斯帕加罗于 12 月 28-29 日正式揭幕耗资近三年筹建的安道尔私人博物馆，展陈铃木与阿普利亚战车及与马奎斯、巴尼亚亚、夸塔拉罗、佩德罗萨交换的头盔墙；另一边，Intact GP 老板于尔根·林格向 Speedweek 坦言虽忍痛放走 2026 Moto2 冠军曼努·冈萨雷斯加盟 Trackhouse，但“我们是体育人，绝不阻拦配得上顶级组的年轻人”。",
+        "source_name": "Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPxw2fC-jFbBlSWhCo9Hh3y-w6Tg0u3W9YMOQvhyukTfuRYSw7KC_oRU3CDyzbY2lPFz3tnJY45B5U920v1KuyqBGDyxZsvYSahbBeFw8rCDWMHuvsfHOBYupQm6Md7oaWg-uWrj6Iz-vA"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "361.6 万总观众 vs 周日流失 8.7 万人：r/motogp 热议自由媒体改革是否正在失去铁杆车迷",
+        "heat": "爆",
+        "summary": "针对 Crash.net 公布的 361.6 万全年观众数与意媒爆出的周日正赛流失 8.7 万人数据，海外车迷在社区激烈交锋：不少欧洲老车迷抱怨票价攀升与周六冲刺赛分流削弱了周日仪式感，也有声音认为应等 2027 850cc 新规上线后再评判自由媒体的破圈成效。"
+      },
+      {
+        "topic": "“并非每站最快却逆转 102 分”+ 愿助 SEG 改善福利：车迷盛赞成熟版马奎斯格局",
+        "heat": "热",
+        "summary": "围绕马奎斯 TNT 专访自剖“学会接受第五第七拿分”以及愿向 SEG 建言保护车手身心健康，Reddit 车迷普遍感叹 93 号从早年玩命求胜进化为真正的赛场哲学家，并呼吁管理层正视 44 场高负荷赛历下的伤病危机。"
+      },
+      {
+        "topic": "克拉奇洛比肩马奎斯 vs 平安夜撞车案：莫雷拉能否扛住“下一个超巨”光环？",
+        "heat": "热",
+        "summary": "克拉奇洛“在莫雷拉身上看到马奎斯影子”的播客言论再度推高巴西新星话题度，车迷既认可他在 850cc 测试展现的惊人速度天赋，也犀利调侃“在学会马奎斯的求胜欲之前，得先把场外驾车纪律学扎实”。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "weekday": "周二",
     "heat_level": "中热",
