@@ -3,6 +3,186 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2026-12-31",
+    "weekday": "周四",
+    "heat_level": "高热",
+    "overview": "2026 年最后一天，围场在跨年交接节点爆出赛道场外重磅安全事件与多家厂队核心人物的深度揭秘：澳大利亚方面，Crash.net 等多家媒体于 12 月 30-31 日披露，57 岁阿德莱德当地兽医安德鲁·迈克尔·斯潘纳（Dr. Andrew Michael Spanner）涉嫌策划历时三个月、针对 2027 阿德莱德 MotoGP 街道赛施工挖机的纵火与自制爆炸物袭击案，在 12 月 27 日凌晨潜伏于挖掘机底部时被保安抓获并被法院拒绝保释——结合此前 12 月 22 日刚发生一名年轻女保安被挖机撞击致死的施工悲剧，这座取代菲利普岛的新赛道正陷入前所未有的安全与环评双重风暴；合同交接层面，今日（12 月 31 日）正式迎来杜卡迪合约期的最后一天，佩科·巴尼亚亚在 Motorsport.com 12 月 30 日刊发的年终专访中动情点名“与马克·马奎斯的对决”为生涯最爱宿敌战，坦言虽败犹荣并一路学习，唯一遗憾是未能以 100% 骑行状态与之全面交锋；转会幕后方面，Trackhouse 领队弗朗切斯科·圭多蒂向 GPOne 首度披露，劳尔·费尔南德斯最初收到杜卡迪挖角时曾出于忠诚“当场拒绝”，只因阿普利亚厂队已被贝泽基与巴尼亚亚锁死，车队最终决定成全他“一生一次的机会”。此外，Crash.net 复盘阿普利亚 12 年从垫底到终结杜卡迪 6 年制造商霸权、塔尔多齐曝马奎斯印尼站后累到“摘不下头盔”且拒绝数百万欧续约、雅马哈 2027 马丁+小椋蓝组合以 741 分领跑账面战力，以及林·贾维斯自曝当年“钻桌底”密会签约罗西同样精彩。",
+    "top3": [
+      {
+        "id": "2026-12-31-1",
+        "rank": 1,
+        "title": "阿德莱德 MotoGP 赛道施工现场惊爆纵火与爆炸物未遂案！57 岁当地兽医潜入挖机底被捕拒保，叠加致命事故再陷风暴",
+        "tags": ["突发事件", "赛道安全", "后续进展"],
+        "team_focus": "阿德莱德街道赛 / 2027 赛历 / 自由媒体",
+        "summary": [
+          "围绕自由媒体力推、定于 2027 年底取代菲利普岛举办澳大利亚站的阿德莱德公园区（Adelaide Park Lands）街道赛筹备工程，当地治安与施工风波骤然升级。Crash.net 与澳媒于 12 月 30-31 日披露，57 岁阿德莱德知名兽医安德鲁·迈克尔·斯潘纳（Dr. Andrew Michael Spanner）因涉嫌策划针对赛道重型施工机械的纵火与爆炸袭击被捕，并在阿德莱德治安法院视频出庭后被正式拒绝保释。",
+          "警方指控斯潘纳于 12 月 26 日晚闯入施工现场，并于 27 日凌晨被保安发现在一台挖掘机底部——当时他身穿连体工作服、头戴巴拉克拉法面罩及护目镜，被盘问时竟先称“我在玩耍”，随后直言“我是来摧毁这些设备的，因为他们在毁掉我的家园”。警方案前搜查其随身物品及住所时查获丁烷气罐、改装火柴头、工具及弹簧刀，检方直指其已历时约三个月周密筹划用燃烧装置炸毁三台橙色挖掘机，并以企图纵火、持有或着手制造爆炸物原料、非法干预机动车辆及非法入侵等多项重罪起诉。",
+          "更令外界震动的是，就在此案发生前几天（12 月 22 日），该赛道东台区橄榄林树木移植工程区刚刚发生一名 20 余岁女保安遭挖掘机撞击身亡的致命工伤事故（已触发 SafeWork SA 安全调查并一度全面停工）。尽管当地环保组织阿德莱德公园区协会迅速发表声明谴责斯潘纳并与其划清界限，南澳警方拆弹组也已对工地开展排爆清查，但接连的环评抗议、致命事故与极端破坏未遂，已让这条 2027 新赛道的筹备前景蒙上厚重阴影。"
+        ],
+        "quote": {
+          "speaker": "Dr. Andrew Michael Spanner（57 岁阿德莱德兽医，12 月 27 日凌晨在 MotoGP 赛道工地挖机底部被发现时的涉嫌陈述，Crash.net / 庭审报道）",
+          "en": "I'm just playing... I'm here to destroy the equipment because they are destroying my home.",
+          "zh": "我只是在玩玩……我是来摧毁这些设备的，因为他们正在毁掉我的家园。"
+        },
+        "video_hooks": [
+          {
+            "angle": "突发猎奇 / 赛场安全",
+            "title": "57 岁兽医潜伏阿德莱德 MotoGP 工地挖机底，带丁烷气罐和改装火柴头企图纵火炸设备！一条新赛道为何逼出极端抗议？",
+            "note": "用“戴面罩藏身挖机底”的戏剧性现场画面切入，串起 12 月 22 日女保安致命工伤与数百棵古橄榄树移植争议，讲透自由媒体强推街道赛在澳大利亚本土引发的激烈撕裂。"
+          },
+          {
+            "angle": "赛历冲突 / 情怀反噬",
+            "title": "把菲利普岛换成阿德莱德街道，值得吗？施工刚出致命事故又遇爆炸物未遂，MotoGP 2027 澳洲站还能按时完工吗？",
+            "note": "结合前几日拜勒呼吁“别搞假包装”与杜卡迪仿真“噩梦”，从环保争议、工地停工审查到城市居民抵触，全面评估阿德莱德办赛隐患。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Crash.net (斯潘纳被捕与拒保详情)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBARkSt9rIR5OXlE3ry7BzxPR6zTLCLkT0BlNCEOgXjPv3PxnoGGjP3rMPB2RrpdoPePezjCxhe5pCUEZm6VmcGAqoS2OEd7bqEJxtl3UyHme1VmPvT3EJa7J0uWnvTDPzCzMMb_uqVPaLDTtDUjZJAb2IiUdCBBH8MeNTNGMaZ1yw_kjV0aG6dATq3nkaQrX7hTX1pgSrVA74R7xJMA=="
+          },
+          {
+            "name": "The Senior (当地协会切割与警方排爆清查)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC7-bpUpXCtH_uOjM2XqKDcjDjGccJHCnVnGKETqmHbAnaj47GMqZcVKhz9xXw4L7pk4wBCjKKuTXoKR7eTRX8dNhGW2lbuZTH1YwL6DTHB0dM6-V6D1fOsso1DTTwQ_f3dUXKTqrWZwKEUYNi0S03KPvcbdQAjewOGLccBouPu3CE9L5eQ_RCsQblGQecBdatr-5irotMu_4="
+          },
+          {
+            "name": "Grande Prêmio (12 月 22 日工地致命事故调查)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5tKaOQUTgdLlwD3IpBQmKKhHK-3aNbMJzsZ_huEu-QDAuCSi7hxPCz3uLTYXk_wRDuEYMPZNCXgtnrP9QfaReZzIODgGxYjqNhgdHFxKBhfLlAGbTiLUG8swx-EDJm_TyoJ-_uc_ZgHPr526HDyrJGtylKVK7LNn-yTbR6Lzd1DCzP4PqYf3bTaS1vbaf5_WDZf94QZreobGaHNf_lr3nwBLwD8jO-ZahwlGeRLj04L2ohNl7FFVpfWg="
+          },
+          {
+            "name": "Reddit r/motogp (阿德莱德工地事件热议)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlexykIKn8Ef4r8B4ZT3shrUU65BF8Ri12faD0Bekj2JPOR6Umfp4DCaLiRpYn64zEvExGkToeMvU0eadDXHLbf26ZI8Sj7p5SzZfsfqCz3veGMUkcys88QisIXTOr87lqABOCJnp5YNZ0JbCLWdKUXyl1grkj0h_rdw9qbk1lXFdQnZFjeSV_EYC65zRGOyI06vMp8Cc="
+          }
+        ]
+      },
+      {
+        "id": "2026-12-31-2",
+        "rank": 2,
+        "title": "杜卡迪合约最后一天！巴尼亚亚 Motorsport.com 专访点名马奎斯为生涯最爱宿敌：“我输了却一直在学习，遗憾未能 100% 应战”",
+        "tags": ["权威媒体", "人物深度", "阿普利亚"],
+        "team_focus": "佩科·巴尼亚亚 / 马克·马奎斯 / 杜卡迪 & 阿普利亚",
+        "summary": [
+          "今天（12 月 31 日）正是两届世界冠军佩科·巴尼亚亚（Francesco Bagnaia）与杜卡迪长约正式到期的最后一日，明天起他将以自由之身正式代表阿普利亚厂队展开 2027 新征程。就在跨年告别前夕，Motorsport.com（Rachit Thukral 采写）于 12 月 30 日刊出巴尼亚亚的年终深度访谈，聚焦他与刚刚退役的十冠王马克·马奎斯同队共事的爱恨得失。",
+          "回顾在 MotoGP 顶级组经历过的所有强敌交锋，巴尼亚亚出人意料地没有选择自己赢下的赛季对手，而是把与马奎斯并肩在杜卡迪红色车库对抗的那段岁月评为个人最喜欢的宿敌竞争：“我是那种永远渴望进步的车手，和马克之间的较量是最棒的，因为我没赢——我输了，却一直在从中不断学习。”",
+          "同时，这位在 2026 赛季苦于适应赛车而仅列年终第 9 的意大利名将也坦露了内心的意难平：他遗憾在同队期间始终没能完全吃透赛车、以 100% 的巅峰状态和马奎斯展开对攻，“但在少数几次我们真正跑出贴身肉搏的分站，那种感觉真的超级棒，我们奉献了很精彩的战斗。”"
+        ],
+        "quote": {
+          "speaker": "Francesco Bagnaia（即将告别杜卡迪转投阿普利亚，12 月 30 日 Motorsport.com 专访）",
+          "en": "I'm one of the guys that always wants to improve. And the one with Marc was the best one because I didn't win. I just lost and always [kept learning]. I could have enjoyed the fight more with him if I was feeling better on the bike. Unluckily, I struggled quite a bit to adapt to this bike and feel at my 100% fighting.",
+          "zh": "我是那种永远想要变得更好的车手。和马克之间的竞争是最棒的一段，因为那次我没有赢——我输掉了较量，但自始至终都在不断学习。如果当时我在车上感觉更好，我本可以更享受与他的对抗。遗憾的是，我在适应这台赛车并发挥出 100% 战斗力上挣扎了很久。"
+        },
+        "video_hooks": [
+          {
+            "angle": "离别时刻 / 双雄格局",
+            "title": "今天是巴尼亚亚在杜卡迪的最后一天！临走前他亲口承认：最爱的对手是马奎斯，“输给他让我学到最多”",
+            "note": "卡在 12 月 31 日合同到期的绝佳时间节点，回顾佩科从被马奎斯碾压到“诚实复盘自我”、明天正式穿起阿普利亚战袍的心理闭环。"
+          },
+          {
+            "angle": "意难平假设 / 风格对比",
+            "title": "没能以 100% 状态和马奎斯全力打完一个赛季，成了巴尼亚亚杜卡迪生涯最大遗憾？明天去阿普利亚他能找回真我吗？",
+            "note": "结合他在瓦伦西亚首测 RS-GP 后的私下微笑与近期斯特拉基尼的“心理重启方案”，展望佩科 2027 在诺阿莱重返争冠行列的可能。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Motorsport.com (巴尼亚亚谈最爱宿敌专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvs_JlzFBBM8x0hRfLDjzZBz8kMuvU8OGjRKPhD1cja3FKrpzOX7X-8O2-oK3LFyeCYACjH72yQNWEPRnwwRedkfCYqV5-fhU1AdE32WAQeyU2c-U4Puqr4bH2EvEzW8UzNNDscaoeLlm8eG-UMJjYSaCYZRz7NvJCnu6Yyoz7rQGHQ4PSJRelLLIu2OOKNRGmKQQSFbfLnY_7eRNUBfrVVb_wbaoHG761RHaFUxk="
+          },
+          {
+            "name": "PaddockNews24 (马奎斯成为最好标尺详报)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8v-HPFFPZYwDBZwzZk6u3EEAIRe-r4AJfcifu48dh4nhabk2cA9J2dUX1TWX1LFS9Kzr33udjZiksTzM56MeFJWSjg5npBbV4Xuw_69Vx5G1JXx38DdTpfjVPcZtwgcuuXLr8bEZaczvWS9EzLMMqnauv51ABjbk2LYnN55nwUEx8FtNLUIgjHp_5qing3EbUBJS8V6hjAy3R044FGvN_uT6zDZm2GCkB2lze"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-31-3",
+        "rank": 3,
+        "title": "圭多蒂（GPOne）首揭费尔南德斯转投杜卡迪幕后：最初因忠诚“当场拒绝”，但阿普利亚无厂席终成“一生一次的机会”",
+        "tags": ["转会幕后", "杜卡迪", "后续进展"],
+        "team_focus": "劳尔·费尔南德斯 / Trackhouse / 杜卡迪",
+        "summary": [
+          "马克·马奎斯突然宣布退役后，杜卡迪迅速掏出违约金从 Trackhouse 阿普利亚签下劳尔·费尔南德斯（Raúl Fernández）搭档佩德罗·阿科斯塔。Trackhouse 车队领队弗朗切斯科·圭多蒂（Francesco Guidotti）近日在 GPOne 独家专访中首次还原了这笔震动围场的跨厂挖角全过程。",
+          "圭多蒂透露，杜卡迪最初抛来橄榄枝时令整个车队与费尔南德斯本人措手不及——由于劳尔在 Trackhouse 过得很开心且身背合同，“他亲口告诉我们，杜卡迪第一次打电话时他其实拒绝了这份报价”。但冷静下来后双方都意识到，在阿普利亚厂队已被贝泽基与巴尼亚亚锁死的情况下，红车厂队空位几乎是“一生只有一次的机会（opportunity of a lifetime）”。",
+          "圭多蒂坦言，Trackhouse 完全可以选择硬卡合同强制留人，但那样等于亲手毁掉车手追逐每个MotoGP骑手梦想的机会；最终车队选择成人之美放行，并火速提拔 2026 Moto2 世界冠军曼努·冈萨雷斯顶替其席位，成就了一笔双赢的冬歇大运作。"
+        ],
+        "quote": {
+          "speaker": "Francesco Guidotti（Trackhouse 车队领队，GPOne 专访还原费尔南德斯赴杜卡迪谈判始末）",
+          "en": "Raul received that offer out of the blue; he did not go looking for it. He was approached, and it is clear he felt as though he was facing the opportunity of a lifetime. At Aprilia, with contracts in place for Bezzecchi and Bagnaia, there was no room for him in the factory team. That is every rider's objective. Still, he was happy with us. In fact, he told us that he turned down the offer when they first called.",
+          "zh": "劳尔接到那份邀约完全是天降惊喜，他并没有主动去四处找下家。是杜卡迪主动找上门来，而他显然也觉得自己正面对着一生只有一次的机会。在阿普利亚，贝泽基和巴尼亚亚已经签好了长约，厂队已经没有他的位置了——而进入厂队正是每位车手的终极目标。尽管如此，他在我们这里过得非常开心，事实上他告诉我们，对方第一次打来电话时他其实婉拒了。"
+        },
+        "video_hooks": [
+          {
+            "angle": "谈判反转 / 职场抉择",
+            "title": "杜卡迪主动打电话挖人，劳尔·费尔南德斯第一次居然拒绝了？！Trackhouse 领队揭秘天价转会背后的残酷现实",
+            "note": "围绕“忠诚拒绝 vs 一生一次的红车厂席”，点出阿普利亚厂队被贝泽基+巴尼亚亚锁死后卫星队车手的真实晋升瓶颈。"
+          },
+          {
+            "angle": "多米诺骨牌 / 三方共赢",
+            "title": "马奎斯一退役，直接改变三个人的命运！劳尔进红车、冈萨雷斯升顶级组，Trackhouse 为何敢大气放行？",
+            "note": "串联马奎斯退役→杜卡迪急招劳尔→Intact GP 放行冈萨雷斯补位 Trackhouse 的连锁转会链条，展示 2027 大洗牌的人情与商业温度。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "PaddockNews24 (引述 GPOne 圭多蒂原文)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGko1PlO8S4YdRoNLjc4BJ8r4jebe2J_Gn4vbq0DUlJ_9O0UwEv7s25yqJ41BmhAa-UJzejAJspyKZYBH5HNAu3zjQU1brIWOzmXoV6AhAufybv2YtZjNUgq7O3kovdFM_JaDlOCORk-fClozzHOmBkEcR1lLWqU_HeUKieR_VwU20wS-5uonrRM_nzgHsIMLprd6R16BkyUtKyc8UphTEm-Hd1laFCIcJ9"
+          },
+          {
+            "name": "MotoSport.com.pt (Trackhouse 放行决策详报)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqD5DE9ddbdBmuJBl16dU_32DrMJPRgYn50097hrzqBEU_i1UyeDjeM2pZa5W8ImRKANETbPYVAktq4kQSGC6UZKJ2HhZNpTIOXTciITeGYZqAk5dN4F0Q7d97dVdhUnacfjEXWRvg2XbWUN1wSqz9ZgrS5kjpaX1jBErIy9B9A0-JUOgY-eCX1JJDKLxGyeT3N1XvXXtPFwXet2JpQn8Zbuxy5RQJMQfuOk8B5APwH59wQLRanSaU"
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "王朝崛起 · 阿普利亚",
+        "title": "Crash.net 梳理阿普利亚 12 年逆袭史：从 WSBK 改装车仅拿 36 分到 2026 四将全胜终结杜卡迪 6 年霸权",
+        "detail": "Crash.net 资深记者 Peter McLaren 于 12 月 30 日推出深度长文《Aprilia RS-GP：12 个赛季从垫底到登顶》，回溯诺阿莱自 2015 年靠 WSBK 改装赛车起步全年仅取 36 个制造商积分的卑微开局，直至 2026 年由贝泽基、马丁、小椋蓝与劳尔·费尔南德斯四位车手全员摘得分站冠军、合力狂揽全围场最多的 11 场大奖赛胜利，力压杜卡迪包揽历史首座 MotoGP 制造商与车队双料世界冠军。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdJVLHn5K0lNb0hzbNx47ZDlbMeSIv2CxB6kNk-IMutyNB2GBORIkRLV4ImD037BisYtScZTBgKaUHl_y0KWCx1U-N1TN5ezqXAknUTAuOc5s9g8gs76lI7H8HgG1KSCCT299LoDZp6gmOePpFfuY1cUUNckkLeT_PsAS1U9p1mFU="
+      },
+      {
+        "category": "退役内幕 · 杜卡迪",
+        "title": "塔尔多齐披露马奎斯印尼站后累到“自己摘不下头盔”，拒绝数百万欧续约直到瓦伦西亚周四才内部摊牌",
+        "detail": "Speedweek 于 12 月 30 日刊出杜卡迪厂队领队达维德·塔尔多齐专访：尽管早在 2026 年 6 月便与马奎斯续约至 2028 年，但后者直到瓦伦西亚收官战前周四才突然通知车队退役决定，并直言“可以再跑两年赚进数百万，但钱已无法打动我，我只想过正常人的生活”；塔尔多齐还透露印尼站后马奎斯极度透支甚至摘不下头盔。同期 MotoGP.com 刊出佩德罗萨呼应采访，坦言能“隔空读懂”前队友全年忍痛控险的煎熬。",
+        "source_name": "Speedweek / Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH59HAGAEA58utLkJzkgPv2I7AWhpx6rGyQzjNxRPFfNjRFwhckNjMLjmILYxug8tjee8uZqFgl8rcEAtOhnT85-yHX6YZ6dfgdp8TqJca96Mb-vKXrAQbHxQsryxZV6To4afAIWUCcD5MXTNFIlWDnJF9vXfoQrC0b7RylcE2itoAtOfvxSdp7_3XpcgCCpsYlIchMqldCfGfjQ1tV"
+      },
+      {
+        "category": "账面战力 & 往事 · 雅马哈",
+        "title": "马丁+小椋蓝 2026 合砍 741 分领跑 2027 厂队账面榜；林·贾维斯自曝 2003 年布尔诺“钻桌底”密会签罗西",
+        "detail": "12 月 30 日外媒统计 2026 单季个人积分对比显示，雅马哈 2027 全新厂队组合豪尔赫·马丁（416 分）与小椋蓝（325 分）合计高达 741 分，高居所有明年厂队纸面战力第一；另一边，前雅马哈掌门林·贾维斯在 Speedweek 与官方播客回忆 26 年围场风云，大爆 2003 年捷克布尔诺站在流动医疗中心“Clinica Mobile”与罗西密会时，每逢其他车手进来治伤就得钻到桌布底下躲藏的传奇往事。",
+        "source_name": "AthenianRider / Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFryjy-m7CaVDFwNBjoNYAfbW7LQXExCBdpDL8NYu_sAKfkV1pUGpZouS4VlexW3Mdm5hso3F4eu2-lAxstlifWIDjljBk0LQ_JHI4XSusE2dyte_2SEBbYY3XsmNTYc28VXbgQyeVwyYITFaGCdrbkq23jU34FazJOxbWg"
+      },
+      {
+        "category": "跨年解禁 · 巴尼亚亚",
+        "title": "契约今晚到期明天正式入队！巴尼亚亚瓦伦西亚首测阿普利亚私下反馈乐观，对弯中变向与前轮沟通感颇为欣喜",
+        "detail": "随着 12 月 31 日巴尼亚亚与杜卡迪合约画上句号，GPOne 与 News.gp 聚焦佩科在瓦伦西亚首测 850cc RS-GP 后的私下情绪：尽管受雇主保密条款限制尚未公开评价，但转播镜头捕捉到他收车摘盔时露出久违笑容，内部消息称其对阿普利亚敏捷的变向响应与弯道前轮反馈十分满意，领队博诺拉正备战明天起全面解禁后的官方合体。",
+        "source_name": "GPOne / News.gp",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBaSFBqfgaFcaScEPNk5l62RvdMQwLVaPdTlUpmQqkNiVwqai2FDHbphl3oOyz333evqxVIX8l0AE-1vi_YB27y97aY48fafnOOJnm3prKaxMPdvysJ3Q-k72dIfQFXWaMnF_frNcJjZEjxBIdlDMCbajb7ssVvilpW6depcWygswNYEmUAWgoUruTAl1on-Uy"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "阿德莱德街道赛接连爆出致命工伤与“兽医挖机藏炸药纵火案”：r/motogp 强烈怀念菲利普岛",
+        "heat": "爆",
+        "summary": "随着 57 岁兽医斯潘纳企图纵火毁坏阿德莱德赛道挖机被捕拒保的新闻登上 r/motogp 首页，海外车迷一边玩起“这老哥真是个扳手（Spanner）”的谐音梗调侃极端行为，一边集体质疑自由媒体放弃经典的菲利普岛、强行在城市公园伐树办街道赛是否从一开始就是错误决策。"
+      },
+      {
+        "topic": "巴尼亚亚“输给马奎斯但一直在学”vs 塔尔多齐曝马奎斯“印尼摘不下头盔”：跨年夜车迷情绪拉满",
+        "heat": "热",
+        "summary": "年末最后一天两篇重磅专访同框刷屏社区：许多车迷对巴尼亚亚毫不避讳承认自己输给马奎斯、同时遗憾没能 100% 应战的坦诚表示敬意，也有网友感叹“连头盔都摘不下来”印证十冠王在身体彻底见底前急流勇退有多明智。"
+      },
+      {
+        "topic": "费尔南德斯“先拒杜卡迪再真香”与雅马哈 741 分新双雄：2027 大洗牌格局究竟鹿死谁手？",
+        "heat": "热",
+        "summary": "围绕圭多蒂曝出的劳尔·费尔南德斯先拒红车再接“一生一次机会”，以及统计贴列出马丁+小椋蓝 2026 合砍 741 分冠绝明年厂队，社区对 2027 年 850cc + 倍耐力新规下的四足鼎立（杜卡迪、阿普利亚、雅马哈、KTM）展开激烈投票推演。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "weekday": "周三",
     "heat_level": "中热",
