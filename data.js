@@ -3,6 +3,186 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2027-01-01",
+    "weekday": "周五",
+    "heat_level": "中热",
+    "overview": "2027 年元旦到来，MotoGP 正式迈入 850cc + 倍耐力新纪元合约生效日，围场却在跨年之际掀起商业模式激辩与人事真情告白：意大利传奇经纪人卡洛·佩尔纳特（Carlo Pernat）在 Corsedimoto 12 月 30-31 日连载专访中重炮轰击自由媒体正把 MotoGP 变成“百老汇秀场”，直斥全年 44 次发车与 2027 周五新增全员同场 15 分钟冲刺排位赛“既危险又只顾赚钱”，更爆出“马奎斯退役决定至少有 10% 源于赛事大方向跑偏”；合约层面，今日（1 月 1 日）起史上最狂 17/22 席换队新约正式生效，巴尼亚亚（阿普利亚）、夸塔拉罗（本田）、马丁/小椋蓝（雅马哈）、阿科斯塔/费尔南德斯（杜卡迪）与小马奎斯（KTM）全员换袍就位，但 2027 官方冬测总天数暴砍 25% 至仅 6 天，令转厂巨星正赛前仅剩 4 天磨合新车；本田阵营方面，施特凡·布拉德尔今日正式卸下日常试车职责履新 HRC 体育协调员，他在 Speedweek 12 月 30 日跨年长访中坦承当年对直接进厂队的马奎斯“曾心生苦涩嫉妒”，如今回首却服气“一切优待都实至名归”，该金句正在 Reddit r/motogp 持续刷屏。此外，佩德罗萨拆解“隔空读懂马奎斯隐痛”、布拉德尔剖析 Toprak 新秀季仅拿 18 分的“恶性螺旋”、Crash.net 揭晓 2026 赛季 0.041 秒最小夺冠分差榜，以及丰西·涅托谈“马丁接班”与马奎斯劝退后辈同样值得深挖。",
+    "top3": [
+      {
+        "id": "2027-01-01-1",
+        "rank": 1,
+        "title": "传奇经纪人佩尔纳特炮轰自由媒体“把 MotoGP 变成百老汇”！直斥 44 战+15 分钟冲刺排位危及安全，曝马奎斯退役 10% 因不满现状",
+        "tags": ["权威媒体", "商业博弈", "后续进展"],
+        "team_focus": "自由媒体 / 卡洛·佩尔纳特 / 2027 赛制",
+        "summary": [
+          "继 KTM 总监皮特·拜勒呼吁“别用假包装毁掉真比赛”、意媒曝出 2026 周日正赛现场流失逾 8.7 万观众之后，在围场纵横数十载的意大利传奇经纪人卡洛·佩尔纳特（Carlo Pernat）于 12 月 30 日至 31 日接受 Corsedimoto 两期深度专访，对新东家自由媒体（Liberty Media）的 2027 改革路线发起最猛烈炮火。",
+          "佩尔纳特直言自由媒体正将两轮最高殿堂异化为“一切只为办秀和赚钱的百老汇（Broadway）”，痛批 22 站双赛制带来的全年 44 次发车负荷过重，尤其点名 2027 年在周五下午增设全员同场争夺 15 分钟的冲刺赛专属排位环节“极其危险”，商业推广与媒体活动已将车手压榨成单纯的营销工具。",
+          "更引爆围场讨论的是，佩尔纳特对十冠王马克·马奎斯硬刚赛事商业化的立场表达高度钦佩（赞其曾派他人代跑卡丁车娱乐赛），甚至语出惊人地判断：“我认为马奎斯最终选择退役的决定中，有 10% 也源于如今 MotoGP 的发展方向。”"
+        ],
+        "quote": {
+          "speaker": "Carlo Pernat（意大利传奇 MotoGP 经纪人，12 月 30-31 日 Corsedimoto 跨年专访）",
+          "en": "It's a bad direction, not the one real motorcycle racing should be taking. With Liberty Media, everything becomes Broadway: the focus is on putting on a show and making money. You can't have 44 starts, and you can't add a qualifying session for the Sprint with every rider on track for 15 minutes—it could be dangerous... I think 10% of his decision to retire was also down to the direction MotoGP has taken.",
+          "zh": "这是一个糟糕的方向，绝不是真正的摩托车赛事该走的路。有了自由媒体之后，一切都变成了百老汇：重心全放在办秀和赚钱上。你不能安排一年 44 次发车，更不能再加一场让所有车手同时在赛道上拼 15 分钟的冲刺排位赛——那会非常危险……我认为马奎斯选择退役的决定里，有 10% 也跟如今 MotoGP 的发展方向有关。"
+        },
+        "video_hooks": [
+          {
+            "angle": "大佬撕破脸 / 退役内幕",
+            "title": "把 MotoGP 搞成百老汇？传奇经纪人怒喷自由媒体只顾赚钱，更曝马奎斯退役 10% 是被新赛制逼的！",
+            "note": "用“百老汇秀场”与“10% 退役诱因”两个极具传播力的爆点切入，把佩尔纳特、拜勒、小马奎斯的发声连成“围场元老与车手联合反抗 F1 化”的完整叙事线。"
+          },
+          {
+            "angle": "安全警报 / 赛制拆解",
+            "title": "一年 44 次发车+周五 15 分钟全员大乱斗排位！2027 新赛制还没开跑，为何意大利大佬先喊“会出大事”？",
+            "note": "科普 2027 周末新时间表（取消周日热身赛、周五下午新增冲刺排位、周六 16:00 冲刺、周日 15:00 正赛），客观分析赛程压缩后的拥堵与摔车隐患。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Corsedimoto (佩尔纳特跨年专访全文)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU4nlTXUuulQsUX8pmH-dYvvzVpHv8e5DPRL-4zcRAijaoq0SnvdNJ3uaVod74TjvhBNfGXNmwNsbRL9NguXM93l0hcQQBy_MTKsUPDniQPFccjY7O1FeBJgXCXhd12tHkZEx9wl7RPZJv-61Kh39jTbJtaXw2MoWqJaGYKR3XKm7yv22B-Vbe79I1Xp60OBX_w3UMhQ6AcU61z9P2ZuYKnPLzBPIL0Le9FJ-vfjzh7ss="
+          },
+          {
+            "name": "PaddockNews24 (44 战与安全争议精编)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ66-CwWR2Il66-8O9VUUB8ZI0sJKjMgy5oM5Ey8irpQnRLL0oOTAQS9e9asiD9-QKfs6keUMblskHP2-Mnbw0xHq5vEh0MTYLfb7UQ8b_5zejFCTI693uvFwmcgFX7ZY-3gdTfrhnQlFbLQtW4oLpU9W5ENRDTNj5DCdBTWcF9D56cK-cm02OcnfTwnBWflmHuvqC"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-01-2",
+        "rank": 2,
+        "title": "2027 元旦换队新约今日正式生效！17 席大洗牌叠加冬测暴砍 25%，巴尼亚亚与夸塔拉罗开季前仅剩 4 天磨合期",
+        "tags": ["元旦节点", "转会博弈", "后续进展"],
+        "team_focus": "巴尼亚亚 / 夸塔拉罗 / 2027 五大厂队",
+        "summary": [
+          "随着日历翻至 2027 年 1 月 1 日，MotoGP 史上最剧烈的车手转会契约今天起在法律与品牌层面全面生效：22 个正赛席位中有 17 席改换门庭或车队重组，佩科·巴尼亚亚正式从杜卡迪转籍阿普利亚厂队（长约至 2030 年）搭档贝泽基，法比奥·夸塔拉罗告别雅马哈披上本田 HRC 战袍搭档莫雷拉，豪尔赫·马丁与小椋蓝入主雅马哈厂队，佩德罗·阿科斯塔与劳尔·费尔南德斯接管杜卡迪红车，阿莱克斯·马奎斯则正式加盟红牛 KTM 厂队。",
+          "然而，所有转厂巨星今天迎来的并非充裕的磨合蜜月，而是一场史无前例的“极限压缩大考”——MotoGP 2027 季前官方集体测试总天数由往年的 8 天暴砍 25% 缩水至仅 6 天，其中 1 月 29-30 日为期两天的雪邦 Shakedown 仅向试车手及曼努·冈萨雷斯等新秀开放。",
+          "这意味着包括巴尼亚亚、夸塔拉罗、马丁与阿科斯塔在内的现役主力车手，全季揭幕前仅拥有 4 天正式公开测试时间（1 月 31 日-2 月 1 日雪邦两天 + 2 月 6 日-7 日泰国武里南两天），就必须在全新 850cc 引擎、取消高度装置与倍耐力新胎的全新规则下直面泰国揭幕战。"
+        ],
+        "quote": {
+          "speaker": "MotoGP 2027 官方季前日程与转会生效节点梳理（MotoGP.com / 懂球帝 / Crash.net）",
+          "en": "Total collective pre-season testing days drop by 25% from eight down to six in 2027, leaving regular race riders—including factory switchers Francesco Bagnaia and Fabio Quartararo—with only four official test days across Sepang and Buriram.",
+          "zh": "2027 赛季季前集体测试总天数由 8 天削减 25% 降至 6 天，包括跨厂转投阿普利亚的巴尼亚亚与转投本田的夸塔拉罗在内，常规正赛车手在雪邦与武里南合计仅剩 4 天正式测试机会。"
+        },
+        "video_hooks": [
+          {
+            "angle": "元旦盘点 / 换装大考",
+            "title": "今天 1 月 1 日！MotoGP 史上最狂换队合约正式生效，但冬测砍到只剩 4 天，巴尼亚亚和夸塔拉罗慌不慌？",
+            "note": "卡在 2027 年第一天做“新东家正式打卡”选题：用五大厂队新阵容图卡开场，紧接抛出“25% 测试缩水+仅剩 4 天磨合 850cc+倍耐力”的残酷赛前条件。"
+          },
+          {
+            "angle": "一月时间线 / 悬念预告",
+            "title": "距离新赛季首声引擎轰鸣还有 28 天！从 1 月 17 日威尼斯、18 日杜卡迪双发布到 29 日雪邦，一月追更日历一次看全！",
+            "note": "替车迷梳理 2027 年 1 月关键节点：1.1 合约解禁 → 1.17 格雷西尼 → 1.18 杜卡迪新品（阿科斯塔+费尔南德斯首秀）→ 1.29 雪邦 Shakedown → 1.31 巨星同框。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "MotoGP.com (2027 雪邦与武里南冬测日程)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy2CFit7rsic3FzRjvQWhJSguqjn8NiXSr-ZWV2WNKPhY2mRRXLXYaV2S1BW9N7m4PWBMhAH0RUdojX-FEdZGVRPICIbRGJ9eK80e8b-i6cOnGSri2jXi2vZlD1_U5hUZiQziysSxp4g9XQ452DTrBrucFNg5tTnb6H_ckqttAriSBW69r2mVzW8hk1k0="
+          },
+          {
+            "name": "The Race (17/22 车手大洗牌全景)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcMvcCIrZEMw82cTD1eRGaCvSIyYVAciG6fnSwQZq9gcrciRADmZKA45vlYhpFCoD7j-dvLuYtp2qYAvaZMv3UsCT2QMNXarcCeRxzpvrCY160KnA3ooKxEVsE7kcY9Z-kDcQI__sPmPTf3YQKuXZx9QIQjG1hO9a7oOJtH6qn"
+          },
+          {
+            "name": "懂球帝 (测试天数暴砍 25% 解析)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9HdsQP9NcP71sgvq0zVs5WaMyeLD0zOuzPuL2if7Y_65gPQjkTq68sdGkb16uS0w7VTxt9UBAV36nR4wTTLNSXJGMgfIJx2Fs_w-7oIg1M1JiLs3w8Pd89ypDiA=="
+          }
+        ]
+      },
+      {
+        "id": "2027-01-01-3",
+        "rank": 3,
+        "title": "布拉德尔今日正式履新 HRC 体育协调员！Speedweek 跨年自爆当年“极度嫉妒马奎斯”：“曾彼此避而不见，如今回头看他配得上一切”",
+        "tags": ["权威媒体", "本田", "后续进展"],
+        "team_focus": "本田 HRC / 施特凡·布拉德尔 / 马克·马奎斯",
+        "summary": [
+          "2027 年 1 月 1 日，德国名将施特凡·布拉德尔（Stefan Bradl）正式告别长期担任的本田试车手与 ServusTV 电视评论员身份，正式出任本田 HRC 体育协调员（HRC Sporting Coordinator），在赛道边直接辅佐新加盟的法比奥·夸塔拉罗与迪奥戈·莫雷拉征战 850cc 新周期。",
+          "就在正式履新前夕，Speedweek 于 12 月 30 日刊出布拉德尔的深度坦白局专访，其关于“与马克·马奎斯多年恩怨蜕变”的真情流露迅速冲上 Reddit r/motogp 热议。布拉德尔毫不讳言 2011 年 Moto2 争冠及 2013 年升入顶级组初期，自己对马奎斯“充满了苦涩的嫉妒（bitterly jealous）”——当年他刚以 Moto2 世界冠军身份却只能去 LCR 卫星队，而马奎斯不仅获规则豁免直通本田厂队，“似乎一切最好的资源永远都为他安排妥当”，两人当时甚至互不正眼看、刻意避开彼此。",
+          "然而随后多年在本田测试团队贴身共事，彻底扭转了布拉德尔的认知；随着马奎斯在 2026 年夺下第十冠后挂靴，布拉德尔感慨当年那段心理反差“极其触动人心”，并公开平反：“今天我可以坦然地说，本田当年为他做的一切都是完全合理的，因为他是这项运动史上最伟大的车手。”"
+        ],
+        "quote": {
+          "speaker": "Stefan Bradl（1 月 1 日正式履新 HRC 体育协调员，12 月 30 日 Speedweek 独家专访）",
+          "en": "When I was battling him for a championship, we had no relationship because we were rivals... I was bitterly jealous of him because he was incredibly fast and successful, and everything was always arranged for him. Today I can say that everything they did for him was justified, because he was the best this sport has ever seen.",
+          "zh": "当我当年和他争夺总冠军时，我们之间根本没有交情，因为我们是死敌……我曾对他充满苦涩的嫉妒，因为他快得不可思议、成功得不可思议，而且仿佛所有一切永远都为他安排好了。但今天我可以说，他们当年为他做的一切都是合情合理的，因为他是这项运动有史以来见过的最佳车手。"
+        },
+        "video_hooks": [
+          {
+            "angle": "人性真实 / 宿敌和解",
+            "title": "当年嫉妒到正眼都不看他，今天却说“他配得上一切特权”！布拉德尔 1 月 1 日接管本田前，说出最戳心大实话",
+            "note": "从 2011 Moto2 冠军只能去卫星队 vs 2013 马奎斯破格直通厂队的微妙心结切入，讲述体育竞技里最难得的“对手变战友、嫉妒变敬意”。"
+          },
+          {
+            "angle": "角色卡点 / 本田新政",
+            "title": "从“最恨本田偏心马奎斯”的人，变成今天帮夸塔拉罗传话的协调官！布拉德尔能治好 HRC 的沟通老毛病吗？",
+            "note": "呼应布拉德尔今天（1 月 1 日）正式上任 HRC 体育协调员，分析他如何吸取当年卫星队与厂队沟通鸿沟的教训，服务 2027 夸塔拉罗+莫雷拉组合。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Speedweek (布拉德尔坦承嫉妒马奎斯专访)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE51qdiAiyfddfuRJ-HuaYbeqjdyFhQY3nPCTumL86S0f_XkD4OWiLZ2bqv_XJWl9DaITshm7R3jxVpjX6uAbuFQ5AHbLC1MeYuS2pkRctRuAU1L4O31CRKJU0SHkvEAQAr9BZ8hgybs9429SxoicECIK1xGfW9L2_LrPTMl9tk5ULuYtqEBhTeRni2Jw=="
+          },
+          {
+            "name": "Reddit r/motogp (布拉德尔金句热议贴)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlkeX_PfBtD5xlBt2xkRZOpiEeFCqsSWdjppd82uKq5m7SzSL42rcGnVD5ooRjerqySe7i7D1ZT-1D95dJwVNdda0mMRbdlktI5QblVj7k6bL52NGNQNGV9cU="
+          },
+          {
+            "name": "MotoGP.com (布拉德尔出任 HRC 体育协调员)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaHi7sFHklBcATQL9OEAwpVzO0NQMxGSYjSEa3BiYik2MiPUdBseGpbSH3u9x6Tqu6hF2fi6-jwPeTPzuCpscsrwWKg_lHUkZRVkbuNQdWNarUdWphZWShpsILZVVpDmIOwQtzHNF53ZGZbs8ZiFxnSqD63dJJh06au6lpDTQ8C6RLi3QrpjX4CxTzWd2kEd6cRIPJ1vcoTdMcN5Wvz2wm"
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "人物深度 · 丹尼·佩德罗萨",
+        "title": "佩德罗萨 Crash.net（12 月 30 日）剖白“隔空读懂马奎斯隐痛”：带伤不敢拼到 100%，全因无畏新秀正在猛冲",
+        "detail": "Crash.net 于 12 月 30 日刊出 KTM 传奇试车手丹尼·佩德罗萨对前队友马奎斯十冠加冕即退役的完整剖析：他坦言“惊讶于刚夺冠就退出，却又一点不惊讶，因为我能隔空读出他一整年在身体状态上的苦苦支撑”。结合自身伤病经历，佩德罗萨指出带伤作战时车手不得不在“保持竞争力”与“绝不能发挥 100% 否则风险过高”之间走钢丝，面对毫无畏惧、全油门冲杀的年轻一代，这种身心拉扯极其煎熬。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCOX2PSh8pHOtc_vLt2DurILONQSu-999H8mnpy-Oq_Ws7Pdn6kpEa9VJFTJbMLkTK3mK7GBDUtO9IOXcUUqPYnlUgoW-M_9NAvBHri-vGNAGOmNgtnZ_YgLxk0R33D81cNZjLmADM2gwW2qvzTrue5OOWqEXShlPWRJp1iit4G5SmFkQ3q8Fpn12JH0bRADctua5m16I71nZtWdP7gkdcCyinGOas9p-V6ncL"
+      },
+      {
+        "category": "跨界焦点 · Toprak / 雅马哈",
+        "title": "布拉德尔剖析 Toprak 18 分新秀磨难：“差几个百分点就坠入恶性螺旋”；米兰韧带手术顺利瞄准雪邦复出",
+        "detail": "针对三届 WSBK 世界冠军 Toprak Razgatlioglu 2026 年 MotoGP 首季仅取 18 分位列第 22 名、10 月 10 日印尼站高抛肩脱臼并在米兰接受韧带重建手术的坎坷处子季，布拉德尔向 Speedweek 与 Corsedimoto 剖析称：“车手与赛车只要偏离几个百分点就会立刻掉队，舆论质疑与负面效应叠加，很快会把人拖进非常令人不适的恶性螺旋。”目前 Toprak 复健扫描良好，正冲刺 1 月底雪邦复出测试其熟悉的倍耐力新胎+850cc 雅马哈。",
+        "source_name": "Corsedimoto / Speedweek",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPqLioPmReQ8FXiEwFzqU1fhBoXpK3uKG5gchk0VMv9G4xkCdds5QAmFfDHTOuO3WnZW6oKwvWZe9UNuZZqAcWRaEyutaTZltsMeI9lS-0QKkeIpLNVOmJXte3Jlfqh25Xs94lMKHU-pChic7j6LUI00jQGelMe6eewu3w9HedEgp7fwVwcnCT8ibfySFHFSRCjMZuEjrwxoz1LrL1pUZTk_lLuoREY1PyTXrKPtxIz3_kw2gRWt7i"
+      },
+      {
+        "category": "数据复盘 · Crash.net",
+        "title": "Crash.net 跨年盘点 2026 全年 43 战分差榜：加泰冲刺赛 0.041 秒险胜封王，前七贴身绝杀全数来自冲刺赛",
+        "detail": "Crash.net 于 12 月 31 日发布 2026 赛季全部 43 场大奖赛与冲刺赛的冠亚军分差总排名：全季最惊险一役定格在加泰罗尼亚冲刺赛，阿莱克斯·马奎斯以区区 0.041 秒微弱优势绝杀佩德罗·阿科斯塔；全季前七小分差比赛无一例外全由半程冲刺赛包揽（均在 0.37 秒以内），共有 14 场比赛分差小于 0.9 秒；反观最大胜差则由马可·贝泽基在波尔蒂芒湿地冲刺赛以 8.378 秒狂胜缔造，拉高了全季 1.838 秒的平均胜差。",
+        "source_name": "Crash.net",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_PAIjpzqWjHys6gWMODPw65cUWjHev11XKt8oi3ImCGtZYeX_I0NLtxAKUQkHXpBMr8WF_rhrdrM7V-afyWju6qkgq13fI5D80rzeXO4rCeIIwPjo8IYevfOLYStvbWBpV6uThTOGvw0AyFCKJ3PkWFi2TSZ3oEmYgUYbodGZfwLr20ozUdsKE-VznVlig3CxBwM0_AIDDp6oaC_95NGq72da-xuuYEzT"
+      },
+      {
+        "category": "接班与警示 · 马丁 / 马奎斯",
+        "title": "丰西·涅托：马丁能否接班马奎斯全看雅马哈；马奎斯年末吐真言“不会鼓励自己孩子去跑摩托车赛”",
+        "detail": "PaddockNews24 于 12 月 30 日引述丰西·涅托观点指出，随着马奎斯退役、850cc 新规上线，豪尔赫·马丁具备接过头牌大旗的实力，但一切关键全看雅马哈能否交出争冠战车；另一边，马奎斯在 Estrella Galicia 0,0 年终长访中吐露退役心境，坦言这项运动在身体与精神上承受的痛苦过于残酷，甚至直言“将来不会鼓励自己的孩子投身摩托车赛车”，并再度警告过度膨胀的现代赛历正在透支车手职业寿命。",
+        "source_name": "PA Media / PaddockNews24",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOC8sO1YWbUC0lHUMr6_AfZG4DiFGsrBe9K0GyYpuEIgljUVMXZ-lA3YvuRNArwpfQN8f0PLVqmlZG99KcCwEPjXKJU8a3X7tY1Uk4bqUX_7JdM53PgTMrJYC76c4u9cM_w8Iq-ecji_LNHJ7_L0__ijFMnjWOx72TGVnltUqttnGY0Fm2cv5j8Lp0qoHcwprrILzi8Y8yGb45MEn2ur0AHfqQKP-Hn4RmHUE8dvS2OwOnilR4tED9armFcw84QR2vAXAe"
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "布拉德尔承认曾对马奎斯“苦涩嫉妒”引爆 r/motogp：从 2013 年偏心争议到发自内心的致敬",
+        "heat": "爆",
+        "summary": "Speedweek 专访金句登上社区首页后，车迷纷纷称赞布拉德尔极为罕见的坦诚，不少老粉翻出 2013 年取消“新秀禁直通厂队”条款的陈年往事，感叹曾经的竞争对手最终用十年试车手生涯陪他走完巅峰，堪称围场最真实的时代注脚。"
+      },
+      {
+        "topic": "2027 元旦换队契约全面生效 + 冬测砍到只剩 4 天：巴尼亚亚与夸塔拉罗谁适应更快？",
+        "heat": "热",
+        "summary": "恰逢 1 月 1 日合约正式切换，社区围绕“仅剩 4 天官方测试”展开热议：多数车迷看好阿普利亚 RS-GP26 底子成熟且佩科已跑过瓦伦西亚首测，认为他比押宝雅马哈的马丁和重造本田的夸塔拉罗更快进入节奏。"
+      },
+      {
+        "topic": "佩尔纳特痛批自由媒体“百老汇化”+ 15 分钟全员冲刺排位风险：车迷站队元老派呼吁安全优先",
+        "heat": "热",
+        "summary": "继拜勒之后佩尔纳特把矛头直指 44 战与 15 分钟全员排位的安全隐患，还把马奎斯退役与之挂钩，Reddit 高赞评论普遍支持“商业包装绝不能凌驾于车手安危与纯正比赛之上”。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "weekday": "周四",
     "heat_level": "高热",
