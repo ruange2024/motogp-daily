@@ -3,6 +3,186 @@
 window.MOTOGP_REPORTS = [
   // __NEW_REPORT_MARKER__
   {
+    "date": "2027-01-02",
+    "weekday": "周六",
+    "heat_level": "中热",
+    "overview": "2027 年第二天，新年刚启便迎来厂队纪律重锤、老牌卫星队商业震荡与权威深度技术剖析三重看点：本田 HRC 于 1 月 1 日合约正式生效日打破沉默，就巴西新星迪奥戈·莫雷拉平安夜在西班牙莱里达撞损多辆停放车辆且酒精呼气测试超标事件发表官方声明，直斥酒后驾驶“完全不可接受”，确认已向莫雷拉发出正式书面警告并要求整改，且明确表示待审阅警方正式调查报告后仍不排除追加纪律处分——这令本将作为本土主角领衔 2 月里约热内卢赛季启动仪式的莫雷拉身背沉重压力；商业版图方面，瓦伦蒂诺·罗西麾下车队在跨年节点正式将冠名赞助商“印尼国家石油（Pertamina Enduro）”从队名与数字渠道抹去，启用经典黑底荧光黄配色及“VR | 46”竖线分隔全新队徽，暂以“VR46 MotoGP Team”名义开启阿尔德格尔与布莱加的 2027 赛季，而印尼国企管理层仍在评估赞助回报、双方去留悬而未决；权威媒体视角下，资深名记马特·奥克斯利在《Motor Sport Magazine》1 月 1 日重磅撰文《2027 一切都将不再相同》，犀利点出“几乎全围场车手新年醒来都觉得今年能夺冠”，并深度拆解 850cc 引擎+取消高度装置+削减前部下压力将如何让翘头控制、油门细腻度与后刹基本功重新决定世界冠军归属。此外，MotoGP 1 月 1 日正式开启 2 月 18-21 日里约博塔弗戈海滩赛季启动秀预注册、Trackhouse 阿普利亚官宣 1 月 14 日率先领衔五厂十队发布潮，以及夸塔拉罗仍在雅马哈效力时便暗中协同大 E 微调本田 RC214V 人机工程的幕后细节同样不容错过。",
+    "top3": [
+      {
+        "id": "2027-01-02-1",
+        "rank": 1,
+        "title": "本田 HRC 元旦正式发声明重锤警告莫雷拉！直斥酒驾“不可接受”，待阅警方报告后不排除追加处分",
+        "tags": ["后续进展", "本田", "突发事件"],
+        "team_focus": "本田 HRC / 迪奥戈·莫雷拉 / 2027 新阵容",
+        "summary": [
+          "就在迪奥戈·莫雷拉（Diogo Moreira）正式从 LCR 卫星队升格为本田 HRC 厂队正赛车手的合同生效日（2027 年 1 月 1 日），HRC 打破了自平安夜以来的沉默，正式就其在西班牙莱里达（Lleida）市中心 Rambla d'Aragó 发生的涉酒驾多车碰撞事故发布强硬官方声明。",
+          "回顾此前经过，莫雷拉于 12 月 24 日晚近 21 时驾车撞击他车并波及路边约半打停放车辆（无人员伤亡，也未被拘捕），现场酒精呼气测试读数落于 0.25 mg/l 至 0.40 mg/l 之间，按西班牙交通法规构成行政违法（罚款 500 欧元并扣 4 分），其本人已于 12 月 27 日在社媒致歉称“没有任何借口”。",
+          "本田 HRC 在 1 月 1 日最新声明中强调“道路安全是本田根本核心价值观，酒驾完全不可接受”，证实已向莫雷拉发出正式警告并要求采取防重犯措施，更罕见保留追责空间——明确将在审阅官方警方调查报告后决定是否采取进一步纪律制裁。考虑到莫雷拉原定作为巴西本土偶像在 2 月里约启动秀和 4 月戈亚尼亚大奖赛扛起东道主大旗，这一警告无疑给其厂队首秀蒙上严厉监管阴影。"
+        ],
+        "quote": {
+          "speaker": "本田 HRC 官方声明（2027 年 1 月 1 日，Motorsport.com / The Race / Crash.net 联合报道）",
+          "en": "HRC deeply regrets the traffic incident involving Diogo Moreira on 24 December 2026. Road safety is a fundamental value of Honda, and driving under the influence of alcohol is unacceptable. HRC has already issued a formal warning to the rider and requested measures to prevent any recurrence. We will determine whether any further action is necessary after reviewing the findings of the official police report.",
+          "zh": "HRC 对 2026 年 12 月 24 日涉及迪奥戈·莫雷拉的交通事故深表遗憾。道路安全是本田的根本核心价值观，酒后驾驶是完全不可接受的。HRC 已向该车手发出正式警告，并要求其采取措施防止类似事件再次发生。我们将在审阅警方正式调查报告后，决定是否有必要采取进一步处分措施。"
+        },
+        "video_hooks": [
+          {
+            "angle": "厂队立威 / 危机公关",
+            "title": "升进本田厂队第一天先收一纸正式警告！HRC 硬刚新星莫雷拉酒驾风波，警方报告出来还要罚？",
+            "note": "卡在 1 月 1 日合同生效当天发表声明的时间点极有戏剧性，拆解日系大厂对车手场外合规的零容忍底线与莫雷拉面临的舆论危机。"
+          },
+          {
+            "angle": "本土英雄考题 / 里约悬念",
+            "title": "2 月里约热内卢刚要办赛季盛典，巴西新星却先把名声搞砸了？莫雷拉还能当好本田 850cc 的东道主门面吗？",
+            "note": "把本田书面警告与昨日官宣的里约博塔弗戈海滩赛季启动秀、4 月巴西戈亚尼亚分站串联，反差张力拉满。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Motorsport.com (HRC 元旦官方声明全文)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEztA2HFXpZcp3z67wfgJ2bblpB5EaXHi-0DUKNHelfsh7mPlwZZ2BdAhxM0P89fKoqXeGEOAvf_3isAtNmrX0wR5yFELroRoU71klYmVg_wSQH8208KjwKLB1yJyLumJnF6s25DsHrG8iH8j88TpLIBLT-kU6pc_hzK5iRwl5QH6xQ2Js1V0m6poy6Sbir5i6BFroCYpdXydSh6KpjYuPr7KoZZxKuJ6twJHs0itbBTvQjO0eaf3VxIYR6Tg=="
+          },
+          {
+            "name": "The Race (事件与行政处罚细节)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHz-7O1it4odNvcui81n8bZ36YTZvD0djtkEQQy5yONavQ8XWUU7d0MkgxcAlgcu6qIZpVNA5JkugAJnGBGzEnoP0EtMeThZ_UTL9Entyx0vHqGiG3fIONpxG_iQpNrLMF5Q8rWJuyagCCQZpkCuf0q70mKwKVxnjr1ZBbsLereFpmZl51jxaipIAimwfvzua5qjyt9Gp2"
+          },
+          {
+            "name": "Crash.net (本田追责表态)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOjjuu5kT4h41S6BgpDQ0Q1_iOGezNtW3b1KdT2w5xJdl3Z1KwL0BmUsEDpLJCBJvI71j8lrkkWuAb5L77fagOYW_PbLLfj7dbiNRQWoC3h1xr0eKw8PXP4A1fpk8NFTTmOJYvm8kasJPxm2loz4mzWDTPDKq1ATvevXhQx3MBTX3v2hPna8PkP2qbEBbhunwmSrP3P2j9_JGXX8Y5uJsTtWAmkNzGKsChWQ=="
+          },
+          {
+            "name": "Reddit r/motogp (车迷问责热议)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB1arOdQfDTIsfRbNn2-phY7w2j3ldW6dVTHUKy3_uVB0cWH7zru6Be6B-MvmTbzLMAIXSfTWhUXMgMbGhEDlKDFIJnfDdtSJ1q0dlSGAC4-GJZuvReT1XlBSHtuuaGyIKG6_xYyUmqB3Y-AdlFz4_F3zVr0O1vwYiFjIf9P5A8jgaP4AvUiX-z2QM6OL5orubJivt"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-2",
+        "rank": 2,
+        "title": "罗西 VR46 车队跨年撤下冠名金主印尼国家石油！启用黑黄经典新徽标改回“VR46 MotoGP Team”，亿元合作续约悬而未决",
+        "tags": ["商业震荡", "杜卡迪系", "VR46"],
+        "team_focus": "VR46 车队 / 印尼国家石油 / 阿尔德格尔 & 布莱加",
+        "summary": [
+          "随着 2027 年日历翻页，瓦伦蒂诺·罗西旗下的塔武利亚（Tavullia）车队迎来重磅品牌变动：Corsedimoto 与 PaddockNews24 于 2027 年初披露，车队已在官方名称与全平台数字渠道中正式移除自 2024 年起合作的冠名商“Pertamina Enduro（印尼国家石油）”，暂更名为更加精简的“VR46 MotoGP Team”。",
+          "同步亮相的全新视觉标识彻底回归罗西个人最具辨识度的经典美学——主色调由过往白红荧光黄重塑为高对比度的纯黑与荧光黄（black and fluorescent yellow），全新队徽将字母“VR”与“46”置于黑色矩形框内、以一条简洁竖线分隔，标志着车队带着费尔明·阿尔德格尔与 WSBK 转战而来的尼科洛·布莱加正式步入 850cc 新纪元。",
+          "商业层面耐人寻味的是，PT Pertamina Lubricants 与 VR46 原定的三年冠名长约已于 2026 年底到期，但截至目前双方均未发布正式“分手”或“续约”官宣；印尼媒体此前披露这家国有能源巨头管理层仍在评估 MotoGP 投入回报率（ROI），令 VR46 究竟是等待新金主压哨冠名还是暂时以纯正罗西厂牌独立征战成为冬歇新悬念。"
+        ],
+        "quote": {
+          "speaker": "PaddockNews24 / Corsedimoto（2027 年初 VR46 车队品牌焕新与冠名合约动向报道）",
+          "en": "The initial three-year title sponsorship agreement between PT Pertamina Lubricants and the VR46 team concluded at the end of 2026. The squad has dropped Pertamina Enduro from its official name and digital channels, reverting to VR46 MotoGP Team with a new black-and-fluorescent-yellow logo while Pertamina's management evaluates the return on its MotoGP investment.",
+          "zh": "PT 印尼国家石油润滑油公司与 VR46 车队最初签订的三年冠名赞助协议已于 2026 年底到期。该车队已从官方名称及数字渠道中撤下 Pertamina Enduro 字样，回归“VR46 MotoGP Team”并启用全新黑底荧光黄队徽，而印尼国油管理层仍在评估其 MotoGP 投资回报，未来合作前景尚待确认。"
+        },
+        "video_hooks": [
+          {
+            "angle": "金主撤退？ / 品牌回归",
+            "title": "跨年夜连夜改名换标！罗西 VR46 车队抹去冠名商 Pertamina，荧光黄+纯黑战袍要单飞还是等新金主？",
+            "note": "对比过去三年花哨的印尼国油白红荧光黄配色与 2027 黑黄极简“VR | 46”新徽标，讲清 3 年合约到期背后亚洲国企赞助审查的商业现实。"
+          },
+          {
+            "angle": "新生代战力 / 卫星队洗牌",
+            "title": "冠名商悬而未决，但阵容直接拉满！阿尔德格尔+布莱加组杜卡迪卫星最强青春风暴，VR46 今年能抢多少分？",
+            "note": "结合原班人马迪吉安南托尼奥赴 KTM、莫比德利离队后，VR46 以杜卡迪厂支身份押宝两位新生代尖兵的全新竞技格局。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Corsedimoto (VR46 跨年更名与商业背景)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-6Wge24KtNwpd-fegDoMbNHvVH-u4OgExOxaU05nfdIIlOPhYhbbv_wPtwrx8SyEnObIGiQxcSxuH2y_ZKnn3hgTZYfw6AH43A8WxE77heqxL0eFe77BrXU2ncHSq7NaEuPcGRAhaMC4pbId12PL_d3xFWiZCWdgfQZliWyOwZoJLMhIj0_MV-sukjOUhFBov4X87nU_fPV9asDk="
+          },
+          {
+            "name": "PaddockNews24 (三年约满与新队徽细节)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWYMm8z4nkgdqnw4_yrGsXxneaz8ZOkAfCEI-DbDgdGHQhMJIlXp2u22lWJC_vI5OJWLV8oIYcz09k8Xe2ANxRpzpNv2QzU8dLBShFN0JbtYHFZxblogC36Kyljb8-CkAlSJF7t7RJ5LvoRuJPD9qqQsx7p2rHZHxMQFrTK63Ah3tgh5rLNOjxqwGpDlzc9lZ1vG-U3woEfFLt_qQif_uIjtbqlrXlO33ZxsOUDQ=="
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-3",
+        "rank": 3,
+        "title": "权威名记奥克斯利元旦长文《2027 一切都将不再相同》：近乎全围场醒来都觉“我能夺冠”，去高度装置让翘头与后刹基本功重掌比赛",
+        "tags": ["权威媒体", "2027 新规", "技术解读"],
+        "team_focus": "2027 850cc 技术革命 / 全围场争冠格局",
+        "summary": [
+          "针对 2027 年 1 月 1 日正式启幕的 MotoGP 历史级大改制，英国权威赛车记者马特·奥克斯利（Mat Oxley）昨日在《Motor Sport Magazine》发表开年深度专栏《“2027 一切都将不再相同！”——奥克斯利前瞻新赛季》，从竞技心理与机械物理两层深度定义“零号元年”。",
+          "奥克斯利一针见血指出，在过去十年甚至十五年里，围场始终笼罩在马克·马奎斯的绝对统治阴影之下；如今随着十冠王挂靴隐退、850cc 与倍耐力新胎全面洗牌，且 22 位车手中仅有区区 3 人留守原车队（其余全员换队或重组），2027 年 1 月 1 日清晨几乎半数甚至绝大多数正式车手醒来时脑海中都会涌起同一个念头——“今年我也能成为世界冠军！”。",
+          "在骑行技术层面，奥克斯利结合工程变革拆解为何新赛季将大幅回归“车手肉身控车”：排量降至 850cc、前部空力下压力大幅削减以及车身高度调节装置（ride-height devices）遭彻底禁用，将令战车重新变得极易发生前轮抬升（wheelies）；车手无法再靠一键锁死后避震实现无脑全油出弯，而必须像前空力时代那样靠右手细腻油门控制、脚踩后刹压制抬头以及大幅将身体前移压住车头，纯粹驾驶技术差距将被无限放大。"
+        ],
+        "quote": {
+          "speaker": "Mat Oxley（英国权威 MotoGP 记者，2027 年 1 月 1 日《Motor Sport Magazine》开年专题）",
+          "en": "Most of the MotoGP grid will be waking up this morning – January 1, 2027 – thinking, \"I can be world champion this year!\" That didn't happen last year, or the year before that. Nothing will be the same in 2027. Right now MotoGP's technical landscape is undergoing its biggest-ever change, while only three of 22 riders continue with the same teams, another first, and the rider that's towered over the championship for the last decade and a half is gone.",
+          "zh": "今天早晨——2027 年 1 月 1 日——发车格上的大多数车手醒来时都会想着：“今年我就能拿世界冠军！”这在去年、甚至前年都不可能发生。2027 年一切都将不再相同。眼下 MotoGP 的技术版图正经历史上最大巨变，22 名车手中只有 3 人留守原队，这同样是史无前例；而过去十五年来一直高踞这项运动之巅的那位车手，也已经离开了。"
+        },
+        "video_hooks": [
+          {
+            "angle": "技术硬核 / 回归本质",
+            "title": "没有马奎斯+砍掉高度装置！权威名记详解 2027 怎么骑：谁右手油门细腻、谁敢踩后刹压翘头，谁就是新王！",
+            "note": "用奥克斯利“油门控制+后刹控抬头+身体压车头”三板斧，通俗科普为什么 2027 取消一键趴地装置后，老派纯粹技术流车手会迎来春天。"
+          },
+          {
+            "angle": "群雄逐鹿 / 悬念开篇",
+            "title": "22 个人只有 3 个没换队！为什么说 2027 是 MotoGP 史上最乱、也最刺激的“全员夺冠元年”？",
+            "note": "用“22 选 3 留守”+“几乎全员醒来都觉得自己能夺冠”做新年开篇金句，串联阿科斯塔、巴尼亚亚、夸塔拉罗、马丁与贝泽基的五强混战。"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Motor Sport Magazine (奥克斯利 1 月 1 日全文)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjUIkuGv8aWzKGS4jh0TIMO4FeNF7okxIiO9aSYzIgHmiQNMCqhUGbnVFt5jMPoJcOhxYqzNpsTcSB0FVyxzk7k-sZOPu3HtS34fS4XjTMG7kVy48LBeluaG9rov2by1k10ZYYa2Do0MrmW9n-j8uNIZjbci400SEhw39KkmEzAYt-DT_2ApO36j-5PnYHXUdNeKkriQ2ygVDcp2SpeCNltRJtRveUnink-WgWIVwTyLoGbMrSMQiaJhQvhBi7jj5liw=="
+          },
+          {
+            "name": "News.gp (850cc 技术新规综合解析)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuh-kxRIalNbkUMC50gpHmTAw6rOktCjyCZZEKREcFqjsPPRdmfP0YPkqDFsNBaFoQfFon-H55EWw8CCt_8sU2mhPe-QKyFwwRQzd51MX-2HnpxVEvxk_fAWBCW4-x-iAja_CfpWwmCrOhDQSGrLV3tANbtLZ_b7tJKwfxOqlsao3R58i69sgODg=="
+          }
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "category": "官方重磅 · 巴西里约启动秀",
+        "title": "MotoGP 元旦开启 2027 里约赛季启动仪式预注册！2 月 18-21 日登陆博塔弗戈海滩连嗨四天",
+        "detail": "MotoGP 官方于 1 月 1 日正式开放 2027 赛季启动庆典的全球车迷预注册。活动定于 2 月 18 日至 21 日在巴西里约热内卢标志性的博塔弗戈海滩（Botafogo Beach，背靠甜面包山）免费向公众开放：18 日率先揭幕含赛车模拟器与经典藏品的互动粉丝区，21 日迎来压轴赛季启动大秀，现场将集结全部车队亮相、音乐演出与车手滨海轰鸣表演（Show Run），为 3 月泰国揭幕战及 4 月重返巴西戈亚尼亚（Goiânia）分站提前引爆南美市场。",
+        "source_name": "MotoGP.com",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-Xw4aA4fVPpimlgTlX7yJddRd24GlyTc_kdKUUvvn7egS93ZbCgDRwDNE1SUXgNqU6U0XshyBitM9oJXzVKvt8OC_D69gwxveXw5tGR-wazRW0ZG__hSW-hwS2vtxV3MP9GEWOt7mflvGJ17hfAz4TBFK0vz8W94jWBP6GktSIqBWvDKT24e4D-OoczOyTz_T3AbsMx5ILWE9sOEJCAA28lCVH2QeSoQ8tR-8"
+      },
+      {
+        "category": "新车发布 · Trackhouse 抢跑",
+        "title": "Trackhouse 阿普利亚官宣 1 月 14 日率先发布！巴斯蒂亚尼尼+新科 Moto2 冠军冈萨雷斯打响一月发布潮",
+        "detail": "Crash.net 与 Corsedimoto 确认，Trackhouse Racing 成为最新敲定档期的先行者，将于 1 月 14 日率先揭幕 2027 赛季新车涂装与由巴斯蒂亚尼尼、Moto2 世界冠军曼努埃尔·冈萨雷斯组成的全新双星阵容；随后一月将迎来密集发布潮：格雷西尼（1 月 17 日威尼斯，米尔+奥尔加多）、杜卡迪厂队（1 月 18 日雪山滑雪胜地，阿科斯塔+费尔南德斯）、本田 HRC（1 月 27 日雅加达，夸塔拉罗+莫雷拉）与 LCR 同日亮相，阿普利亚厂队则定档 2 月 10 日诺阿莱主场。",
+        "source_name": "Crash.net / Corsedimoto",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO8acn_Bz25h2Wcfrrrc7U0_Szhv523T_6Q2IARh1pguTHEhKGaoTAqeAoP3qNCfhfib8LMmVlV5NJNXyOb4okesQ_UY2NzoFh48P3NIlXeehHgMJg4SJZYKLEJvZXz01_LMfc79JgolQuxLAdSOcFeFF7ahZgQs3ypZ2y5mU7HQMwbQ6AdoL6s791DsQWSkLe2NyWgngYDci9wAs4"
+      },
+      {
+        "category": "幕后协同 · 夸塔拉罗 / 本田",
+        "title": "外媒曝夸塔拉罗效力雅马哈末年便暗中“遥控”大 E 研发本田 RC214V，瓦伦西亚首测 1 分 29 秒 217 绝非偶然",
+        "detail": "随着夸塔拉罗正式披上本田 HRC Castrol 战袍，Motorcycles.News 与 Reddit 社区连日深挖法国人绕开其他厂商报价、毅然押注本田 850cc 的技术内幕：原来早在跑完雅马哈最后一季期间，夸塔拉罗便已秘密与本田试车手阿莱克斯·艾斯帕加罗频繁互通消息数月，提前按自己偏好的空力布局、油箱轮廓与分离把位置参与 RC214V 原型车定型，这才促成他在瓦伦西亚首测便飙出 1 分 29 秒 217 榜首圈速的惊艳磨合。",
+        "source_name": "Motorcycles.News / The Race",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxn4yVGbHtTI4EpyGXblITk_u5h524Nf0sj9l7SnBsfXzfeHIa3nrOp4Q2dJ0iBBB7RdedfYs5vJF4Tw3RjcvcXiR8uLBsXq3PcIEC9zWzLECvDXDTsnsbmnzVeza5E8X8YHjhHMbef1YKLM6Ni_HyYGLS5d0FIje7zQ0EwJKyiOViLDo92g1Ln6Yb3r4wvTPf"
+      },
+      {
+        "category": "新规全景 · 850cc 硬指标",
+        "title": "意媒盘点 2027“零号元年”四大硬核硬件变化：车重降至 153kg、正赛油箱缩至 20 升、启用 100% 可持续燃料",
+        "detail": "伴随 2027 技术新规正式跨入执行年，FormulaPassion 与 MotoGP 官方梳理了除 850cc 排量、倍耐力轮胎和禁用高度装置之外的几项关键硬参数：最低车重同步下调至 153 公斤（较 1000cc 时代减重 4 公斤），正赛油箱容量收紧至 20 升（冲刺赛限 11 升），并全面切换 100% 可持续非化石燃料；搭配马里尼+新秀森纳·阿吉乌斯领衔 Tech3 KTM、Toprak+格瓦拉坐镇 Pramac 雅马哈的全新阵容，全围场彻底清零重跑。",
+        "source_name": "FormulaPassion.it / MotoGP.com",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKdZJZGTplVIvmtfrC_A5MW5eIcvDlu8opoIKsT8umizNWDTXPrC2hINU-Nl2ou_y30Pa9Q_b0XwEc32ui-HHy1M4kDX-owsteQHEoxRq6JvXL6xv-EdkW2cFTivdSwvP4MBdgtD_Yevh5ZzD6nqIiXlGqJokWVhlQW1RwGLHMKh5zCNh3j6XS_6AMuigiKCjqLqjwFNcO2HO5EaizQQt9aO39KHkyxAwn5w=="
+      }
+    ],
+    "community_pulse": [
+      {
+        "topic": "本田 HRC 元旦正式书面警告莫雷拉：r/motogp 激辩职业车手纪律底线与“巴西市场滤镜”",
+        "heat": "爆",
+        "summary": "HRC 1 月 1 日声明一出迅速登上社区热榜：不少车迷赞赏本田在合同生效首日果断立规矩、并未因巴西市场热度而姑息，也有网友对照莫雷拉刚被克拉奇洛比肩马奎斯的吹捧，调侃其必须先管住场外方向盘才能扛起厂队重任。"
+      },
+      {
+        "topic": "只有 3/22 人留守原队 + 奥克斯利“全员醒来都觉能夺冠”：2027 究竟谁最有冠军相？",
+        "heat": "热",
+        "summary": "新年假期 r/motogp 投票贴热度攀升，车迷普遍认同“去高度装置+850cc”将让控车大师与适应快的新星受益；目前阿普利亚阵营（巴尼亚亚+贝泽基）、杜卡迪新双雄（阿科斯塔+费尔南德斯）以及转投本田的夸塔拉罗得票最胶着。"
+      },
+      {
+        "topic": "VR46 抹去 Pertamina 回归黑黄“VR | 46”经典美学：老车迷一边叫好一边担忧卫星队预算",
+        "heat": "热",
+        "summary": "罗西车队全新黑底荧光黄队徽赢得海量老粉点赞“终于找回 46 号纯正味道”，但也有精明车迷指出失去印尼国油冠名预算若无新金主接盘，可能会影响车队在 850cc 研发首年的商业抗风险能力。"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "weekday": "周五",
     "heat_level": "中热",
